@@ -1,0 +1,8 @@
+{
+  "estimates": [
+    { "feature_id": "F1-meetings", "size": "L", "rationale": "Foundation: meetings table + migration, create/list/detail endpoints, three UI views, and reading imported history with null owner/due-date and departed-owner states." },
+    { "feature_id": "F2-action-items", "size": "M", "rationale": "Action-item create endpoint with server-side owner/due-date/status validation, people dropdown read, inline-error E2E, atomic save; builds on F1 frame." },
+    { "feature_id": "F3-status", "size": "S", "rationale": "Single status-update endpoint constrained to three values plus a keyboard-accessible text-label control; must leave imported null fields untouched." },
+    { "feature_id": "F4-edit", "size": "M", "rationale": "Edit/reassign endpoint and form reusing F2 dropdown, with partial-validation rule for imported rows lacking owner or due date." }
+  ]
+}

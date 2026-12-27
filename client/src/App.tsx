@@ -19,7 +19,7 @@ export function App() {
       <nav className="navbar">
         <span className="navbar__brand">
           <img className="navbar__icon" src="/favicon.svg" alt="" />
-          action-tracker-p6-claude
+          action-tracker
         </span>
         <span className="navbar__links">
           <NavLink
