@@ -20,7 +20,9 @@ export class ApiError extends Error {
     /** The field a validation refusal named (from an object-shaped `detail`), if
      *  any. A form catches ApiError and, when `field` is set, renders the
      *  `field-<field>-error` seam; otherwise it renders the generic error seam. */
-    readonly field?: string
+    readonly field?: string,
+    /** Every field a validation refusal named (from the body's `errors` map). */
+    readonly errors: Record<string, string> = {}
   ) {
     super(message);
     this.name = "ApiError";
@@ -46,15 +48,27 @@ export function _problemDetail(body: unknown): ProblemDetail {
   return {};
 }
 
+/** The `errors: { field: message }` map of a multi-field validation refusal. */
+export function _fieldErrors(body: unknown): Record<string, string> {
+  const errors = body && typeof body === "object" ? (body as { errors?: unknown }).errors : undefined;
+  if (!errors || typeof errors !== "object") return {};
+  return Object.fromEntries(
+    Object.entries(errors as Record<string, unknown>).filter((e): e is [string, string] => typeof e[1] === "string")
+  );
+}
+
 /** Build an ApiError from a non-ok response, preserving a field-scoped refusal. */
 async function apiErrorFrom(res: Response, fallback: string): Promise<ApiError> {
   let pd: ProblemDetail = {};
+  let errors: Record<string, string> = {};
   try {
-    pd = _problemDetail(await res.json());
+    const body = await res.json();
+    pd = _problemDetail(body);
+    errors = _fieldErrors(body);
   } catch {
     // A non-JSON error body: fall back to the generic message + no field.
   }
-  return new ApiError(pd.message ?? fallback, res.status, pd.field);
+  return new ApiError(pd.message ?? fallback, res.status, pd.field, errors);
 }
 
 export async function getJson<T>(path: string): Promise<T> {

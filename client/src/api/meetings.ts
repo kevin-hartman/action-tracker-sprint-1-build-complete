@@ -34,3 +34,18 @@ export interface MeetingDetail extends Meeting {
 export function getMeeting(id: string): Promise<MeetingDetail> {
   return getJson<MeetingDetail>(`/api/meetings/${encodeURIComponent(id)}`);
 }
+
+export interface NewAction {
+  title: string;
+  owner_id: string;
+  due_date: string;
+}
+
+export interface CreatedAction extends ActionItem {
+  meeting_id: string;
+  owner_id: string;
+}
+
+export function createAction(meetingId: string, input: NewAction): Promise<CreatedAction> {
+  return postJson<CreatedAction>(`/api/meetings/${encodeURIComponent(meetingId)}/actions`, input);
+}

@@ -1,0 +1,406 @@
+{
+  "feature_id": "F2-action-items",
+  "ordered_for": "design-momentum",
+  "items": [
+    {
+      "id": "T27",
+      "description": "POST /api/meetings/{id}/actions with a non-blank title, a current person as owner, a valid due date and no status returns 201 with that title, owner_id, owner_name, due_date and status 'open'",
+      "ac_id": "AC1-create-open-item",
+      "status": "green",
+      "kind": "behavior",
+      "scenario_file": "tests/features/S1-create-action-item.feature"
+    },
+    {
+      "id": "T28",
+      "description": "After a valid create, the meeting's actions contain exactly one item for that request, owned by the given person",
+      "ac_id": "AC1-create-open-item",
+      "status": "green",
+      "kind": "behavior",
+      "scenario_file": "tests/features/S1-create-action-item.feature"
+    },
+    {
+      "id": "T29",
+      "description": "POST with status explicitly 'open' returns 201 with status 'open'",
+      "ac_id": "AC1-create-open-item",
+      "status": "green",
+      "kind": "behavior",
+      "scenario_file": "tests/features/S1-create-action-item.feature"
+    },
+    {
+      "id": "T30",
+      "description": "A valid POST /api/meetings/{id}/actions persists exactly one action_items row on the paired branch whose owner_id is the given person and status is 'open'",
+      "ac_id": "AC1-create-open-item",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR1-action-write-validation"
+    },
+    {
+      "id": "T31",
+      "description": "After upgrade head on the paired branch, the imported action_items rows including null-owner, null-due-date and departed-owner rows are still present with unchanged values",
+      "ac_id": "AC1-create-open-item",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR3-history-untouched"
+    },
+    {
+      "id": "T32",
+      "description": "F2 adds no alembic migration that updates or deletes existing action_items rows",
+      "ac_id": "AC1-create-open-item",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR3-history-untouched"
+    },
+    {
+      "id": "T33",
+      "description": "On the migrated branch, action_items.owner_id has no foreign key constraint after F2",
+      "ac_id": "AC1-create-open-item",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR4-owner-column-unconstrained"
+    },
+    {
+      "id": "T34",
+      "description": "On the migrated branch, action_items.owner_id has no index after F2",
+      "ac_id": "AC1-create-open-item",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR4-owner-column-unconstrained"
+    },
+    {
+      "id": "T36",
+      "description": "POST /api/meetings/{id}/actions against the paired branch responds in under 500 ms",
+      "ac_id": "AC1-create-open-item",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR7-performance"
+    },
+    {
+      "id": "T37",
+      "description": "POST with a due date earlier than today returns 201 and the item is returned and retrievable with that past due date unchanged",
+      "ac_id": "AC2-past-due-date-accepted",
+      "status": "green",
+      "kind": "behavior",
+      "scenario_file": "tests/features/S1-create-action-item.feature"
+    },
+    {
+      "id": "T38",
+      "description": "A POST with a past due_date returns 201 and the action_items row on the paired branch holds that past date",
+      "ac_id": "AC2-past-due-date-accepted",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR1-action-write-validation"
+    },
+    {
+      "id": "T39",
+      "description": "POST with owner_id missing returns 422 with errors.owner_id and no action item is saved",
+      "ac_id": "AC3-reject-bad-owner",
+      "status": "green",
+      "kind": "behavior",
+      "scenario_file": "tests/features/S1-create-action-item.feature"
+    },
+    {
+      "id": "T40",
+      "description": "POST with an owner_id that matches no person returns 422 with errors.owner_id and no action item is saved",
+      "ac_id": "AC3-reject-bad-owner",
+      "status": "green",
+      "kind": "behavior",
+      "scenario_file": "tests/features/S1-create-action-item.feature"
+    },
+    {
+      "id": "T41",
+      "description": "POST with a departed person (left_at set) as owner returns 422 with errors.owner_id and no action item is saved",
+      "ac_id": "AC3-reject-bad-owner",
+      "status": "green",
+      "kind": "behavior",
+      "scenario_file": "tests/features/S1-create-action-item.feature"
+    },
+    {
+      "id": "T42",
+      "description": "A POST with missing owner_id or an owner_id with no current people row returns 422 with errors.owner_id, the repository write is never reached, and no action_items row is inserted",
+      "ac_id": "AC3-reject-bad-owner",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR1-action-write-validation"
+    },
+    {
+      "id": "T43",
+      "description": "POST with due_date missing returns 422 with errors.due_date and no action item is saved",
+      "ac_id": "AC4-reject-bad-due-date",
+      "status": "green",
+      "kind": "behavior",
+      "scenario_file": "tests/features/S1-create-action-item.feature"
+    },
+    {
+      "id": "T44",
+      "description": "POST with a due_date not in YYYY-MM-DD form returns 422 with errors.due_date and no action item is saved",
+      "ac_id": "AC4-reject-bad-due-date",
+      "status": "green",
+      "kind": "behavior",
+      "scenario_file": "tests/features/S1-create-action-item.feature"
+    },
+    {
+      "id": "T45",
+      "description": "POST with an impossible calendar date 2026-02-30 returns 422 with errors.due_date and no action item is saved",
+      "ac_id": "AC4-reject-bad-due-date",
+      "status": "green",
+      "kind": "behavior",
+      "scenario_file": "tests/features/S1-create-action-item.feature"
+    },
+    {
+      "id": "T46",
+      "description": "A POST with missing, non-ISO or impossible due_date returns 422 with errors.due_date, the repository write is never reached, and no action_items row is inserted",
+      "ac_id": "AC4-reject-bad-due-date",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR1-action-write-validation"
+    },
+    {
+      "id": "T47",
+      "description": "POST with a status other than 'open' returns 422 with errors.status and no action item is saved",
+      "ac_id": "AC5-reject-invalid-status",
+      "status": "green",
+      "kind": "behavior",
+      "scenario_file": "tests/features/S1-create-action-item.feature"
+    },
+    {
+      "id": "T48",
+      "description": "A POST with a status other than 'open' returns 422 with errors.status, the repository write is never reached, and no action_items row is inserted",
+      "ac_id": "AC5-reject-invalid-status",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR1-action-write-validation"
+    },
+    {
+      "id": "T49",
+      "description": "When the save fails after validation, POST returns a clear error response and no action item exists for the request",
+      "ac_id": "AC6-failed-save-atomic",
+      "status": "green",
+      "kind": "behavior",
+      "scenario_file": "tests/features/S1-create-action-item.feature"
+    },
+    {
+      "id": "T50",
+      "description": "When the owner is removed before the save completes, POST returns an error and no action item exists for the request, none without an owner",
+      "ac_id": "AC6-failed-save-atomic",
+      "status": "green",
+      "kind": "behavior",
+      "scenario_file": "tests/features/S1-create-action-item.feature"
+    },
+    {
+      "id": "T51",
+      "description": "When the owner's people row is removed before the save completes, POST returns a clear {error} and no action_items row exists for the request, none with a NULL owner_id",
+      "ac_id": "AC6-failed-save-atomic",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR2-atomic-action-save"
+    },
+    {
+      "id": "T52",
+      "description": "When the INSERT or commit raises during the create transaction, POST returns a clear {error} and no action_items row exists for the request",
+      "ac_id": "AC6-failed-save-atomic",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR2-atomic-action-save"
+    },
+    {
+      "id": "T53",
+      "description": "When the owner's people row is deleted after validation but before the locked owner re-check, the create transaction rolls back and the real branch holds no action_items row for that request",
+      "ac_id": "AC6-failed-save-atomic",
+      "status": "green",
+      "kind": "fitness",
+      "invariant_id": "PI1-action-create-atomic"
+    },
+    {
+      "id": "T54",
+      "description": "A failed POST /api/meetings/{id}/actions logs the error to the console via plain logging",
+      "ac_id": "AC6-failed-save-atomic",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR10-observability"
+    },
+    {
+      "id": "T55",
+      "description": "GET /api/health still returns 200 after a failed POST /api/meetings/{id}/actions",
+      "ac_id": "AC6-failed-save-atomic",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR10-observability"
+    },
+    {
+      "id": "T56",
+      "description": "POST with title missing returns 422 with errors.title and no action item is saved",
+      "ac_id": "AC7-reject-missing-title",
+      "status": "green",
+      "kind": "behavior",
+      "scenario_file": "tests/features/S1-create-action-item.feature"
+    },
+    {
+      "id": "T57",
+      "description": "POST with an empty title returns 422 with errors.title and no action item is saved",
+      "ac_id": "AC7-reject-missing-title",
+      "status": "green",
+      "kind": "behavior",
+      "scenario_file": "tests/features/S1-create-action-item.feature"
+    },
+    {
+      "id": "T58",
+      "description": "POST with a whitespace-only title returns 422 with errors.title and no action item is saved",
+      "ac_id": "AC7-reject-missing-title",
+      "status": "green",
+      "kind": "behavior",
+      "scenario_file": "tests/features/S1-create-action-item.feature"
+    },
+    {
+      "id": "T59",
+      "description": "A POST with a missing, empty or whitespace-only title returns 422 with errors.title, the repository write is never reached, and no action_items row is inserted",
+      "ac_id": "AC7-reject-missing-title",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR1-action-write-validation"
+    },
+    {
+      "id": "T60",
+      "description": "The add-action form's owner dropdown options equal the current people returned by GET /api/people (departed people excluded) plus the empty placeholder, with no free-text owner input present",
+      "ac_id": "AC1-owner-dropdown-lists-people",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR12-ui-validation-is-server-decided"
+    },
+    {
+      "id": "T61",
+      "description": "AddActionForm rendered alone against the real GET /api/people offers a native owner select whose options are the current people by name plus the empty 'Choose owner' placeholder, with a type=date due input and no free-text owner input (client/tests/components/AddActionForm.test.tsx)",
+      "ac_id": "AC1-owner-dropdown-lists-people",
+      "status": "green",
+      "kind": "component",
+      "scenario_file": "client/tests/components/AddActionForm.test.tsx"
+    },
+    {
+      "id": "T62",
+      "description": "AddActionForm rendered alone does not offer a departed person (left_at set) in action-owner-select, per the real GET /api/people (client/tests/components/AddActionForm.test.tsx)",
+      "ac_id": "AC1-owner-dropdown-lists-people",
+      "status": "green",
+      "kind": "component",
+      "scenario_file": "client/tests/components/AddActionForm.test.tsx"
+    },
+    {
+      "id": "T63",
+      "description": "Playwright e2e at /meetings/:id (real App, live DB): the add-action-form's action-owner-select is a native select whose options equal the empty placeholder plus the people returned by the app's own GET /api/people (read in-test through the served origin; no out-of-band seeding), with no free-text owner input",
+      "ac_id": "AC1-owner-dropdown-lists-people",
+      "status": "green",
+      "kind": "client",
+      "scenario_file": "client/tests/e2e/add-action-owner-dropdown.spec.ts"
+    },
+    {
+      "id": "T64",
+      "description": "Playwright e2e at /meetings/:id: the add-action-form shows an action-due-input of type date beside action-owner-select, and no option in the select is absent from the app's own GET /api/people (so no departed person is offered); no seeding required",
+      "ac_id": "AC1-owner-dropdown-lists-people",
+      "status": "green",
+      "kind": "client",
+      "scenario_file": "client/tests/e2e/add-action-owner-dropdown.spec.ts"
+    },
+    {
+      "id": "T65",
+      "description": "With the imported history loaded on the paired branch, GET /api/meetings/{id} after a successful add returns the meeting's actions including the new item in under 500 ms",
+      "ac_id": "AC2-submit-shows-open-item-in-list",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR8-scalability"
+    },
+    {
+      "id": "T66",
+      "description": "AddActionForm submitted with a unique-UUID title, a chosen owner and a past due date against the real POST /api/meetings/{id}/actions hands the created open item (title, owner name, due date, status open) to its list callback and shows toast-success (client/tests/components/AddActionForm.test.tsx)",
+      "ac_id": "AC2-submit-shows-open-item-in-list",
+      "status": "green",
+      "kind": "component",
+      "scenario_file": "client/tests/components/AddActionForm.test.tsx"
+    },
+    {
+      "id": "T67",
+      "description": "Playwright e2e at /meetings/:id: submitting a crypto.randomUUID()-titled item with a chosen owner and past due date shows an action-row with that title, owner name, due date and status open",
+      "ac_id": "AC2-submit-shows-open-item-in-list",
+      "status": "green",
+      "kind": "client",
+      "scenario_file": "client/tests/e2e/add-action-submit.spec.ts"
+    },
+    {
+      "id": "T68",
+      "description": "Playwright e2e at /meetings/:id: after reloading the page the uniquely-titled submitted action-row is still listed",
+      "ac_id": "AC2-submit-shows-open-item-in-list",
+      "status": "green",
+      "kind": "client",
+      "scenario_file": "client/tests/e2e/add-action-submit.spec.ts"
+    },
+    {
+      "id": "T69",
+      "description": "Submitting the form with the placeholder owner renders the real POST errors.owner_id message in action-owner-error while the paired branch holds no new action_items row for the submitted title",
+      "ac_id": "AC3-missing-owner-error-next-to-field",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR12-ui-validation-is-server-decided"
+    },
+    {
+      "id": "T70",
+      "description": "AddActionForm submitted with the placeholder owner renders the real EP1 errors.owner_id message in action-owner-error next to action-owner-select (aria-describedby) and adds no item (client/tests/components/AddActionForm.test.tsx)",
+      "ac_id": "AC3-missing-owner-error-next-to-field",
+      "status": "green",
+      "kind": "component",
+      "scenario_file": "client/tests/components/AddActionForm.test.tsx"
+    },
+    {
+      "id": "T71",
+      "description": "Playwright e2e at /meetings/:id: submitting a uniquely-titled item with the placeholder owner shows action-owner-error next to action-owner-select and adds no action-row",
+      "ac_id": "AC3-missing-owner-error-next-to-field",
+      "status": "green",
+      "kind": "client",
+      "scenario_file": "client/tests/e2e/add-action-missing-owner.spec.ts"
+    },
+    {
+      "id": "T72",
+      "description": "Playwright e2e at /meetings/:id: after a missing-owner submit and page reload the uniquely-titled item is not listed",
+      "ac_id": "AC3-missing-owner-error-next-to-field",
+      "status": "green",
+      "kind": "client",
+      "scenario_file": "client/tests/e2e/add-action-missing-owner.spec.ts"
+    },
+    {
+      "id": "T73",
+      "description": "Submitting the form with a missing or invalid due date renders the real POST errors.due_date message in action-due-error while the paired branch holds no new action_items row for the submitted title",
+      "ac_id": "AC4-bad-due-date-error-next-to-field",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR12-ui-validation-is-server-decided"
+    },
+    {
+      "id": "T74",
+      "description": "AddActionForm submitted with the due date cleared renders the real EP1 errors.due_date message in action-due-error next to action-due-input and adds no item (client/tests/components/AddActionForm.test.tsx)",
+      "ac_id": "AC4-bad-due-date-error-next-to-field",
+      "status": "green",
+      "kind": "component",
+      "scenario_file": "client/tests/components/AddActionForm.test.tsx"
+    },
+    {
+      "id": "T75",
+      "description": "Playwright e2e at /meetings/:id: submitting a uniquely-titled item with an owner but cleared due date shows action-due-error next to action-due-input and adds no action-row",
+      "ac_id": "AC4-bad-due-date-error-next-to-field",
+      "status": "green",
+      "kind": "client",
+      "scenario_file": "client/tests/e2e/add-action-bad-due.spec.ts"
+    },
+    {
+      "id": "T76",
+      "description": "Playwright e2e at /meetings/:id: after a bad-due-date submit and page reload the uniquely-titled item is not listed",
+      "ac_id": "AC4-bad-due-date-error-next-to-field",
+      "status": "green",
+      "kind": "client",
+      "scenario_file": "client/tests/e2e/add-action-bad-due.spec.ts"
+    },
+    {
+      "id": "T77",
+      "description": "AddActionForm submitted for a non-existent meeting id, so the real backend returns a non-2xx {error}, renders form-error (role=alert) and toast-error, keeps the entered inputs and adds no item (client/tests/components/AddActionForm.test.tsx)",
+      "ac_id": "AC5-failed-save-clear-error",
+      "status": "green",
+      "kind": "component",
+      "scenario_file": "client/tests/components/AddActionForm.test.tsx"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "feature_id": "F2-action-items",
+  "story_id": "S2-add-item-from-meeting-page",
+  "target": "local",
+  "url": "http://127.0.0.1:8356/health",
+  "reachable": true,
+  "verify": {
+    "passed": true,
+    "command": "./scripts/run-tests.sh",
+    "summary": "feature-verify passed against the running app"
+  },
+  "lakebase_branch": "experiment-s2-add-item-from-meeting-page-exp1",
+  "deployed_at": "2026-12-27T07:41:31.843Z"
+}

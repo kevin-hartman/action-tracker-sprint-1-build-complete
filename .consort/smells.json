@@ -21,9 +21,75 @@
       "resolution_kind": "revised",
       "revised_artifact_sha": "9006825e9e156db81be90e89796d385f928264b0",
       "revise_lap": "S1-create-meeting@2026-12-27T05:04:23.641Z#2"
+    },
+    {
+      "smell": "reflect-testlist-defect",
+      "cycle_ids": [],
+      "detail": "reflection gate: Product-tier NFR3-history-untouched has no nfr_id-tagged fitness test in the list (imported action_items rows incl. null-owner/null-due-date/departed-owner unchanged after upgrade head; F2 adds no rewriting migration). Add one, anchored to AC1.; Product-tier NFR4-owner-column-unconstrained has no nfr_id-tagged fitness test (action_items.owner_id still has no FK and no index after F2, inspected via sa.inspect on the migrated branch). Add one, anchored to AC3 (owner validation lives in the service, not the DB).",
+      "story_id": "S1-create-action-item",
+      "detected_at": "2026-12-27T05:48:28.408Z",
+      "resolution": "revised by human-proxy: full design re-run (test_list gate)",
+      "resolution_kind": "revised",
+      "revised_artifact_sha": "3a8402a00d1b6519be191531df9e97f8e48158b1",
+      "revise_lap": "S1-create-action-item@2026-12-27T05:48:28.614Z#3"
+    },
+    {
+      "smell": "reflect-spec-defect",
+      "cycle_ids": [],
+      "detail": "reflection gate: AC5 says reject a status 'that is not a valid action status', but NFR R1 defines valid statuses as open, in progress and done. OD2 and test T23/T24 reject everything except 'open'. So AC5's wording implies 'in progress' and 'done' are accepted on create, and the tests reject them. Reword AC5 to say any status other than 'open' is rejected on create (per OD2), and make the T23/T24 example values match.",
+      "story_id": "S1-create-action-item",
+      "detected_at": "2026-12-27T05:48:56.736Z",
+      "resolution": "revised by human-proxy: full design re-run (spec gate)",
+      "resolution_kind": "revised",
+      "revised_artifact_sha": "bc3b9904e14e2937b1e852df39fb0b284de02ab8",
+      "revise_lap": "S1-create-action-item@2026-12-27T05:48:56.973Z#4"
+    },
+    {
+      "smell": "reflect-spec-defect",
+      "cycle_ids": [],
+      "detail": "reflection gate: EP1 makes `title` required and the architecture/IA define a title 422 (errors.title, action-title-error seam), but no AC or test covers a missing/blank title being rejected with errors.title and nothing saved. The required request field `title` has no validation AC, so the write validator's title rule would be built untested. Add an AC (or extend AC4) for missing/blank title.",
+      "story_id": "S1-create-action-item",
+      "detected_at": "2026-12-27T05:50:48.247Z",
+      "resolution": "revised by human-proxy: full design re-run (spec gate)",
+      "resolution_kind": "revised",
+      "revised_artifact_sha": "9c58a7596722f4dc2bfb7ca3f700f978d6356438",
+      "revise_lap": "S1-create-action-item@2026-12-27T05:50:48.479Z#5"
+    },
+    {
+      "smell": "reflect-ia-defect",
+      "cycle_ids": [],
+      "detail": "reflection gate: IA says action-owner-select options are ALL people on record, but OD1/AC3 make a person with left_at set an invalid owner (422 errors.owner_id). The IA control would offer departed people the user can pick, which then fail. IA must say the select lists only CURRENT people (left_at IS NULL), matching OD1 and the S2 note that its dropdown lists the same current people.",
+      "story_id": "S1-create-action-item",
+      "detected_at": "2026-12-27T05:53:19.534Z",
+      "resolution": "revised by human-proxy: full design re-run (ia gate)",
+      "resolution_kind": "revised",
+      "revised_artifact_sha": "b48391df6e65fe67f2c7f42e0efc90e2bc86456a",
+      "revise_lap": "S1-create-action-item@2026-12-27T05:53:19.734Z#6"
+    },
+    {
+      "smell": "reflect-testlist-defect",
+      "cycle_ids": [],
+      "detail": "reflection gate: Required product-tier NFR3-history-untouched has no fitness test in S1's test-list (imported null-owner/null-due/departed-owner action_items rows unchanged after upgrade head; F2 adds no rewriting migration). Add a fitness item with nfr_id NFR3-history-untouched.; Required product-tier NFR4-owner-column-unconstrained has no fitness test in S1's test-list (action_items.owner_id still has no FK and no index after F2, inspected on the migrated branch). Add a fitness item with nfr_id NFR4-owner-column-unconstrained.",
+      "story_id": "S1-create-action-item",
+      "detected_at": "2026-12-27T05:54:53.631Z",
+      "resolution": "reopened for re-authoring (consort-reopen-story)",
+      "resolution_kind": "cleared"
+    },
+    {
+      "smell": "reflect-architecture-defect",
+      "cycle_ids": [],
+      "detail": "reflection gate: AC1 architectural_notes say 'Playwright seeds its own person via the branch and asserts it is offered and a departed one is not'. That conflicts with T63/T64 ('no out-of-band seeding') and with the e2e rule that seeds go only through the app's /api. No people-create endpoint exists, and EP2 is read-only per OD5. Rewrite the notes so the e2e compares the select to the app's own GET /api/people, and so departed-person exclusion is asserted in the component or API layer.",
+      "story_id": "S2-add-item-from-meeting-page",
+      "detected_at": "2026-12-27T06:50:59.830Z",
+      "resolution": "revised by human-proxy: full design re-run (architecture gate)",
+      "resolution_kind": "revised",
+      "revised_artifact_sha": "0af5e5a92454c44cb752491e13aeb6e523cd3fe2",
+      "revise_lap": "S2-add-item-from-meeting-page@2026-12-27T06:51:00.053Z#8"
     }
   ],
   "reflect_revise_count": {
-    "S1-create-meeting": 2
+    "S1-create-meeting": 2,
+    "S1-create-action-item": 0,
+    "S2-add-item-from-meeting-page": 1
   }
 }

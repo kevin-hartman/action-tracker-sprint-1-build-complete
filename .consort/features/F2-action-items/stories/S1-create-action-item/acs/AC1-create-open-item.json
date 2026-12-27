@@ -1,0 +1,10 @@
+{
+  "id": "AC1-create-open-item",
+  "given": "a meeting exists and a person is on record",
+  "when": "a create request is sent for that meeting with a non-blank title, that person as owner, a valid due date, and no status",
+  "then": "the item is created and returned with that title, that single owner (id and name), that due date and status 'open', and exactly one stored item exists for the request, owned by that person",
+  "status": "passing",
+  "layer": "API",
+  "api_contract_id": "EP1-create-action-item",
+  "architectural_notes": "Layer API, placed per the project architecture canon established by F1-meetings. Inherits the project NFR posture (data-integrity, testing, layering, performance, scalability, config-in-env, observability, operability, resilience). Projected deterministically (no novel cross-cutting concern); the design gate + layering fitness are the backstop."
+}

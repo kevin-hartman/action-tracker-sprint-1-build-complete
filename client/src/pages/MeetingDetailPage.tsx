@@ -1,5 +1,6 @@
 import { Link, useParams } from "react-router-dom";
 import { ActionTable } from "../components/ActionTable";
+import { AddActionForm } from "../components/AddActionForm";
 import { useMeeting } from "../hooks/useMeeting";
 
 export function MeetingDetailPage() {
@@ -33,6 +34,7 @@ export function MeetingDetailPage() {
               {state.meeting.date}
             </span>
           </header>
+          <AddActionForm meetingId={state.meeting.id} onAdded={state.reload} />
           {state.meeting.actions.length === 0 ? (
             <div className="empty-state" data-testid="actions-empty">
               <p className="empty-state__title">No actions in this meeting yet</p>

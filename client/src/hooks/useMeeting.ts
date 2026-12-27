@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { getMeeting, type MeetingDetail } from "../api/meetings";
 
 export type MeetingState =
@@ -6,12 +6,16 @@ export type MeetingState =
   | { status: "ok"; meeting: MeetingDetail }
   | { status: "error"; message: string };
 
-export function useMeeting(id: string): MeetingState {
+export type MeetingResult = MeetingState & { reload: () => void };
+
+export function useMeeting(id: string): MeetingResult {
   const [state, setState] = useState<MeetingState>({ status: "loading" });
+  const [version, setVersion] = useState(0);
+  const reload = useCallback(() => setVersion((v) => v + 1), []);
 
   useEffect(() => {
     let cancelled = false;
-    setState({ status: "loading" });
+    if (version === 0) setState({ status: "loading" });
     getMeeting(id)
       .then((meeting) => !cancelled && setState({ status: "ok", meeting }))
       .catch((err: unknown) => {
@@ -20,7 +24,7 @@ export function useMeeting(id: string): MeetingState {
     return () => {
       cancelled = true;
     };
-  }, [id]);
+  }, [id, version]);
 
-  return state;
+  return { ...state, reload };
 }

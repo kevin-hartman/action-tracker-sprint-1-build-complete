@@ -1,0 +1,10 @@
+[fan-out] multi mode: behavior, fitness, client, component + assembler (story S2-add-item-from-meeting-page); ACs: AC1-owner-dropdown-lists-people, AC2-submit-shows-open-item-in-list, AC3-missing-owner-error-next-to-field, AC4-bad-due-date-error-next-to-field, AC5-failed-save-clear-error
+[fan-out] full derive (all 5 AC(s))
+[fan-out] behavior ok in 23.9s (sonnet, attempt 1, 0 item(s))
+[fan-out] client ok in 33.0s (sonnet, attempt 1, 8 item(s))
+[fan-out] fitness ok in 36.4s (sonnet, attempt 1, 4 item(s))
+[fan-out] component ok in 37.7s (sonnet, attempt 1, 6 item(s))
+[fan-out] analyst phase (parallel, 4) 37.7s — slices: behavior=0, fitness=4, client=8, component=6
+[fan-out] deterministic assembler: 18 slice item(s) → 18 ordered item(s) (T60+)
+[fan-out] wrote 18 ordered items (fitness=4, component=6, client=8) → /Users/kevin.hartman/.consort/lanes/action-tracker-p6-claude-ecfd3f74/consort-lane-f2-action-items/.consort/features/F2-action-items/stories/S2-add-item-from-meeting-page/analyst-ordered.json
+[fan-out] TOTAL 37.7s across 1 coverage pass(es) (4 parallel analyst(s) + assembler per pass)

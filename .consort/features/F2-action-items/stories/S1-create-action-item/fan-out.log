@@ -1,0 +1,11 @@
+[fan-out] multi mode: behavior, fitness, client, component + assembler (story S1-create-action-item); ACs: AC1-create-open-item, AC2-past-due-date-accepted, AC3-reject-bad-owner, AC4-reject-bad-due-date, AC5-reject-invalid-status, AC6-failed-save-atomic, AC7-reject-missing-title
+[fan-out] applying the reopen revision brief to every analyst prompt
+[fan-out] full derive (all 7 AC(s))
+[fan-out] client ok in 24.4s (sonnet, attempt 1, 0 item(s))
+[fan-out] component ok in 26.1s (sonnet, attempt 1, 0 item(s))
+[fan-out] behavior ok in 36.2s (sonnet, attempt 1, 16 item(s))
+[fan-out] fitness ok in 43.1s (sonnet, attempt 1, 18 item(s))
+[fan-out] analyst phase (parallel, 4) 43.1s — slices: behavior=16, fitness=18, client=0, component=0
+[fan-out] deterministic assembler: 34 slice item(s) → 33 ordered item(s) (T27+)
+[fan-out] wrote 33 ordered items (behavior=16, fitness=17) → /Users/kevin.hartman/.consort/lanes/action-tracker-p6-claude-ecfd3f74/consort-lane-f2-action-items/.consort/features/F2-action-items/stories/S1-create-action-item/analyst-ordered.json
+[fan-out] TOTAL 43.2s across 1 coverage pass(es) (4 parallel analyst(s) + assembler per pass)

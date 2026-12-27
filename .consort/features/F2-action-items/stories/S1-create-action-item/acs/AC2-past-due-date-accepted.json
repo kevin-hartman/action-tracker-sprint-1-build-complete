@@ -1,0 +1,14 @@
+{
+  "id": "AC2-past-due-date-accepted",
+  "given": "a meeting exists and a person is on record",
+  "when": "a create request is sent with a valid title and owner and a due date earlier than today",
+  "then": "the item is accepted and stored with that past due date unchanged",
+  "status": "passing",
+  "independence": {
+    "distinct_from_prior": true,
+    "rationale": "Past-date acceptance can fail (e.g. a 'not in the past' rule) while a future-dated create in AC1 succeeds."
+  },
+  "layer": "API",
+  "api_contract_id": "EP1-create-action-item",
+  "architectural_notes": "Layer API, placed per the project architecture canon established by F1-meetings. Inherits the project NFR posture (data-integrity, testing, layering, performance, scalability, config-in-env, observability, operability, resilience). Projected deterministically (no novel cross-cutting concern); the design gate + layering fitness are the backstop."
+}
