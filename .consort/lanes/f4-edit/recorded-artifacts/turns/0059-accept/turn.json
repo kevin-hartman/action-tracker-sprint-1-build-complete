@@ -1,0 +1,16 @@
+{
+  "ordinal": 59,
+  "step": 0,
+  "label": "accept",
+  "kind": "accept",
+  "story": "S1-edit-item-details",
+  "action": {
+    "kind": "accept",
+    "story": "S1-edit-item-details"
+  },
+  "produced": [
+    ".consort/features/F4-edit/pipeline.json"
+  ],
+  "deleted": [],
+  "snapshotted": false
+}

@@ -1,0 +1,19 @@
+{
+  "ordinal": 9,
+  "step": 0,
+  "label": "project-architect-notes",
+  "kind": "project-architect-notes",
+  "story": "S1-edit-item-details",
+  "action": {
+    "kind": "project-architect-notes",
+    "story": "S1-edit-item-details"
+  },
+  "produced": [
+    ".consort/features/F4-edit/stories/S1-edit-item-details/ia-coverage.json",
+    ".consort/smells.json"
+  ],
+  "deleted": [
+    ".consort/turn-in-flight.json"
+  ],
+  "snapshotted": false
+}

@@ -1,0 +1,29 @@
+{
+  "cycle_id": "cycle-001",
+  "feature_id": "F3-status",
+  "story_id": "S2-set-status-ui",
+  "ac_id": "AC1-change-status-on-meeting-page",
+  "test_id": "T26",
+  "test_description": "After a status change, GET /api/meetings/{id} against the real branch with imported history returns the meeting's actions including the just-changed status with a median latency under 500 ms over 7-11 warm requests",
+  "experiment_slug": "exp1",
+  "branch_id": "experiment-s2-set-status-ui-exp1",
+  "red_at": "2026-12-27T08:17:20.472Z",
+  "layer": "E2E",
+  "test_ids": [
+    "T26",
+    "T27",
+    "T28",
+    "T29",
+    "T30",
+    "T31",
+    "T32",
+    "T33",
+    "T34",
+    "T35",
+    "T36",
+    "T37"
+  ],
+  "chunk": "E2E-1",
+  "green_at": "2026-12-27T08:21:57.411Z",
+  "navigator_verdict": "passed"
+}

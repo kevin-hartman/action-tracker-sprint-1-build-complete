@@ -1,0 +1,303 @@
+{
+  "feature_id": "F2-action-items",
+  "service_backed": true,
+  "layers": [
+    {
+      "name": "routes",
+      "role": "boundary",
+      "module": "app/routes/",
+      "renders_via": "react",
+      "may_import": [
+        "service"
+      ]
+    },
+    {
+      "name": "services",
+      "role": "service",
+      "module": "app/services/",
+      "may_import": [
+        "repository",
+        "models"
+      ]
+    },
+    {
+      "name": "repositories",
+      "role": "repository",
+      "module": "app/repositories/",
+      "may_import": [
+        "models",
+        "infrastructure"
+      ]
+    },
+    {
+      "name": "models",
+      "role": "models",
+      "module": "app/models/",
+      "may_import": [
+        "infrastructure"
+      ]
+    },
+    {
+      "name": "database",
+      "role": "infrastructure",
+      "module": "app/database.py",
+      "may_import": []
+    }
+  ],
+  "persistence_invariants": [
+    {
+      "id": "PI1-action-create-atomic",
+      "type": "transactional",
+      "table": "action_items",
+      "brief": "Creating an action item is ONE transaction over the inherited people + action_items tables: the owner re-check (people row exists, left_at IS NULL, read FOR SHARE) and the action_items INSERT commit together; if the owner vanishes or the INSERT/commit fails, the transaction rolls back and no action_items row (in particular none with a NULL owner_id) is persisted for that request."
+    }
+  ],
+  "access_patterns": [
+    {
+      "id": "AP1-current-people-by-name",
+      "table": "people",
+      "columns": [
+        "left_at",
+        "name"
+      ],
+      "story": "S2-add-item-from-meeting-page",
+      "brief": "List current people for the owner dropdown: SELECT id, name FROM people WHERE left_at IS NULL ORDER BY name (small table; DBA may record a deliberate no-index decision)."
+    }
+  ],
+  "api_contracts": [
+    {
+      "id": "EP1-create-action-item",
+      "method": "POST",
+      "path": "/api/meetings/{meeting_id}/actions",
+      "shape": "object",
+      "item": "Request JSON {title: string, owner_id: uuid string, due_date: 'YYYY-MM-DD', status?: 'open'}. 201 -> the created action object {id: uuid, meeting_id: uuid, title: string, owner_id: uuid, owner_name: string, due_date: 'YYYY-MM-DD', status: 'open'} (no nulls). 422 -> {errors: {<field>: <message>}} keyed by 'title', 'owner_id', 'due_date' and/or 'status'. 404 -> {error} for an unknown meeting. 409/500/503 when the save fails after validation (owner removed mid-save, commit failure, DB unreachable) -> {error: <clear message>}; nothing persisted.",
+      "story": "S1-create-action-item",
+      "request_fields": [
+        {
+          "name": "title",
+          "required": true,
+          "since_story": "S1-create-action-item",
+          "reconciled_stories": []
+        },
+        {
+          "name": "owner_id",
+          "required": true,
+          "since_story": "S1-create-action-item",
+          "reconciled_stories": []
+        },
+        {
+          "name": "due_date",
+          "required": true,
+          "since_story": "S1-create-action-item",
+          "reconciled_stories": []
+        },
+        {
+          "name": "status",
+          "required": false
+        }
+      ]
+    },
+    {
+      "id": "EP2-list-current-people",
+      "method": "GET",
+      "path": "/api/people",
+      "shape": "list",
+      "item": "Bare array of current people (people rows with left_at IS NULL), ordered by name: each {id: uuid string, name: string} (no nulls). Departed people are never returned. 500/503 -> {error} on DB failure.",
+      "story": "S2-add-item-from-meeting-page"
+    }
+  ],
+  "nfrs": [
+    {
+      "id": "NFR1-action-write-validation",
+      "brief_ref": "R1",
+      "category": "data-integrity",
+      "tier": "product",
+      "applies_to": "S1-create-action-item",
+      "requirement": "Action-item create input is validated in ONE service-layer validator (app/services/action_item_service.py), not in the route: exactly one owner that is a current person on record, a real due date (past allowed), status omitted or 'open'; failures return 422 with field-named errors and nothing is saved.",
+      "fitness_functions": [
+        "A valid POST /api/meetings/{id}/actions persists exactly one action_items row whose owner_id is the given person and status is 'open'",
+        "A POST with a past due_date is accepted (201) and persisted with that date",
+        "A POST with missing owner_id or an owner_id with no current people row returns 422 with errors.owner_id and inserts no action_items row",
+        "A POST with missing or non-ISO/impossible due_date returns 422 with errors.due_date and inserts no action_items row",
+        "A POST with a status other than 'open' returns 422 with errors.status and inserts no action_items row",
+        "A POST with a missing, empty, or whitespace-only title returns 422 with errors.title and inserts no action_items row"
+      ],
+      "hil_status": "accepted",
+      "fitness_function": "A valid POST /api/meetings/{id}/actions persists exactly one action_items row whose owner_id is the given person and status is 'open'; A POST with a past due_date is accepted (201) and persisted with that date; A POST with missing owner_id or an owner_id with no current people row returns 422 with errors.owner_id and inserts no action_items row; A POST with missing or non-ISO/impossible due_date returns 422 with errors.due_date and inserts no action_items row; A POST with a status other than 'open' returns 422 with errors.status and inserts no action_items row; A POST with a missing, empty, or whitespace-only title returns 422 with errors.title and inserts no action_items row"
+    },
+    {
+      "id": "NFR2-atomic-action-save",
+      "brief_ref": "R11",
+      "category": "resilience",
+      "tier": "product",
+      "applies_to": "S1-create-action-item",
+      "requirement": "The create is one service-layer transaction; on owner disappearance, commit failure or DB unreachable it rolls back and returns a clear {error}; no retries (out of bounds).",
+      "fitness_functions": [
+        {
+          "clause": "When the owner's people row is removed before the save completes (or the INSERT/commit fails), POST returns a clear {error} and no action_items row exists for the request, none with a NULL owner_id",
+          "realized_by": [
+            "AC6-failed-save-atomic"
+          ]
+        }
+      ],
+      "hil_status": "accepted",
+      "fitness_function": "When the owner's people row is removed before the save completes (or the INSERT/commit fails), POST returns a clear {error} and no action_items row exists for the request, none with a NULL owner_id"
+    },
+    {
+      "id": "NFR3-history-untouched",
+      "brief_ref": "R2",
+      "category": "data-integrity",
+      "tier": "product",
+      "applies_to": "F2-action-items",
+      "fitness_function": "After upgrade head on the paired branch, the imported action_items rows (incl. null-owner, null-due-date, departed-owner) are still present unchanged; F2 adds no migration that rewrites them.",
+      "requirement": "F2 ships no schema/data migration; imported history stays as-is.",
+      "hil_status": "accepted"
+    },
+    {
+      "id": "NFR4-owner-column-unconstrained",
+      "brief_ref": "R3",
+      "category": "data-integrity",
+      "tier": "product",
+      "applies_to": "F2-action-items",
+      "fitness_function": "On the migrated branch, action_items.owner_id still has no foreign key and no index after F2.",
+      "requirement": "F2 enforces the one-owner rule in the service (with a locked owner re-check in the save transaction), NOT by adding an FK/index/NOT NULL to owner_id; that stays F7's change.",
+      "hil_status": "accepted"
+    },
+    {
+      "id": "NFR5-real-branch-tests",
+      "brief_ref": "R4",
+      "category": "testing",
+      "tier": "platform",
+      "applies_to": "F2-action-items",
+      "fitness_function": "The test session's engine URL resolves to the paired Lakebase branch (postgres), never sqlite/in-memory.",
+      "requirement": "All tests run against the paired branch with the imported history; no mock DB or hand-made fixture DB.",
+      "hil_status": "accepted"
+    },
+    {
+      "id": "NFR6-layering",
+      "brief_ref": "R5",
+      "category": "layering",
+      "tier": "platform",
+      "applies_to": "F2-action-items",
+      "defended_by_gate": "consort-layering-clean",
+      "requirement": "Boundary -> service -> repository -> models per layers[].may_import; only repositories touch the session; client uses the JSON API only.",
+      "hil_status": "accepted",
+      "fitness_function": "N/A \u2013 defended deterministically by the consort-layering-clean gate (no per-story fitness test)"
+    },
+    {
+      "id": "NFR7-performance",
+      "brief_ref": "R6",
+      "category": "performance",
+      "tier": "product",
+      "applies_to": "S1-create-action-item",
+      "fitness_function": "POST /api/meetings/{id}/actions against the paired branch responds in under 500 ms.",
+      "requirement": "Creating an action item feels instant (<~500 ms) for one local user.",
+      "hil_status": "accepted"
+    },
+    {
+      "id": "NFR8-scalability",
+      "brief_ref": "R7",
+      "category": "scalability",
+      "tier": "platform",
+      "applies_to": "F2-action-items",
+      "fitness_function": "With the imported history loaded, GET /api/meetings/{id} returns a meeting's actions (incl. newly created ones) in under 500 ms.",
+      "requirement": "Sized for a few hundred items; no pagination/caching/concurrency work.",
+      "hil_status": "accepted"
+    },
+    {
+      "id": "NFR9-config-in-env",
+      "brief_ref": "R8",
+      "category": "config-in-env",
+      "tier": "platform",
+      "applies_to": "F2-action-items",
+      "defended_by_gate": "config-in-env",
+      "requirement": "Config only in .env via the scaffold; nothing secret committed.",
+      "hil_status": "accepted",
+      "fitness_function": "N/A \u2013 defended deterministically by the config-in-env gate (no per-story fitness test)"
+    },
+    {
+      "id": "NFR10-observability",
+      "brief_ref": "R9",
+      "category": "observability",
+      "tier": "platform",
+      "applies_to": "F2-action-items",
+      "fitness_function": "A failed POST /api/meetings/{id}/actions logs the error to the console (plain logging) and GET /api/health still returns 200.",
+      "requirement": "Plain console request/error logging (inherited); no metrics/tracing/structured logging.",
+      "hil_status": "accepted"
+    },
+    {
+      "id": "NFR11-operability",
+      "brief_ref": "R10",
+      "category": "operability",
+      "tier": "platform",
+      "applies_to": "F2-action-items",
+      "fitness_function": "scripts/run-dev.sh still runs alembic upgrade head before starting the app and the README documents it.",
+      "requirement": "One-command local run unchanged by F2.",
+      "hil_status": "accepted"
+    },
+    {
+      "id": "NFR12-ui-validation-is-server-decided",
+      "category": "correctness",
+      "tier": "product",
+      "applies_to": "S2-add-item-from-meeting-page",
+      "requirement": "The add-action form does not re-implement the create rules: field errors and save failures shown in the UI are rendered from EP1's real 422 errors{owner_id,due_date} / {error} envelope, and the owner options come only from EP2.",
+      "fitness_functions": [
+        {
+          "clause": "The owner dropdown's options equal GET /api/people (current people only) plus the empty placeholder; no free-text owner input exists",
+          "realized_by": [
+            "AC1-owner-dropdown-lists-people"
+          ]
+        },
+        {
+          "clause": "A placeholder-owner submit renders EP1's errors.owner_id message in action-owner-error and the branch holds no new action_items row",
+          "realized_by": [
+            "AC3-missing-owner-error-next-to-field"
+          ]
+        },
+        {
+          "clause": "A missing/invalid due-date submit renders EP1's errors.due_date message in action-due-error and the branch holds no new action_items row",
+          "realized_by": [
+            "AC4-bad-due-date-error-next-to-field"
+          ]
+        }
+      ],
+      "hil_status": "accepted",
+      "fitness_function": "The owner dropdown's options equal GET /api/people (current people only) plus the empty placeholder; no free-text owner input exists; A placeholder-owner submit renders EP1's errors.owner_id message in action-owner-error and the branch holds no new action_items row; A missing/invalid due-date submit renders EP1's errors.due_date message in action-due-error and the branch holds no new action_items row"
+    }
+  ],
+  "open_decisions": [
+    {
+      "id": "OD1-on-record-owner",
+      "question": "Does a person with left_at set count as 'on record' for a NEW action's owner?",
+      "decision_status": "resolved",
+      "resolved_by_story": "S1-create-action-item",
+      "resolution": "No: a valid owner is a people row with left_at IS NULL. Departed owners render 'Unassigned' (F1 OD1), so assigning one would create an effectively unowned item. S2's owner dropdown lists the same current people."
+    },
+    {
+      "id": "OD2-status-on-create",
+      "question": "Which status values are accepted on create?",
+      "decision_status": "resolved",
+      "resolved_by_story": "S1-create-action-item",
+      "resolution": "status is optional and defaults to 'open'; 'open' is accepted; any other value (including invalid strings) returns 422 errors.status. Consistent with 'starts open' and AC5; S2 never sends status."
+    },
+    {
+      "id": "OD3-due-date-granularity",
+      "question": "Is due_date date-only or date+time?",
+      "decision_status": "resolved",
+      "resolved_by_story": "S1-create-action-item",
+      "resolution": "Date-only ISO 'YYYY-MM-DD' (matches the existing DATE column and the IA's type=date input)."
+    },
+    {
+      "id": "OD4-db-level-owner-rule",
+      "question": "Should the one-owner rule for NEW items also be enforced in the DB (e.g. a NOT VALID CHECK owner_id IS NOT NULL), given R3 keeps owner_id unconstrained until F7 and legacy unowned rows must remain editable (F4)?",
+      "decision_status": "deferred"
+    },
+    {
+      "id": "OD5-scope-people-list-endpoint",
+      "question": "S2 AC1's owner dropdown needs the current people list, but no people read endpoint exists (F1 only exposes meetings). Add GET /api/people?",
+      "decision_status": "resolved",
+      "resolved_by_story": "S2-add-item-from-meeting-page",
+      "resolution": "Yes: add read-only GET /api/people (EP2) via app/routes/people.py -> app/services/people_service.py -> app/repositories/people_repository.py returning current people (left_at IS NULL, ordered by name); same rule as OD1, so the dropdown and S1's owner validation agree. Read-only, no migration; surfaced to the PO at Gate 2."
+    }
+  ]
+}

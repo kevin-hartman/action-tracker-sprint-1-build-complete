@@ -1,0 +1,368 @@
+{
+  "feature_id": "F1-meetings",
+  "service_backed": true,
+  "layers": [
+    {
+      "name": "routes",
+      "role": "boundary",
+      "module": "app/routes/",
+      "renders_via": "react",
+      "may_import": [
+        "service"
+      ]
+    },
+    {
+      "name": "services",
+      "role": "service",
+      "module": "app/services/",
+      "may_import": [
+        "repository",
+        "models"
+      ]
+    },
+    {
+      "name": "repositories",
+      "role": "repository",
+      "module": "app/repositories/",
+      "may_import": [
+        "models",
+        "infrastructure"
+      ]
+    },
+    {
+      "name": "models",
+      "role": "models",
+      "module": "app/models/",
+      "may_import": [
+        "infrastructure"
+      ]
+    },
+    {
+      "name": "database",
+      "role": "infrastructure",
+      "module": "app/database.py",
+      "may_import": []
+    }
+  ],
+  "persistence_invariants": [
+    {
+      "id": "PI1-meeting-title-not-null",
+      "type": "not_null",
+      "table": "meetings",
+      "brief": "meetings.title is NOT NULL: inserting a meeting row with a NULL title is rejected by the database."
+    },
+    {
+      "id": "PI2-meeting-title-not-blank",
+      "type": "check",
+      "table": "meetings",
+      "brief": "A CHECK constraint (length(trim(title)) > 0) rejects an empty or whitespace-only meetings.title at the database, mirroring the API rule."
+    },
+    {
+      "id": "PI3-meeting-date-not-null",
+      "type": "not_null",
+      "table": "meetings",
+      "brief": "meetings.meeting_date (DATE type) is NOT NULL: inserting a meeting row without a date is rejected by the database."
+    },
+    {
+      "id": "PI4-meeting-insert-atomic",
+      "type": "transactional",
+      "table": "meetings",
+      "brief": "Creating a meeting is a single transaction on meetings: if the INSERT/commit fails, the transaction rolls back and no meetings row (partial or complete) is persisted."
+    },
+    {
+      "id": "PI5-meetings-migration-reversible",
+      "type": "migration_reversible",
+      "table": "meetings",
+      "brief": "Initial create_table: after downgrade to this migration's down_revision then upgrade head, the meetings table with its columns, NOT NULL and CHECK constraints is present again (schema recreated; no data-survival claim)."
+    },
+    {
+      "id": "PI6-people-name-not-null",
+      "type": "not_null",
+      "table": "people",
+      "brief": "people.name is NOT NULL: inserting a people row with a NULL name is rejected by the database."
+    },
+    {
+      "id": "PI7-action-meeting-fk",
+      "type": "foreign_key",
+      "table": "action_items",
+      "brief": "action_items.meeting_id is NOT NULL and a foreign key to meetings.id: inserting an action_item for a non-existent meeting is rejected."
+    },
+    {
+      "id": "PI8-action-title-not-null",
+      "type": "not_null",
+      "table": "action_items",
+      "brief": "action_items.title is NOT NULL: inserting an action_item with a NULL title is rejected. owner_id and due_date are deliberately NULLABLE (imported unowned/undated rows)."
+    },
+    {
+      "id": "PI9-action-status-check",
+      "type": "check",
+      "table": "action_items",
+      "brief": "action_items.status is NOT NULL with a CHECK restricting it to 'open', 'in progress', 'done'; any other value is rejected."
+    },
+    {
+      "id": "PI10-people-actions-migration-reversible",
+      "type": "migration_reversible",
+      "table": "action_items",
+      "brief": "Initial create_table for people + action_items: after downgrade to this migration's down_revision then upgrade head, both tables with their columns, FK, NOT NULL and CHECK constraints are present again (schema recreated; no data-survival claim)."
+    }
+  ],
+  "access_patterns": [
+    {
+      "id": "AP1-meetings-by-date",
+      "table": "meetings",
+      "columns": [
+        "meeting_date",
+        "id"
+      ],
+      "story": "S2-list-meetings",
+      "brief": "List all meetings ordered by meeting_date desc, id desc (full scan of a few dozen rows; DBA may decide no index)."
+    },
+    {
+      "id": "AP2-actions-by-meeting",
+      "table": "action_items",
+      "columns": [
+        "meeting_id"
+      ],
+      "story": "S3-open-meeting",
+      "brief": "Fetch all action_items of one meeting (WHERE meeting_id = ?) LEFT JOIN people ON owner_id for the owner name; a few hundred rows total, DBA may decide index or no-index."
+    }
+  ],
+  "api_contracts": [
+    {
+      "id": "EP1-create-meeting",
+      "method": "POST",
+      "path": "/api/meetings",
+      "shape": "object",
+      "item": "Request JSON {title: string, date: 'YYYY-MM-DD'}. 201 -> the created meeting object {id: int, title: string, date: 'YYYY-MM-DD'} (no nulls). 422 -> {errors: {<field>: <message>}} naming 'title' and/or 'date'. 503/500 on save failure -> {error: <clear message>}; nothing persisted.",
+      "story": "S1-create-meeting",
+      "request_fields": [
+        {
+          "name": "title",
+          "required": true,
+          "since_story": "S1-create-meeting",
+          "reconciled_stories": []
+        },
+        {
+          "name": "date",
+          "required": true,
+          "since_story": "S1-create-meeting",
+          "reconciled_stories": []
+        }
+      ]
+    },
+    {
+      "id": "EP2-list-meetings",
+      "method": "GET",
+      "path": "/api/meetings",
+      "shape": "list",
+      "item": "Bare JSON array of meeting objects {id: int, title: string, date: 'YYYY-MM-DD'} (no nulls), all meetings unpaginated, ordered by meeting_date desc then id desc. 503/500 when the database cannot be reached -> {error: <clear message>} (never an empty/partial array).",
+      "story": "S2-list-meetings"
+    },
+    {
+      "id": "EP3-get-meeting",
+      "method": "GET",
+      "path": "/api/meetings/{id}",
+      "shape": "object",
+      "item": "Object {id: int, title: string, date: 'YYYY-MM-DD', actions: [ {id: int, title: string, owner_name: string|null, due_date: 'YYYY-MM-DD'|null, status: 'open'|'in progress'|'done'} ]} (actions may be []). owner_name is null when owner_id is null OR resolves to no people row (departed); the client renders null owner_name as 'Unassigned' and null due_date as 'No due date'. 404 -> {error} for an unknown meeting id. 503/500 when the database cannot be reached -> {error: <clear message>} (never a partial object).",
+      "story": "S3-open-meeting"
+    }
+  ],
+  "nfrs": [
+    {
+      "id": "NFR1-meeting-write-validation",
+      "brief_ref": "R1",
+      "category": "data-integrity",
+      "tier": "product",
+      "applies_to": "S1-create-meeting",
+      "fitness_functions": [
+        {
+          "clause": "POST /api/meetings with empty or whitespace-only title returns 422 with errors.title and inserts no meetings row",
+          "realized_by": [
+            "AC2-missing-title-rejected"
+          ]
+        },
+        {
+          "clause": "POST /api/meetings with missing or non-ISO/impossible date returns 422 with errors.date and inserts no meetings row",
+          "realized_by": [
+            "AC3-missing-or-invalid-date-rejected"
+          ]
+        }
+      ],
+      "hil_status": "accepted",
+      "requirement": "The API validates every meeting write in ONE validation module in the service layer (not ad hoc in routes); a missing/blank title or missing/invalid date is rejected with a field-named message and nothing is saved. (Action-item clauses of R1 belong to F2+.)",
+      "fitness_function": "POST /api/meetings with empty or whitespace-only title returns 422 with errors.title and inserts no meetings row; POST /api/meetings with missing or non-ISO/impossible date returns 422 with errors.date and inserts no meetings row"
+    },
+    {
+      "id": "NFR2-history-loaded-by-migration",
+      "brief_ref": "R2",
+      "category": "data-integrity",
+      "tier": "product",
+      "applies_to": "S2-list-meetings",
+      "fitness_function": "After upgrade head on the paired branch, the imported meetings are present unchanged and GET /api/meetings returns them.",
+      "hil_status": "accepted",
+      "requirement": "The fictional history (meetings, people, action items incl. imperfect rows) is loaded by an Alembic data migration so it reaches prod, staging and every forked branch; no migration rewrites or drops those rows. Owned by the story that first reads history (S2); S1 only creates the meetings schema. S3 adds a second Alembic data migration loading the people + action_items history (incl. unowned, undated and departed-owner rows) unchanged."
+    },
+    {
+      "id": "NFR3-owner-column-unconstrained",
+      "brief_ref": "R3",
+      "category": "data-integrity",
+      "tier": "product",
+      "applies_to": "S3-open-meeting",
+      "fitness_function": "The action_items owner column carries no foreign key and no index on the migrated branch.",
+      "hil_status": "accepted",
+      "requirement": "The action_items.owner_id column has no index and no foreign key until F7, so departed-owner ids stay valid; S3's create_table migration realizes it."
+    },
+    {
+      "id": "NFR4-real-branch-tests",
+      "brief_ref": "R4",
+      "category": "testing",
+      "tier": "platform",
+      "applies_to": "F1-meetings",
+      "fitness_function": "The test session's engine URL resolves to the paired Lakebase branch (postgres), never sqlite/in-memory.",
+      "hil_status": "accepted",
+      "requirement": "All acceptance/integration tests run against the paired Lakebase branch with migrations applied; no mocked/stubbed/in-memory database."
+    },
+    {
+      "id": "NFR5-layering",
+      "brief_ref": "R5",
+      "category": "layering",
+      "tier": "platform",
+      "applies_to": "F1-meetings",
+      "defended_by_gate": "consort-layering-clean",
+      "hil_status": "accepted",
+      "requirement": "Boundary -> service -> repository -> models per layers[].may_import; only repositories touch the session; client talks to the backend only via the JSON API.",
+      "fitness_function": "N/A \u2013 defended deterministically by the consort-layering-clean gate (no per-story fitness test)"
+    },
+    {
+      "id": "NFR6-performance",
+      "brief_ref": "R6",
+      "category": "performance",
+      "tier": "product",
+      "applies_to": "F1-meetings",
+      "fitness_function": "POST /api/meetings, GET /api/meetings and GET /api/meetings/{id} against the paired branch each respond in under 500 ms.",
+      "hil_status": "accepted",
+      "requirement": "Create/list/open meeting API calls complete in under ~500 ms for a single local user with a few hundred items."
+    },
+    {
+      "id": "NFR7-scalability",
+      "brief_ref": "R7",
+      "category": "scalability",
+      "tier": "platform",
+      "applies_to": "F1-meetings",
+      "fitness_function": "With the imported history loaded, GET /api/meetings returns all meetings unpaginated in under 500 ms.",
+      "hil_status": "accepted",
+      "requirement": "Sized for a few dozen meetings, a few hundred items, one local user; no pagination, caching or concurrency work (out of bounds)."
+    },
+    {
+      "id": "NFR8-config-in-env",
+      "brief_ref": "R8",
+      "category": "config-in-env",
+      "tier": "platform",
+      "applies_to": "F1-meetings",
+      "defended_by_gate": "config-in-env",
+      "hil_status": "accepted",
+      "requirement": "DB credentials and config only in .env via the scaffold; nothing secret committed; connection defaults unchanged.",
+      "fitness_function": "N/A \u2013 defended deterministically by the config-in-env gate (no per-story fitness test)"
+    },
+    {
+      "id": "NFR9-observability",
+      "brief_ref": "R9",
+      "category": "observability",
+      "tier": "platform",
+      "applies_to": "F1-meetings",
+      "fitness_function": "GET /api/health returns 200 and a request log line is emitted to the console.",
+      "hil_status": "accepted",
+      "requirement": "Server logs each request and any error to the console (plain logging; no metrics/tracing/structured logging) and exposes the health-check endpoint."
+    },
+    {
+      "id": "NFR10-operability",
+      "brief_ref": "R10",
+      "category": "operability",
+      "tier": "platform",
+      "applies_to": "F1-meetings",
+      "fitness_function": "scripts/run-dev.sh exists and runs alembic upgrade head before starting the app, and the README documents it.",
+      "hil_status": "accepted",
+      "requirement": "Runs with ./scripts/run-dev.sh; config only in .env; migrations (incl. history load) run automatically; README explains running."
+    },
+    {
+      "id": "NFR11-atomic-saves-clear-errors",
+      "brief_ref": "R11",
+      "category": "resilience",
+      "tier": "product",
+      "applies_to": "S1-create-meeting",
+      "fitness_functions": [
+        {
+          "clause": "When the meeting INSERT/commit fails on the real branch, POST /api/meetings returns a 5xx with a clear error message and no meetings row is persisted",
+          "realized_by": [
+            "AC4-save-failure-shows-error-nothing-saved"
+          ]
+        }
+      ],
+      "hil_status": "accepted",
+      "requirement": "A meeting save is one transaction in the service layer; on commit failure or DB unreachable it rolls back, returns a clear error envelope, and the UI shows it with inputs retained. No retries (out of bounds). Action-item owner clause belongs to F2.",
+      "fitness_function": "When the meeting INSERT/commit fails on the real branch, POST /api/meetings returns a 5xx with a clear error message and no meetings row is persisted"
+    },
+    {
+      "id": "NFR12-list-failure-clear-error",
+      "brief_ref": "R11",
+      "category": "resilience",
+      "tier": "product",
+      "applies_to": "S2-list-meetings",
+      "fitness_functions": [
+        {
+          "clause": "When the database cannot be reached, GET /api/meetings returns a 5xx with a clear {error} message and no list body",
+          "realized_by": [
+            "AC2-list-unavailable-shows-error"
+          ]
+        }
+      ],
+      "hil_status": "accepted",
+      "requirement": "A list read failure surfaces a clear error envelope; the client shows error-banner instead of an empty/partial list. No retries.",
+      "fitness_function": "When the database cannot be reached, GET /api/meetings returns a 5xx with a clear {error} message and no list body"
+    },
+    {
+      "id": "NFR13-open-meeting-failure-clear-error",
+      "brief_ref": "R11",
+      "category": "resilience",
+      "tier": "product",
+      "applies_to": "S3-open-meeting",
+      "fitness_functions": [
+        {
+          "clause": "When the database cannot be reached, GET /api/meetings/{id} returns a 5xx with a clear {error} message and no partial meeting body",
+          "realized_by": [
+            "AC6-open-meeting-unavailable-shows-error"
+          ]
+        }
+      ],
+      "fitness_function": "When the database cannot be reached, GET /api/meetings/{id} returns a 5xx with a clear {error} message and no partial meeting body",
+      "hil_status": "accepted",
+      "requirement": "An open-meeting read failure surfaces a clear error envelope; the client shows error-banner instead of an empty/partial meeting page. No retries."
+    },
+    {
+      "id": "NFR14-imported-actions-history",
+      "brief_ref": "R2",
+      "category": "data-integrity",
+      "tier": "product",
+      "applies_to": "S3-open-meeting",
+      "fitness_function": "After upgrade head on the paired branch, the imported action_items (including null-owner, null-due-date and departed-owner rows) are present unchanged and GET /api/meetings/{id} returns them for their meeting.",
+      "hil_status": "accepted",
+      "requirement": "S3's Alembic data migration (down_revision = S3's create people/action_items migration) loads the people + action_items history; imperfect rows are kept as-is."
+    }
+  ],
+  "open_decisions": [
+    {
+      "id": "OD1-departed-owner-display",
+      "question": "Should an imported action owned by a departed person show as 'Unassigned' or as an 'unknown person' on the meeting page? (PO answers at spec gate; affects S3 only.)",
+      "decision_status": "resolved",
+      "resolved_by_story": "S3-open-meeting",
+      "resolution": "Departed owner (owner_id with no matching people row) displays as 'Unassigned', same as a null owner: the service returns owner_name null and the client renders 'Unassigned'. Matches IA; no sibling story renders owners, so no contradiction."
+    },
+    {
+      "id": "OD2-history-load-owner",
+      "question": "Which story/migration owns the imported-history data load (meetings, people, action_items tables) - recommended S2-list-meetings for meetings and S3-open-meeting for people/action_items.",
+      "decision_status": "resolved",
+      "resolved_by_story": "S2-list-meetings",
+      "resolution": "S2 owns an Alembic data migration (down_revision = S1's create meetings migration) that inserts the imported meetings history; S3 owns people/action_items schema + history. Does not contradict S1 (S1 only creates the schema)."
+    }
+  ]
+}

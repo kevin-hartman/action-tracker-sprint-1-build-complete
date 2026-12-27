@@ -1,0 +1,10 @@
+[
+  {
+    "id": "fit-1",
+    "description": "After a status change, GET /api/meetings/{id} against the real branch with imported history returns the meeting's actions including the just-changed status with a median latency under 500 ms over 7-11 warm requests",
+    "ac_id": "AC1-change-status-on-meeting-page",
+    "status": "pending",
+    "kind": "fitness",
+    "nfr_id": "NFR7-scalability"
+  }
+]

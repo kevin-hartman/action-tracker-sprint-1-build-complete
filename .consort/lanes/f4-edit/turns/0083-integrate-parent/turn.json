@@ -1,0 +1,14 @@
+{
+  "ordinal": 83,
+  "step": 0,
+  "label": "integrate-parent",
+  "kind": "integrate-parent",
+  "action": {
+    "kind": "integrate-parent"
+  },
+  "produced": [
+    ".consort/features/F4-edit/integration.json"
+  ],
+  "deleted": [],
+  "snapshotted": false
+}

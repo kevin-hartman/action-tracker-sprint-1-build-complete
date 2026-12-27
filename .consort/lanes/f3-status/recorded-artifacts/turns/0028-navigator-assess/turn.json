@@ -1,0 +1,35 @@
+{
+  "ordinal": 28,
+  "step": 0,
+  "label": "navigator-assess",
+  "kind": "invoke-role",
+  "role": "navigator",
+  "mode": "assess",
+  "story": "S1-set-status-api",
+  "ac": "AC1-any-direction-transition",
+  "action": {
+    "kind": "invoke-role",
+    "role": "navigator",
+    "story": "S1-set-status-api",
+    "buildMode": "assess",
+    "ac": "AC1-any-direction-transition"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/cycles/F3-status/S1-set-status-api/AC1-any-direction-transition/green-failure.json",
+    ".consort/cycles/F3-status/S1-set-status-api/AC1-any-direction-transition/regression-assessment.json",
+    ".consort/cycles/F3-status/S1-set-status-api/AC1-any-direction-transition/superseded-tests.json",
+    ".consort/experiments/F3-status/S1-set-status-api/exp1/outcomes.json",
+    ".consort/table-snapshots.jsonl",
+    ".consort/test-interactions.jsonl",
+    ".consort/test-run.jsonl"
+  ],
+  "deleted": [],
+  "snapshotted": false,
+  "transcript": {
+    "role": "navigator",
+    "model": "opus",
+    "toolCount": 2,
+    "finalTextChars": 703
+  }
+}

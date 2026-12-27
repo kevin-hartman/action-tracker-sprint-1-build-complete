@@ -1,0 +1,19 @@
+# driver (driver) – opus
+
+## Prompt
+
+```
+Make ALL of story S1-set-status-api's failing tests GREEN in one pass (simplest honest code); implement until every one of the story's tests passes, then run the story's tests once. UI track is ON: the UI must adhere to the project design guide at <PROJECT_ROOT>/.consort/design/design-guide.md (+ the design-guide.json tokens). Build to it. RUBRIC (pre-extracted; judge against THIS) :: layer=API | required NFRs, NFR1-status-write-validation; NFR2-history-untouched; NFR6-performance; NFR11-atomic-status-save | request contracts (build validation FROM these), EP1-set-action-status (PATCH /api/actions/{action_id}): required {status}. The rubric above is pre-extracted from <PROJECT_ROOT>/.consort/features/F3-status/architecture.md, <PROJECT_ROOT>/.consort/nfrs.md, and <PROJECT_ROOT>/.consort/design/design-guide.md, open those full files ONLY if you need more detail than it carries (do not re-read them by default). LAYOUT (place/judge code at THESE paths, do not scan for them) :: boundary=app/routes (react) | service=app/services | repository=app/repositories | models=app/models | infrastructure=app/database.py. RUN/REACHABILITY :: python project – source under app/. To confirm the app boots or is reachable, run `uv run uvicorn app.main:app` and GET the health path over HTTP. Reachability is an HTTP response, never just an import succeeding. TESTS :: this story's behavior tests are under tests/step_defs/ (one file per story). Iterate against the single failing test while fixing; the honest-GREEN full run is the authoritative verify. Be terse: produce ONLY the required artifact file(s) on disk, then stop with at most a one-line confirmation. Do NOT print a plan, a summary of what you did, rationale, tables, or restate the artifacts to stdout, that output is wasted latency. The files on disk are the deliverable, not your prose.
+```
+
+## Tools used
+
+- Bash {"command":"ls app app/* tests/step_defs tests/features 2>/dev/null; ls tests; git status --short","description":"Survey app layout and story test files"}
+- Bash {"command":"cat tests/features/S1-set-status-api.feature tests/step_defs/test_set_status.py tests/test_set_status_fitness.py; echo ====; cat app/routes/actions.py app/services/action_status_service.py app/repositories/action_repository.py app/models/action_item.py; git diff app/main.py","description":"Read story tests, feature, and existing action code"}
+- Bash {"command":"for f in app/routes/actions.py app/services/action_status_service.py app/repositories/action_repository.py app/models/action_item.py app/services/common.py app/routes/meetings.py app/main.py app/services/action_service.py app/repositories/session.py; do echo \"--- $f\"; cat $f; done; git diff app/main.py","description":"Read existing action route/service/repo/model and main diff"}
+- Bash {"command":"uv run pytest tests/step_defs/test_set_status.py tests/test_set_status_fitness.py -q 2>&1 | tail -30","description":"Run the story's behavior and fitness tests","timeout":300000}
+- Bash {"command":"./scripts/lk consort-response-formatter --role driver --feature F3-status --story S1-set-status-api 2>&1 | tail -15; ./scripts/lk consort-log --role driver --feature F3-status --cycle S1-set-status-api --level info --event reasoning --message \"GREEN: PATCH /api/actions/{id} route->ActionStatusService (allowed-set validation, 422 errors.status)->ActionRepository (UPDATE status only, atomic commit/rollback, 503 on save failure); 24/24 story tests pass\" 2>&1 | tail -3","description":"Run layering/ux self-check and log driver reasoning","timeout":180000}
+
+## Final reasoning
+
+All 24 tests for S1-set-status-api pass, and I didn't need to write any new code. The `PATCH /api/actions/{action_id}` route, service, repository and router registration were already in the working tree, uncommitted, when I started. The layering and design self-check also passes.

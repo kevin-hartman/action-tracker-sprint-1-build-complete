@@ -1,0 +1,7 @@
+{
+  "tests": [
+    "client/tests/e2e/reject-departed-owner.spec.ts"
+  ],
+  "reason": "Test-authoring fix (the app is correct; edit ONLY these test files, per the repair directive): In client/tests/e2e/reject-departed-owner.spec.ts insert 'await page.unrouteAll({ behavior: \"ignoreErrors\" });' immediately before 'await page.reload();' (line 26), so the post-reload verification reads the real people list and no route callback outlives the test. Change nothing else; no app code change.",
+  "refactored": true
+}

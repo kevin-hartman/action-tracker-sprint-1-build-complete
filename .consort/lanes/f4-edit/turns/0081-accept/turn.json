@@ -1,0 +1,16 @@
+{
+  "ordinal": 81,
+  "step": 0,
+  "label": "accept",
+  "kind": "accept",
+  "story": "S3-reject-invalid-edit",
+  "action": {
+    "kind": "accept",
+    "story": "S3-reject-invalid-edit"
+  },
+  "produced": [
+    ".consort/features/F4-edit/pipeline.json"
+  ],
+  "deleted": [],
+  "snapshotted": false
+}

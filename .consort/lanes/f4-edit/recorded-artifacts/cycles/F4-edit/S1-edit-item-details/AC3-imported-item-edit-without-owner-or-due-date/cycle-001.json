@@ -1,0 +1,29 @@
+{
+  "cycle_id": "cycle-001",
+  "feature_id": "F4-edit",
+  "story_id": "S1-edit-item-details",
+  "ac_id": "AC3-imported-item-edit-without-owner-or-due-date",
+  "test_id": "T19",
+  "test_description": "PUT /api/actions/{id} with a new title and null owner_id and due_date on an imported null-owner/null-due action returns 200 with the new title and null owner_id and due_date",
+  "experiment_slug": "exp1",
+  "branch_id": "experiment-s1-edit-item-details-exp1",
+  "red_at": "2026-12-27T08:59:36.430Z",
+  "layer": "API",
+  "test_ids": [
+    "T19",
+    "T20",
+    "T21",
+    "T22",
+    "T23",
+    "T24",
+    "T25",
+    "T26",
+    "T27",
+    "T28",
+    "T29",
+    "T30"
+  ],
+  "chunk": "API-1",
+  "green_at": "2026-12-27T09:01:43.079Z",
+  "navigator_verdict": "passed"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "AC1-create-meeting-succeeds",
+  "given": "the organizer is on the create-meeting form",
+  "when": "they enter a valid title and date and submit",
+  "then": "the form confirms the meeting was created and the new meeting, with that title and date, is persisted and retrievable",
+  "status": "passing",
+  "layer": "E2E",
+  "ui_seams": [
+    "create-meeting-form",
+    "meeting-title-input",
+    "meeting-date-input",
+    "create-meeting-submit",
+    "toast-success",
+    "meeting-row"
+  ],
+  "api_contract_id": "EP1-create-meeting",
+  "architectural_notes": "E2E client<->server round-trip: MeetingsPage create-meeting-form POSTs EP1-create-meeting via client/api -> app/routes (boundary, JSON only) -> app/services meeting service -> app/repositories meeting repository -> app/models/meeting.py; the client renders toast-success and the new meeting-row from the real 201 response. Persistence verified against the paired Lakebase branch (no mocks); transaction owned by the service layer."
+}

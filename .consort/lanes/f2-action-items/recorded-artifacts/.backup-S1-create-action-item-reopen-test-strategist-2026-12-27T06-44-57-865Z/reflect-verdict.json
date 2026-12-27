@@ -1,0 +1,4 @@
+{"version":1,"passed":false,"findings":[
+{"owner":"test-strategist","detail":"Required product-tier NFR3-history-untouched has no fitness test in S1's test-list (imported null-owner/null-due/departed-owner action_items rows unchanged after upgrade head; F2 adds no rewriting migration). Add a fitness item with nfr_id NFR3-history-untouched.","ac_ids":["AC1-create-open-item"]},
+{"owner":"test-strategist","detail":"Required product-tier NFR4-owner-column-unconstrained has no fitness test in S1's test-list (action_items.owner_id still has no FK and no index after F2, inspected on the migrated branch). Add a fitness item with nfr_id NFR4-owner-column-unconstrained.","ac_ids":["AC3-reject-bad-owner"]}
+]}

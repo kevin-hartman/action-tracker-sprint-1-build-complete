@@ -1,0 +1,25 @@
+{
+  "ordinal": 55,
+  "step": 0,
+  "label": "await-acceptance",
+  "kind": "await-acceptance",
+  "story": "S3-open-meeting",
+  "action": {
+    "kind": "await-acceptance",
+    "story": "S3-open-meeting"
+  },
+  "produced": [
+    ".consort/cycles/F1-meetings/S3-open-meeting/review.json",
+    ".consort/deploy/local.pid",
+    ".consort/features/F1-meetings/pipeline.json",
+    ".consort/features/F1-meetings/stories/S3-open-meeting/deploy-evidence.json",
+    ".consort/table-snapshots.jsonl",
+    ".consort/test-interactions.jsonl",
+    ".consort/test-run.jsonl",
+    "client/playwright-report/index.html"
+  ],
+  "deleted": [
+    ".consort/turn-in-flight.json"
+  ],
+  "snapshotted": false
+}

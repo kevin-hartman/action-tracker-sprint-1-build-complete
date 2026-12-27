@@ -1,0 +1,28 @@
+{
+  "ordinal": 22,
+  "step": 0,
+  "label": "ux-designer-ia",
+  "kind": "invoke-role",
+  "role": "ux-designer",
+  "mode": "ia",
+  "story": "S3-open-meeting",
+  "action": {
+    "kind": "invoke-role",
+    "role": "ux-designer",
+    "mode": "ia",
+    "story": "S3-open-meeting"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/design/ia.md",
+    ".consort/turn-in-flight.json"
+  ],
+  "deleted": [],
+  "snapshotted": false,
+  "transcript": {
+    "role": "ux-designer",
+    "model": "opus",
+    "toolCount": 3,
+    "finalTextChars": 354
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "id": "F4-edit",
+  "name": "Edit an action item and reassign its owner",
+  "status": "draft",
+  "tdd_mode": "N=1",
+  "stories": [
+    "S1-edit-item-details",
+    "S2-reassign-owner",
+    "S3-reject-invalid-edit"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "feature_id": "F3-status",
+  "target": "local",
+  "url": "http://127.0.0.1:8396/health",
+  "reachable": true,
+  "verify": {
+    "passed": true,
+    "command": "./scripts/run-tests.sh",
+    "summary": "feature-verify passed against the running app"
+  },
+  "lakebase_branch": "feature-f3-status",
+  "deployed_at": "2026-12-27T08:27:39.084Z"
+}

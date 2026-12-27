@@ -1,0 +1,91 @@
+{
+  "turns": [
+    {
+      "ordinal": 0,
+      "step": 0,
+      "label": "product-owner-intake",
+      "kind": "invoke-role",
+      "role": "product-owner",
+      "mode": "intake",
+      "dir": "0000-product-owner-intake",
+      "producedCount": 4,
+      "deletedCount": 0,
+      "hasTranscript": true
+    },
+    {
+      "ordinal": 1,
+      "step": 0,
+      "label": "ux-designer-establish",
+      "kind": "invoke-role",
+      "role": "ux-designer",
+      "mode": "establish",
+      "dir": "0001-ux-designer-establish",
+      "producedCount": 11,
+      "deletedCount": 0,
+      "hasTranscript": true
+    },
+    {
+      "ordinal": 2,
+      "step": 0,
+      "label": "gate-intake",
+      "kind": "approve-intake-gate",
+      "dir": "0002-gate-intake",
+      "producedCount": 1,
+      "deletedCount": 1
+    },
+    {
+      "ordinal": 3,
+      "step": 0,
+      "label": "spec-author-propose",
+      "kind": "invoke-role",
+      "role": "spec-author",
+      "mode": "propose",
+      "dir": "0003-spec-author-propose",
+      "producedCount": 3,
+      "deletedCount": 0,
+      "hasTranscript": true
+    },
+    {
+      "ordinal": 4,
+      "step": 0,
+      "label": "architect-reviewer-estimate",
+      "kind": "invoke-role",
+      "role": "architect-reviewer",
+      "mode": "estimate",
+      "dir": "0004-architect-reviewer-estimate",
+      "producedCount": 4,
+      "deletedCount": 0,
+      "hasTranscript": true
+    },
+    {
+      "ordinal": 5,
+      "step": 0,
+      "label": "approve-backlog-gate",
+      "kind": "approve-backlog-gate",
+      "dir": "0005-approve-backlog-gate",
+      "producedCount": 2,
+      "deletedCount": 1
+    },
+    {
+      "ordinal": 6,
+      "step": 0,
+      "label": "product-owner-author-requests",
+      "kind": "invoke-role",
+      "role": "product-owner",
+      "mode": "author-requests",
+      "dir": "0006-product-owner-author-requests",
+      "producedCount": 5,
+      "deletedCount": 0,
+      "hasTranscript": true
+    },
+    {
+      "ordinal": 7,
+      "step": 0,
+      "label": "gate-plan",
+      "kind": "approve-plan-gate",
+      "dir": "0007-gate-plan",
+      "producedCount": 2,
+      "deletedCount": 0
+    }
+  ]
+}

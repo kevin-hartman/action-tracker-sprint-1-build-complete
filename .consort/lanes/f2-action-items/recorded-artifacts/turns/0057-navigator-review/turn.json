@@ -1,0 +1,39 @@
+{
+  "ordinal": 57,
+  "step": 0,
+  "label": "navigator-review",
+  "kind": "invoke-role",
+  "role": "navigator",
+  "mode": "review",
+  "story": "S1-create-action-item",
+  "action": {
+    "kind": "invoke-role",
+    "role": "navigator",
+    "story": "S1-create-action-item",
+    "buildMode": "review"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/cycles/F2-action-items/S1-create-action-item/AC3-reject-bad-owner/cycle-001.json",
+    ".consort/cycles/F2-action-items/S1-create-action-item/AC3-reject-bad-owner/superseded-tests.json",
+    ".consort/cycles/F2-action-items/S1-create-action-item/review-verdict.json",
+    ".consort/experiments/F2-action-items/S1-create-action-item/exp1/outcomes.json",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/acs/AC3-reject-bad-owner.json",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/acs/AC6-failed-save-atomic.json",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/test-list-per-story.json",
+    ".consort/features/F2-action-items/test-list.json",
+    ".consort/features/F2-action-items/test-list.md",
+    ".consort/table-snapshots.jsonl",
+    ".consort/test-interactions.jsonl",
+    ".consort/test-run.jsonl",
+    ".consort/turn-in-flight.json"
+  ],
+  "deleted": [],
+  "snapshotted": false,
+  "transcript": {
+    "role": "navigator",
+    "model": "sonnet",
+    "toolCount": 2,
+    "finalTextChars": 202
+  }
+}

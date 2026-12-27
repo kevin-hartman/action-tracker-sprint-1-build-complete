@@ -1,0 +1,122 @@
+{
+  "feature_id": "F2-action-items",
+  "tables": [
+    {
+      "name": "people",
+      "columns": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false,
+          "default": "gen_random_uuid()",
+          "description": "Surrogate primary key"
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "nullable": false,
+          "description": "Person name (PI6)"
+        },
+        {
+          "name": "left_at",
+          "type": "timestamptz",
+          "nullable": true,
+          "description": "Set when the person has left; owner then shown as Unassigned (AC4)"
+        }
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "action_items",
+      "columns": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false,
+          "default": "gen_random_uuid()",
+          "description": "Surrogate primary key"
+        },
+        {
+          "name": "meeting_id",
+          "type": "uuid",
+          "nullable": false,
+          "description": "Owning meeting (PI7)"
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "nullable": false,
+          "description": "Action title (PI8)"
+        },
+        {
+          "name": "owner_id",
+          "type": "uuid",
+          "nullable": true,
+          "description": "Owner; NULL = unassigned (AC2)"
+        },
+        {
+          "name": "due_date",
+          "type": "date",
+          "nullable": true,
+          "description": "Due date; NULL = no due date (AC3)"
+        },
+        {
+          "name": "status",
+          "type": "text",
+          "nullable": false,
+          "default": "'open'",
+          "description": "open | in progress | done (PI9)"
+        }
+      ],
+      "primary_key": [
+        "id"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "meeting_id"
+          ],
+          "references_table": "meetings",
+          "references_columns": [
+            "id"
+          ],
+          "on_delete": "cascade"
+        },
+        {
+          "columns": [
+            "owner_id"
+          ],
+          "references_table": "people",
+          "references_columns": [
+            "id"
+          ],
+          "on_delete": "set null"
+        }
+      ],
+      "checks": [
+        {
+          "name": "ck_action_items_status",
+          "expression": "status IN ('open', 'in progress', 'done')"
+        }
+      ],
+      "indexes": [
+        {
+          "name": "ix_action_items_meeting_id",
+          "columns": [
+            "meeting_id"
+          ],
+          "description": "Serves AP2-actions-by-meeting (WHERE meeting_id = ?) and FK lookups"
+        }
+      ]
+    }
+  ],
+  "schema_changes": [],
+  "realizes_invariants": [
+    "PI1-action-create-atomic"
+  ],
+  "addresses_access_patterns": [
+    "AP1-current-people-by-name"
+  ]
+}

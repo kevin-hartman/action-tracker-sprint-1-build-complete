@@ -1,0 +1,24 @@
+{
+  "ordinal": 54,
+  "step": 0,
+  "label": "raise-to-hil",
+  "kind": "raise-to-hil",
+  "story": "S1-create-action-item",
+  "action": {
+    "kind": "raise-to-hil",
+    "reason": "GREEN verify failed for T39 (AC3-reject-bad-owner) in F2-action-items/S1-create-action-item after 3 self-heal round(s) – Test-authoring smell, not an app defect: tests/test_create_action_fitness.py:40 _never_written uses patch(SVC_ADD) as a reject-before-DB spy, which is the ONE permitted mock, but its add.assert_not_called() sits outside the with-block after other assertions (line 44), so the backend-test-mock detector does not recognize it as a never-called spy and flags it as a happy-path mock. The unused MagicMock import also reads as a mock stand-in. App code is correct.: TEST-AUTHORING-SMELL: the test file(s) below carry authoring defects from the issue #199 catalog. The APP code is not the defect – do NOT route a Driver code repair; the test's AUTHOR fixes these in the test (a flaky strict-mode collision / TDZ / unsatisfiable table ref cannot be greened by changing the app):\n  [backend-test-mock] tests/test_create_action_fitness.py:40  with patch(SVC_ADD) as add:\n      fix: a backend pytest test replaces the repository/session/service with a unittest.mock stand-in (MagicMock/Mock/create_autospec, patch/patch.object, mocker.patch, monkeypatch.setattr) and exercises a HAPPY path against it. Kit principle: NEVER mock when a real counterpart exists — backend tests run against the REAL paired Lakebase branch. A mocked row lies about the data (e.g. a MagicMock `due_date` breaks the moment later code reads it), so the test passes while the real path is untested. Rewrite it against the real DB: use the project's db/session/client fixtures, create the rows the test needs, call the real service/route, assert on what the DB holds. The ONE allowed mock is a reject-before-DB spy: a mock asserted NEVER called (assert_not_called / call_count == 0) to prove a refused write never reached the database.",
+    "source": "driver-green",
+    "story": "S1-create-action-item"
+  },
+  "produced": [
+    ".consort/cycles/F2-action-items/S1-create-action-item/AC3-reject-bad-owner/green-failure.json",
+    ".consort/escalations/driver-green__F2-action-items__S1-create-action-item.json",
+    ".consort/escalations/driver-green__F2-action-items__S1-create-action-item__AC3-reject-bad-owner.json",
+    ".consort/experiments/F2-action-items/S1-create-action-item/exp1/outcomes.json",
+    ".consort/table-snapshots.jsonl",
+    ".consort/test-interactions.jsonl",
+    ".consort/test-run.jsonl"
+  ],
+  "deleted": [],
+  "snapshotted": false
+}

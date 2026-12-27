@@ -1,0 +1,3 @@
+REVISE (Product Owner): blocking smell "reflect-ia-defect": reflection gate: IA says action-owner-select options are ALL people on record, but OD1/AC3 make a person with left_at set an invalid owner (422 errors.owner_id). The IA control would offer departed people the user can pick, which then fail. IA must say the select lists only CURRENT people (left_at IS NULL), matching OD1 and the S2 note that its dropdown lists the same current people.
+
+Re-author this story's architectural annotations + architecture.json to address the above. Do NOT re-emit the same overlap/redundancy; if no honest, not-already-delivered behavior remains, say so as an open question rather than fabricating one.

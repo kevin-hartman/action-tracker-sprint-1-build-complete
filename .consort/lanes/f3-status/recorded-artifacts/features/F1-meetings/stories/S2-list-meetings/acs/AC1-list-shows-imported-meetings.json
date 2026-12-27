@@ -1,0 +1,15 @@
+{
+  "id": "AC1-list-shows-imported-meetings",
+  "given": "the imported meeting history is present in the database",
+  "when": "a team member opens the meetings list page",
+  "then": "every meeting is listed, each showing its title and date as text",
+  "status": "passing",
+  "layer": "E2E",
+  "architectural_notes": "E2E client<->server read: MeetingsPage loads on open via client/api GET EP2-list-meetings -> app/routes (boundary, JSON only) -> app/services meeting service list_meetings -> app/repositories meeting repository (sole session user) -> app/models/meeting.py; the client renders one meeting-row per item with title + date text. History arrives via S2's Alembic data migration (NFR2, resolves OD2) and is verified against the paired Lakebase branch, no mocks; the e2e can also own state by creating a meeting via EP1 and asserting it is listed.",
+  "ui_seams": [
+    "meeting-list",
+    "meeting-row",
+    "meeting-link"
+  ],
+  "api_contract_id": "EP2-list-meetings"
+}

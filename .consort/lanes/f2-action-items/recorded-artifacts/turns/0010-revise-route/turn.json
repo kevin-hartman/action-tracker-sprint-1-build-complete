@@ -1,0 +1,33 @@
+{
+  "ordinal": 10,
+  "step": 0,
+  "label": "revise-route",
+  "kind": "revise-route",
+  "role": "spec-author",
+  "story": "S1-create-action-item",
+  "action": {
+    "kind": "revise-route",
+    "story": "S1-create-action-item",
+    "role": "spec-author",
+    "gate": "spec",
+    "reason": "blocking smell \"reflect-spec-defect\": reflection gate: AC5 says reject a status 'that is not a valid action status', but NFR R1 defines valid statuses as open, in progress and done. OD2 and test T23/T24 reject everything except 'open'. So AC5's wording implies 'in progress' and 'done' are accepted on create, and the tests reject them. Reword AC5 to say any status other than 'open' is rejected on create (per OD2), and make the T23/T24 example values match.",
+    "source": "smell:reflect-spec-defect"
+  },
+  "produced": [
+    ".consort/features/F2-action-items/.handback/spec-author.S1-create-action-item.md",
+    ".consort/features/F2-action-items/pipeline.json",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/spec-revise-scope.json",
+    ".consort/features/F2-action-items/test-list.json",
+    ".consort/smells.json"
+  ],
+  "deleted": [
+    ".consort/features/F2-action-items/stories/S1-create-action-item/acs/AC5-reject-invalid-status.json",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/acs/AC5-reject-invalid-status.md",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/analyst-ordered.json",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/reflect-verdict.json",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/test-list-patch.json",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/test-list-per-story.json",
+    ".consort/turn-in-flight.json"
+  ],
+  "snapshotted": false
+}

@@ -1,0 +1,20 @@
+{
+  "ordinal": 37,
+  "step": 0,
+  "label": "cut-experiment",
+  "kind": "cut-experiment",
+  "story": "S2-set-status-ui",
+  "action": {
+    "kind": "cut-experiment",
+    "story": "S2-set-status-ui"
+  },
+  "produced": [
+    ".consort/experiments/F3-status/S2-set-status-ui/exp1/branch.txt",
+    ".consort/experiments/F3-status/S2-set-status-ui/exp1/notes.md",
+    ".consort/experiments/F3-status/S2-set-status-ui/exp1/outcomes.json",
+    ".consort/experiments/F3-status/S2-set-status-ui/exp1/timeline.json",
+    ".consort/features/F3-status/pipeline.json"
+  ],
+  "deleted": [],
+  "snapshotted": false
+}

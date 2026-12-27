@@ -1,0 +1,31 @@
+{
+  "ordinal": 17,
+  "step": 0,
+  "label": "architect-reviewer",
+  "kind": "invoke-role",
+  "role": "architect-reviewer",
+  "story": "S2-reassign-owner",
+  "action": {
+    "kind": "invoke-role",
+    "role": "architect-reviewer",
+    "story": "S2-reassign-owner"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/features/F4-edit/architecture.json",
+    ".consort/features/F4-edit/architecture.md",
+    ".consort/features/F4-edit/stories/S2-reassign-owner/acs/AC1-edit-form-owner-dropdown.json",
+    ".consort/features/F4-edit/stories/S2-reassign-owner/acs/AC2-reassigned-owner-persists-after-reload.json",
+    ".consort/features/F4-edit/stories/S2-reassign-owner/acs/AC3-assign-owner-to-unowned-imported-item.json",
+    ".consort/features/F4-edit/stories/S2-reassign-owner/ia-coverage.json",
+    ".consort/turn-in-flight.json"
+  ],
+  "deleted": [],
+  "snapshotted": false,
+  "transcript": {
+    "role": "architect-reviewer",
+    "model": "opus",
+    "toolCount": 5,
+    "finalTextChars": 1230
+  }
+}

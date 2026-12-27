@@ -1,0 +1,37 @@
+{
+  "ordinal": 38,
+  "step": 0,
+  "label": "navigator",
+  "kind": "invoke-role",
+  "role": "navigator",
+  "story": "S2-set-status-ui",
+  "action": {
+    "kind": "invoke-role",
+    "role": "navigator",
+    "story": "S2-set-status-ui"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/table-snapshots.jsonl",
+    ".consort/test-interactions.jsonl",
+    ".consort/test-run.jsonl",
+    "client/tests/components/ActionRow.save-failure.test.tsx",
+    "client/tests/components/ActionRow.set-status.test.tsx",
+    "client/tests/components/ActionRow.status-keyboard.test.tsx",
+    "client/tests/components/ActionRow.status-label.test.tsx",
+    "client/tests/components/status-support.tsx",
+    "client/tests/e2e/set-status-keyboard.spec.ts",
+    "client/tests/e2e/set-status-labels.spec.ts",
+    "client/tests/e2e/set-status-support.ts",
+    "client/tests/e2e/set-status.spec.ts",
+    "tests/test_set_status_fitness.py"
+  ],
+  "deleted": [],
+  "snapshotted": false,
+  "transcript": {
+    "role": "navigator",
+    "model": "sonnet",
+    "toolCount": 7,
+    "finalTextChars": 1042
+  }
+}

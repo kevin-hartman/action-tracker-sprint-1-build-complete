@@ -1,0 +1,20 @@
+{
+  "id": "AC2-list-unavailable-shows-error",
+  "given": "the database cannot be reached",
+  "when": "a team member opens the meetings list page",
+  "then": "a clear error message is shown instead of an empty or partial list",
+  "status": "passing",
+  "independence": {
+    "distinct_from_prior": true,
+    "rationale": "Failure path of reading the list; can be RED while the happy-path list is GREEN."
+  },
+  "layer": "E2E",
+  "architectural_notes": "E2E-layer (client-visible): on an EP2 failure response the client renders error-banner (role=alert) in place of meeting-list with no meeting-row, verified by component tests rendering MeetingsPage against a rejected request. The server half is an API test: the repository's DB error propagates through the service, the boundary maps it to EP2's 503 {error} body and logs it (NFR12, NFR9); no retries.",
+  "ui_seams": [
+    "error-banner",
+    "meeting-list",
+    "meeting-row"
+  ],
+  "api_contract_id": "EP2-list-meetings",
+  "e2e_exempt_reason": "DB-unreachable cannot be induced in the shared deployed app without forbidden endpoint mocking; covered by component tests + an API test"
+}

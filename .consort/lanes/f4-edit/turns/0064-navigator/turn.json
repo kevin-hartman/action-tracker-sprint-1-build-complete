@@ -1,0 +1,39 @@
+{
+  "ordinal": 64,
+  "step": 0,
+  "label": "navigator",
+  "kind": "invoke-role",
+  "role": "navigator",
+  "story": "S2-reassign-owner",
+  "action": {
+    "kind": "invoke-role",
+    "role": "navigator",
+    "story": "S2-reassign-owner"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/cycles/F4-edit/S2-reassign-owner/AC1-edit-form-owner-dropdown/cycle-001.json",
+    ".consort/deploy/serve-registry.json",
+    ".consort/experiments/F4-edit/S2-reassign-owner/exp1/outcomes.json",
+    ".consort/features/F4-edit/stories/S2-reassign-owner/acs/AC1-edit-form-owner-dropdown.json",
+    ".consort/features/F4-edit/stories/S2-reassign-owner/acs/AC2-reassigned-owner-persists-after-reload.json",
+    ".consort/features/F4-edit/stories/S2-reassign-owner/test-list-per-story.json",
+    ".consort/features/F4-edit/test-list.json",
+    ".consort/features/F4-edit/test-list.md",
+    ".consort/table-snapshots.jsonl",
+    ".consort/test-interactions.jsonl",
+    ".consort/test-run.jsonl",
+    "client/playwright-report/index.html",
+    "tests/test_reassign_owner.py"
+  ],
+  "deleted": [
+    ".consort/deploy/local.pid"
+  ],
+  "snapshotted": false,
+  "transcript": {
+    "role": "navigator",
+    "model": "sonnet",
+    "toolCount": 4,
+    "finalTextChars": 434
+  }
+}

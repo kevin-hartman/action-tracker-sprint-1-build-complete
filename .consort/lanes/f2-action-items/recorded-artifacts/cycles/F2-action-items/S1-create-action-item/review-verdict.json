@@ -1,0 +1,1 @@
+{"refactor": true, "notes": "consort-layering-clean flags DRY: duplicated 6-line blocks (x3) between app/services/action_service.py and app/services/meeting_service.py; extract a shared helper."}

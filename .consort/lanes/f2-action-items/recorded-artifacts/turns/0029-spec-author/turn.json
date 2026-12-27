@@ -1,0 +1,36 @@
+{
+  "ordinal": 29,
+  "step": 0,
+  "label": "spec-author",
+  "kind": "invoke-role",
+  "role": "spec-author",
+  "story": "S2-add-item-from-meeting-page",
+  "action": {
+    "kind": "invoke-role",
+    "role": "spec-author",
+    "story": "S2-add-item-from-meeting-page"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/features/F2-action-items/feature-spec.md",
+    ".consort/features/F2-action-items/stories/S2-add-item-from-meeting-page/acs/AC1-owner-dropdown-lists-people.json",
+    ".consort/features/F2-action-items/stories/S2-add-item-from-meeting-page/acs/AC1-owner-dropdown-lists-people.md",
+    ".consort/features/F2-action-items/stories/S2-add-item-from-meeting-page/acs/AC2-submit-shows-open-item-in-list.json",
+    ".consort/features/F2-action-items/stories/S2-add-item-from-meeting-page/acs/AC2-submit-shows-open-item-in-list.md",
+    ".consort/features/F2-action-items/stories/S2-add-item-from-meeting-page/acs/AC3-missing-owner-error-next-to-field.json",
+    ".consort/features/F2-action-items/stories/S2-add-item-from-meeting-page/acs/AC3-missing-owner-error-next-to-field.md",
+    ".consort/features/F2-action-items/stories/S2-add-item-from-meeting-page/acs/AC4-bad-due-date-error-next-to-field.json",
+    ".consort/features/F2-action-items/stories/S2-add-item-from-meeting-page/acs/AC4-bad-due-date-error-next-to-field.md",
+    ".consort/features/F2-action-items/stories/S2-add-item-from-meeting-page/acs/AC5-failed-save-clear-error.json",
+    ".consort/features/F2-action-items/stories/S2-add-item-from-meeting-page/acs/AC5-failed-save-clear-error.md",
+    ".consort/turn-in-flight.json"
+  ],
+  "deleted": [],
+  "snapshotted": false,
+  "transcript": {
+    "role": "spec-author",
+    "model": "opus",
+    "toolCount": 4,
+    "finalTextChars": 138
+  }
+}

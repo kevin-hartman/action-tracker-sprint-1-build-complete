@@ -1,0 +1,27 @@
+{
+  "cycle_id": "cycle-001",
+  "feature_id": "F4-edit",
+  "story_id": "S3-reject-invalid-edit",
+  "ac_id": "AC1-invalid-due-date-field-message",
+  "test_id": "T54",
+  "test_description": "ActionService.edit called with its injected session and a non-date due_date raises a validation error without reaching the repository UPDATE (patched, assert-not-called)",
+  "experiment_slug": "exp1",
+  "branch_id": "experiment-s3-reject-invalid-edit-exp1",
+  "red_at": "2026-12-27T09:22:07.987Z",
+  "layer": "E2E",
+  "test_ids": [
+    "T54",
+    "T56",
+    "T57",
+    "T58",
+    "T59",
+    "T60",
+    "T61",
+    "T63",
+    "T64",
+    "T65"
+  ],
+  "chunk": "E2E-1",
+  "green_at": "2026-12-27T09:25:43.037Z",
+  "navigator_verdict": "passed"
+}

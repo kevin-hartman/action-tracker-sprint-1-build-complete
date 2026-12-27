@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "feature_id": "F1-meetings",
+  "stories": {
+    "S1-create-meeting": {
+      "status": "done",
+      "acceptance": {
+        "decision": "accepted",
+        "history": [
+          {
+            "decision": "revise",
+            "at": "2026-12-27T05:03:33.317Z",
+            "approver": "human-proxy",
+            "reason": "blocking smell \"reflect-architecture-defect\": reflection gate: AC4 outcome is client-visible ('a clear error is shown to the organizer': form-error + toast-error with inputs retained per IA) but its layer is API. Its notes claim component tests cover the client rendering, yet the test-list has none, and a component test is only accepted on an E2E-layer AC. Re-layer AC4 to E2E (keep its API-level tests T22-T25) so the client error rendering can be anchored."
+          },
+          {
+            "decision": "revise",
+            "at": "2026-12-27T05:04:23.637Z",
+            "approver": "human-proxy",
+            "reason": "blocking smell \"reflect-testlist-defect\": reflection gate: AC4's client-visible outcome (form-error role=alert + toast-error, title/date inputs retained) has no covering test. Its architectural_notes say component tests cover it, but T22-T25 are all server-side. Add a kind:component test in client/tests/components/CreateMeetingForm.test.tsx for form-error, toast-error and retained inputs. Don't stub the endpoint or fetch; use a real failure that needs no mock, or render with the failure state already applied as props."
+          },
+          {
+            "decision": "accepted",
+            "at": "2026-12-27T05:19:10.820Z",
+            "approver": "human-proxy"
+          }
+        ],
+        "approver": "human-proxy",
+        "at": "2026-12-27T05:19:10.820Z",
+        "reason": "blocking smell \"reflect-testlist-defect\": reflection gate: AC4's client-visible outcome (form-error role=alert + toast-error, title/date inputs retained) has no covering test. Its architectural_notes say component tests cover it, but T22-T25 are all server-side. Add a kind:component test in client/tests/components/CreateMeetingForm.test.tsx for form-error, toast-error and retained inputs. Don't stub the endpoint or fetch; use a real failure that needs no mock, or render with the failure state already applied as props."
+      },
+      "gate": {
+        "status": "approved",
+        "history": [
+          {
+            "action": "approved",
+            "at": "2026-12-27T05:11:26.437Z",
+            "approver": "human-proxy"
+          }
+        ],
+        "approver": "human-proxy",
+        "approved_at": "2026-12-27T05:11:26.437Z"
+      },
+      "experiment": {
+        "slug": "exp1",
+        "branch": "experiment-s1-create-meeting-exp1",
+        "parent": "feature-f1-meetings",
+        "n": 1,
+        "status": "merged",
+        "cut_at": "2026-12-27T05:11:39.516Z",
+        "design_fingerprint": "760e1d84fd6f3590",
+        "closed_at": "2026-12-27T05:19:10.820Z"
+      }
+    },
+    "S2-list-meetings": {
+      "status": "done",
+      "gate": {
+        "status": "approved",
+        "history": [
+          {
+            "action": "approved",
+            "at": "2026-12-27T05:11:26.645Z",
+            "approver": "human-proxy"
+          }
+        ],
+        "approver": "human-proxy",
+        "approved_at": "2026-12-27T05:11:26.645Z"
+      },
+      "experiment": {
+        "slug": "exp1",
+        "branch": "experiment-s2-list-meetings-exp1",
+        "parent": "feature-f1-meetings",
+        "n": 1,
+        "status": "merged",
+        "cut_at": "2026-12-27T05:19:20.444Z",
+        "design_fingerprint": "f5c4d1d0fc0e0952",
+        "closed_at": "2026-12-27T05:26:55.981Z"
+      },
+      "acceptance": {
+        "decision": "accepted",
+        "history": [
+          {
+            "decision": "accepted",
+            "at": "2026-12-27T05:26:55.981Z",
+            "approver": "human-proxy"
+          }
+        ],
+        "approver": "human-proxy",
+        "at": "2026-12-27T05:26:55.981Z"
+      }
+    },
+    "S3-open-meeting": {
+      "status": "done",
+      "gate": {
+        "status": "approved",
+        "history": [
+          {
+            "action": "approved",
+            "at": "2026-12-27T05:11:26.859Z",
+            "approver": "human-proxy"
+          }
+        ],
+        "approver": "human-proxy",
+        "approved_at": "2026-12-27T05:11:26.859Z"
+      },
+      "experiment": {
+        "slug": "exp1",
+        "branch": "experiment-s3-open-meeting-exp1",
+        "parent": "feature-f1-meetings",
+        "n": 1,
+        "status": "merged",
+        "cut_at": "2026-12-27T05:27:05.718Z",
+        "design_fingerprint": "a5a145bb86e2b196",
+        "closed_at": "2026-12-27T05:37:34.167Z"
+      },
+      "acceptance": {
+        "decision": "accepted",
+        "history": [
+          {
+            "decision": "accepted",
+            "at": "2026-12-27T05:37:34.167Z",
+            "approver": "human-proxy"
+          }
+        ],
+        "approver": "human-proxy",
+        "at": "2026-12-27T05:37:34.167Z"
+      }
+    }
+  },
+  "build_queue": [],
+  "build_active": null
+}

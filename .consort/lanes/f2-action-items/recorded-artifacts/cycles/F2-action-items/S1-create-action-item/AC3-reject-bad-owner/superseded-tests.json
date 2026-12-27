@@ -1,0 +1,7 @@
+{
+  "tests": [
+    "tests/test_create_action_fitness.py"
+  ],
+  "reason": "Test-authoring fix (the app is correct; edit ONLY these test files, per the repair directive): In tests/test_create_action_fitness.py only (no app change, no assertion weakened): (1) in _never_written, move the spy assertion INSIDE the with-block directly after the call: 'with patch(SVC_ADD) as add:' / 'r = post(client, mid, body)' / 'add.assert_not_called()' then keep the 422 / field-in-errors / rows_for(mid) == [] assertions after the block; (2) remove MagicMock from the 'from unittest.mock import MagicMock, patch' line (import only patch). Leave every other test unchanged.",
+  "refactored": true
+}

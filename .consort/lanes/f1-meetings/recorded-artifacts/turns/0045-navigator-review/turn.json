@@ -1,0 +1,43 @@
+{
+  "ordinal": 45,
+  "step": 0,
+  "label": "navigator-review",
+  "kind": "invoke-role",
+  "role": "navigator",
+  "mode": "review",
+  "story": "S2-list-meetings",
+  "action": {
+    "kind": "invoke-role",
+    "role": "navigator",
+    "story": "S2-list-meetings",
+    "buildMode": "review"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/cycles/F1-meetings/S2-list-meetings/AC1-list-shows-imported-meetings/cycle-001.json",
+    ".consort/cycles/F1-meetings/S2-list-meetings/AC1-list-shows-imported-meetings/superseded-tests.json",
+    ".consort/cycles/F1-meetings/S2-list-meetings/review-verdict.json",
+    ".consort/deploy/serve-registry.json",
+    ".consort/experiments/F1-meetings/S2-list-meetings/exp1/outcomes.json",
+    ".consort/features/F1-meetings/stories/S2-list-meetings/acs/AC1-list-shows-imported-meetings.json",
+    ".consort/features/F1-meetings/stories/S2-list-meetings/acs/AC2-list-unavailable-shows-error.json",
+    ".consort/features/F1-meetings/stories/S2-list-meetings/test-list-per-story.json",
+    ".consort/features/F1-meetings/test-list.json",
+    ".consort/features/F1-meetings/test-list.md",
+    ".consort/table-snapshots.jsonl",
+    ".consort/test-interactions.jsonl",
+    ".consort/test-run.jsonl",
+    ".consort/turn-in-flight.json",
+    "client/playwright-report/index.html"
+  ],
+  "deleted": [
+    ".consort/cycles/F1-meetings/S2-list-meetings/AC1-list-shows-imported-meetings/green-failure.json"
+  ],
+  "snapshotted": false,
+  "transcript": {
+    "role": "navigator",
+    "model": "sonnet",
+    "toolCount": 2,
+    "finalTextChars": 310
+  }
+}

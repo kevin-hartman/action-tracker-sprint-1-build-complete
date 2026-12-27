@@ -1,0 +1,31 @@
+{
+  "ordinal": 34,
+  "step": 0,
+  "label": "navigator",
+  "kind": "invoke-role",
+  "role": "navigator",
+  "story": "S1-create-meeting",
+  "action": {
+    "kind": "invoke-role",
+    "role": "navigator",
+    "story": "S1-create-meeting"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    "client/tests/components/CreateMeetingForm.test.tsx",
+    "client/tests/e2e/create-meeting-validation.spec.ts",
+    "client/tests/e2e/create-meeting.spec.ts",
+    "tests/features/create_meeting.feature",
+    "tests/step_defs/__init__.py",
+    "tests/step_defs/test_create_meeting.py",
+    "tests/test_meetings_fitness.py"
+  ],
+  "deleted": [],
+  "snapshotted": false,
+  "transcript": {
+    "role": "navigator",
+    "model": "sonnet",
+    "toolCount": 6,
+    "finalTextChars": 1568
+  }
+}

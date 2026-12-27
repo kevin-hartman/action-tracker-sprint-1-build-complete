@@ -1,0 +1,21 @@
+{
+  "id": "AC2-invalid-owner-field-message",
+  "given": "an action item open in the edit form, where the selected new owner has departed or been removed since the form loaded",
+  "when": "the participant saves",
+  "then": "the edit is rejected, a message appears next to the owner field, the form stays open with the participant's input, and after reload the item still shows its original owner",
+  "status": "passing",
+  "independence": {
+    "distinct_from_prior": true,
+    "rationale": "Adds the owner-field message in the UI for an invalid owner. AC1 covers only the due-date field, and S2's server-side 422 can pass while no field message is rendered."
+  },
+  "layer": "E2E",
+  "ui_seams": [
+    "edit-action-form",
+    "edit-owner-select",
+    "edit-owner-error",
+    "edit-action-save",
+    "action-owner"
+  ],
+  "api_contract_id": "EP1-edit-action",
+  "architectural_notes": "Layer E2E, placed per the project architecture canon established by F1-meetings. Inherits the project NFR posture (data-integrity, testing, layering, performance, scalability, config-in-env, observability, operability, resilience). Projected deterministically (no novel cross-cutting concern); the design gate + layering fitness are the backstop."
+}

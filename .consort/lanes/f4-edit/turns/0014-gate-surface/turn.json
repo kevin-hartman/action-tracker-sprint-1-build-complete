@@ -1,0 +1,18 @@
+{
+  "ordinal": 14,
+  "step": 0,
+  "label": "gate-surface",
+  "kind": "surface-gate",
+  "story": "S1-edit-item-details",
+  "action": {
+    "kind": "surface-gate",
+    "story": "S1-edit-item-details"
+  },
+  "produced": [
+    ".consort/features/F4-edit/pipeline.json"
+  ],
+  "deleted": [
+    ".consort/turn-in-flight.json"
+  ],
+  "snapshotted": false
+}

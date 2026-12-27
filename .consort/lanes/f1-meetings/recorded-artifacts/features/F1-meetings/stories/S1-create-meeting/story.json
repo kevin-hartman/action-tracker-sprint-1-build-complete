@@ -1,0 +1,7 @@
+{
+  "id": "S1-create-meeting",
+  "asA": "meeting organizer",
+  "iWantTo": "create a meeting with a title and date",
+  "soThat": "actions have a meeting to belong to",
+  "requires_e2e": true
+}

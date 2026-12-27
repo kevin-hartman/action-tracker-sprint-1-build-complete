@@ -1,0 +1,25 @@
+{
+  "cycle_id": "cycle-001",
+  "feature_id": "F4-edit",
+  "story_id": "S2-reassign-owner",
+  "ac_id": "AC1-edit-form-owner-dropdown",
+  "test_id": "T31",
+  "test_description": "Rendering the edit form for an action item owned by a current person shows edit-owner-select with that person pre-selected and the same current-people options as action-owner-select plus an empty Unassigned option, with no departed person offered",
+  "experiment_slug": "exp1",
+  "branch_id": "experiment-s2-reassign-owner-exp1",
+  "red_at": "2026-12-27T09:10:02.950Z",
+  "layer": "E2E",
+  "test_ids": [
+    "T31",
+    "T32",
+    "T33",
+    "T34",
+    "T35",
+    "T37",
+    "T38",
+    "T39"
+  ],
+  "chunk": "E2E-1",
+  "green_at": "2026-12-27T09:15:00.814Z",
+  "navigator_verdict": "passed"
+}

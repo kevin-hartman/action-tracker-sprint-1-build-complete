@@ -1,0 +1,18 @@
+{
+  "ordinal": 42,
+  "step": 0,
+  "label": "dispatch",
+  "kind": "dispatch",
+  "story": "S1-create-action-item",
+  "action": {
+    "kind": "dispatch",
+    "story": "S1-create-action-item"
+  },
+  "produced": [
+    ".consort/drive.pid",
+    ".consort/features/F2-action-items/pipeline.json",
+    ".consort/run-config.json"
+  ],
+  "deleted": [],
+  "snapshotted": false
+}

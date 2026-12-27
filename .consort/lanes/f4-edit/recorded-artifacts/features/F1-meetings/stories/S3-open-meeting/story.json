@@ -1,0 +1,11 @@
+{
+  "id": "S3-open-meeting",
+  "asA": "team lead",
+  "iWantTo": "open a meeting and see its actions",
+  "soThat": "I see who owns what",
+  "requires_e2e": true,
+  "independence": {
+    "distinct_from_prior": true,
+    "rationale": "Opening a meeting shows its actions with owner, due date and status text, with Unassigned/no-due-date handling; distinct from create and list."
+  }
+}

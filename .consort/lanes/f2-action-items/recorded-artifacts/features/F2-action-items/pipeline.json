@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "feature_id": "F2-action-items",
+  "stories": {
+    "S1-create-action-item": {
+      "status": "done",
+      "gate": {
+        "status": "approved",
+        "history": [
+          {
+            "action": "approved",
+            "at": "2026-12-27T06:52:03.818Z",
+            "approver": "human-proxy"
+          }
+        ],
+        "approver": "human-proxy",
+        "approved_at": "2026-12-27T06:52:03.818Z"
+      },
+      "experiment": {
+        "slug": "exp1",
+        "branch": "experiment-s1-create-action-item-exp1",
+        "parent": "feature-f2-action-items",
+        "n": 1,
+        "status": "merged",
+        "cut_at": "2026-12-27T06:52:15.613Z",
+        "design_fingerprint": "a725cdfc9b5cba33",
+        "closed_at": "2026-12-27T07:34:09.838Z"
+      },
+      "acceptance": {
+        "decision": "accepted",
+        "history": [
+          {
+            "decision": "accepted",
+            "at": "2026-12-27T07:34:09.838Z",
+            "approver": "human-proxy"
+          }
+        ],
+        "approver": "human-proxy",
+        "at": "2026-12-27T07:34:09.838Z"
+      }
+    },
+    "S2-add-item-from-meeting-page": {
+      "status": "done",
+      "acceptance": {
+        "decision": "accepted",
+        "history": [
+          {
+            "decision": "revise",
+            "at": "2026-12-27T06:51:00.046Z",
+            "approver": "human-proxy",
+            "reason": "blocking smell \"reflect-architecture-defect\": reflection gate: AC1 architectural_notes say 'Playwright seeds its own person via the branch and asserts it is offered and a departed one is not'. That conflicts with T63/T64 ('no out-of-band seeding') and with the e2e rule that seeds go only through the app's /api. No people-create endpoint exists, and EP2 is read-only per OD5. Rewrite the notes so the e2e compares the select to the app's own GET /api/people, and so departed-person exclusion is asserted in the component or API layer."
+          },
+          {
+            "decision": "accepted",
+            "at": "2026-12-27T07:41:32.531Z",
+            "approver": "human-proxy"
+          }
+        ],
+        "approver": "human-proxy",
+        "at": "2026-12-27T07:41:32.531Z",
+        "reason": "blocking smell \"reflect-architecture-defect\": reflection gate: AC1 architectural_notes say 'Playwright seeds its own person via the branch and asserts it is offered and a departed one is not'. That conflicts with T63/T64 ('no out-of-band seeding') and with the e2e rule that seeds go only through the app's /api. No people-create endpoint exists, and EP2 is read-only per OD5. Rewrite the notes so the e2e compares the select to the app's own GET /api/people, and so departed-person exclusion is asserted in the component or API layer."
+      },
+      "gate": {
+        "status": "approved",
+        "history": [
+          {
+            "action": "approved",
+            "at": "2026-12-27T06:52:04.025Z",
+            "approver": "human-proxy"
+          }
+        ],
+        "approver": "human-proxy",
+        "approved_at": "2026-12-27T06:52:04.025Z"
+      },
+      "experiment": {
+        "slug": "exp1",
+        "branch": "experiment-s2-add-item-from-meeting-page-exp1",
+        "parent": "feature-f2-action-items",
+        "n": 1,
+        "status": "merged",
+        "cut_at": "2026-12-27T07:34:19.774Z",
+        "design_fingerprint": "a6bd660d3bb2c4da",
+        "closed_at": "2026-12-27T07:41:32.531Z"
+      }
+    }
+  },
+  "build_queue": [],
+  "build_active": null
+}

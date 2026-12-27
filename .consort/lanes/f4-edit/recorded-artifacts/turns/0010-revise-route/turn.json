@@ -1,0 +1,23 @@
+{
+  "ordinal": 10,
+  "step": 0,
+  "label": "revise-route",
+  "kind": "revise-route",
+  "role": "architect-reviewer",
+  "story": "S1-edit-item-details",
+  "action": {
+    "kind": "revise-route",
+    "story": "S1-edit-item-details",
+    "role": "architect-reviewer",
+    "gate": "architecture",
+    "reason": "blocking smell \"architect-canon-gap\": Canon does not cover F4-edit/S1-edit-item-details: NFR category \"security\" is not in the canon posture; NFR category \"architecture\" is not in the canon posture. Route to the Architect to annotate the uncovered ACs + amend the canon.",
+    "source": "smell:architect-canon-gap"
+  },
+  "produced": [
+    ".consort/features/F4-edit/.handback/architect-reviewer.S1-edit-item-details.md",
+    ".consort/features/F4-edit/pipeline.json",
+    ".consort/smells.json"
+  ],
+  "deleted": [],
+  "snapshotted": false
+}

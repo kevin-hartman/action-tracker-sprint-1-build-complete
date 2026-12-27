@@ -1,0 +1,42 @@
+{
+  "ordinal": 30,
+  "step": 0,
+  "label": "navigator-review",
+  "kind": "invoke-role",
+  "role": "navigator",
+  "mode": "review",
+  "story": "S1-set-status-api",
+  "action": {
+    "kind": "invoke-role",
+    "role": "navigator",
+    "story": "S1-set-status-api",
+    "buildMode": "review"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/cycles/F3-status/S1-set-status-api/AC1-any-direction-transition/cycle-002.json",
+    ".consort/cycles/F3-status/S1-set-status-api/AC1-any-direction-transition/superseded-tests.json",
+    ".consort/cycles/F3-status/S1-set-status-api/review-verdict.json",
+    ".consort/experiments/F3-status/S1-set-status-api/exp1/outcomes.json",
+    ".consort/features/F3-status/stories/S1-set-status-api/acs/AC1-any-direction-transition.json",
+    ".consort/features/F3-status/stories/S1-set-status-api/acs/AC2-rejects-invalid-status.json",
+    ".consort/features/F3-status/stories/S1-set-status-api/acs/AC3-preserves-owner-and-due.json",
+    ".consort/features/F3-status/stories/S1-set-status-api/test-list-per-story.json",
+    ".consort/features/F3-status/test-list.json",
+    ".consort/features/F3-status/test-list.md",
+    ".consort/table-snapshots.jsonl",
+    ".consort/test-interactions.jsonl",
+    ".consort/test-run.jsonl",
+    ".consort/turn-in-flight.json"
+  ],
+  "deleted": [
+    ".consort/cycles/F3-status/S1-set-status-api/AC1-any-direction-transition/green-failure.json"
+  ],
+  "snapshotted": false,
+  "transcript": {
+    "role": "navigator",
+    "model": "sonnet",
+    "toolCount": 2,
+    "finalTextChars": 287
+  }
+}

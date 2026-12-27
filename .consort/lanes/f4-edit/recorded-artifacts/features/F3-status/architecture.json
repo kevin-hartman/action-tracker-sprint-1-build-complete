@@ -1,0 +1,205 @@
+{
+  "feature_id": "F3-status",
+  "service_backed": true,
+  "layers": [
+    {
+      "name": "routes",
+      "role": "boundary",
+      "module": "app/routes/",
+      "renders_via": "react",
+      "may_import": [
+        "service"
+      ]
+    },
+    {
+      "name": "services",
+      "role": "service",
+      "module": "app/services/",
+      "may_import": [
+        "repository",
+        "models"
+      ]
+    },
+    {
+      "name": "repositories",
+      "role": "repository",
+      "module": "app/repositories/",
+      "may_import": [
+        "models",
+        "infrastructure"
+      ]
+    },
+    {
+      "name": "models",
+      "role": "models",
+      "module": "app/models/",
+      "may_import": [
+        "infrastructure"
+      ]
+    },
+    {
+      "name": "database",
+      "role": "infrastructure",
+      "module": "app/database.py",
+      "may_import": []
+    }
+  ],
+  "api_contracts": [
+    {
+      "id": "EP1-set-action-status",
+      "method": "PATCH",
+      "path": "/api/actions/{action_id}",
+      "shape": "object",
+      "item": "Request JSON {status: 'open'|'in progress'|'done'}; only status is read, any other field is ignored. 200 -> the updated action object {id: uuid, meeting_id: uuid, title: string, owner_id: uuid|null, owner_name: string|null, due_date: 'YYYY-MM-DD'|null, status: 'open'|'in progress'|'done'} (owner/due unchanged, null preserved). 422 -> {errors: {status: <message naming open, in progress, done>}}; row unchanged. 404 -> {error} for an unknown/malformed action id. 500/503 on save failure -> {error: <clear message>}; nothing changed.",
+      "story": "S1-set-status-api",
+      "request_fields": [
+        {
+          "name": "status",
+          "required": true,
+          "since_story": "S1-set-status-api",
+          "reconciled_stories": []
+        }
+      ]
+    }
+  ],
+  "persistence_invariants": [
+    {
+      "id": "PI1-status-update-atomic",
+      "type": "transactional",
+      "table": "action_items",
+      "brief": "A status change is one transaction issuing a single UPDATE action_items SET status=... WHERE id=... on the inherited table: it touches only the status column (owner_id/due_date/title/meeting_id unchanged, NULLs preserved), and a rejected value (service 422 or the inherited ck_action_items_status CHECK) or a failed commit rolls back leaving the saved status as before."
+    }
+  ],
+  "access_patterns": [],
+  "nfrs": [
+    {
+      "id": "NFR1-status-write-validation",
+      "category": "security",
+      "brief_ref": "R1",
+      "applies_to": "S1-set-status-api",
+      "tier": "product",
+      "hil_status": "accepted",
+      "fitness_function": "An invalid status PATCH against a real branch row returns 422 errors.status naming all three values and the row's status is unchanged on read-back.",
+      "requirement": "PATCH /api/actions/{id} validates status against the single allowed-values set (open, in progress, done) owned by the service; anything else -> 422 errors.status naming the allowed values, saved status unchanged."
+    },
+    {
+      "id": "NFR2-history-untouched",
+      "category": "data-integrity",
+      "brief_ref": "R2",
+      "applies_to": "S1-set-status-api",
+      "tier": "product",
+      "hil_status": "accepted",
+      "fitness_function": "Changing status of an imported row with NULL owner_id and NULL due_date leaves both NULL and title/meeting_id unchanged.",
+      "requirement": "A status change never rewrites other columns of imported rows; unowned/undated history rows keep NULL owner_id/due_date after a status change. No migration in this feature."
+    },
+    {
+      "id": "NFR3-owner-column-unconstrained",
+      "category": "data-integrity",
+      "brief_ref": "R3",
+      "applies_to": "F3-status",
+      "tier": "platform",
+      "hil_status": "accepted",
+      "fitness_function": "Schema inspection on the branch after upgrade head shows no FK or index on action_items.owner_id.",
+      "requirement": "F3 adds no index/FK/constraint on action_items.owner_id; status updates do not require or validate an owner."
+    },
+    {
+      "id": "NFR4-real-branch-tests",
+      "category": "testing",
+      "brief_ref": "R4",
+      "applies_to": "F3-status",
+      "tier": "platform",
+      "hil_status": "accepted",
+      "requirement": "All S1 acceptance tests run as pytest-bdd against imported history on the paired Lakebase branch; no mocks/in-memory DB.",
+      "fitness_function": "The test session's engine URL resolves to the paired Lakebase branch (postgres), never sqlite/in-memory."
+    },
+    {
+      "id": "NFR5-layering",
+      "category": "architecture",
+      "brief_ref": "R5",
+      "applies_to": "F3-status",
+      "tier": "platform",
+      "hil_status": "accepted",
+      "defended_by_gate": "consort-layering-clean",
+      "requirement": "Route -> ActionService.set_status -> action repository; allowed-status set lives once in the service, not in the route.",
+      "fitness_function": "N/A \u2013 defended deterministically by the consort-layering-clean gate (no per-story fitness test)"
+    },
+    {
+      "id": "NFR6-performance",
+      "category": "performance",
+      "brief_ref": "R6",
+      "applies_to": "S1-set-status-api",
+      "tier": "product",
+      "hil_status": "accepted",
+      "fitness_function": "A status PATCH on the branch completes in under 500 ms.",
+      "requirement": "A status PATCH completes well under ~0.5s for a few hundred items (single PK UPDATE)."
+    },
+    {
+      "id": "NFR7-scalability",
+      "category": "scalability",
+      "brief_ref": "R7",
+      "applies_to": "F3-status",
+      "tier": "platform",
+      "hil_status": "accepted",
+      "requirement": "Sized for one local user/few hundred items; no scaling work (N/A beyond PK update).",
+      "fitness_function": "With the imported history loaded, GET /api/meetings/{id} returns the meeting's actions with a just-changed status in under 500 ms."
+    },
+    {
+      "id": "NFR8-config-in-env",
+      "category": "security",
+      "brief_ref": "R8",
+      "applies_to": "F3-status",
+      "tier": "platform",
+      "hil_status": "accepted",
+      "defended_by_gate": "config-in-env",
+      "requirement": "No new config; DB credentials stay in .env.",
+      "fitness_function": "N/A \u2013 defended deterministically by the config-in-env gate; F3 adds no config."
+    },
+    {
+      "id": "NFR9-observability",
+      "category": "observability",
+      "brief_ref": "R9",
+      "applies_to": "F3-status",
+      "tier": "platform",
+      "hil_status": "accepted",
+      "fitness_function": "A PATCH /api/actions/{id} request emits a console request log line.",
+      "requirement": "Inherited request/error console logging and health check cover the new PATCH route; nothing new."
+    },
+    {
+      "id": "NFR10-operability",
+      "category": "operability",
+      "brief_ref": "R10",
+      "applies_to": "F3-status",
+      "tier": "platform",
+      "hil_status": "accepted",
+      "requirement": "No new run steps or migrations; ./scripts/run-dev.sh unchanged.",
+      "fitness_function": "N/A \u2013 F3 adds no run step, config or migration; ./scripts/run-dev.sh is unchanged (inherited).",
+      "defended_by_gate": "config-in-env"
+    },
+    {
+      "id": "NFR11-atomic-status-save",
+      "category": "resilience",
+      "brief_ref": "R11",
+      "applies_to": "S1-set-status-api",
+      "tier": "product",
+      "hil_status": "accepted",
+      "fitness_function": "When the status UPDATE commit fails, the API returns an {error} response and the row's saved status is unchanged.",
+      "requirement": "A status save is atomic (PI1-status-update-atomic); DB-unreachable/commit failure -> 503/500 {error} with no partial change, no retries."
+    }
+  ],
+  "open_decisions": [
+    {
+      "id": "OD1-status-endpoint-shape",
+      "question": "Is the status change a dedicated PATCH /api/actions/{id} {status} or part of F4's general edit endpoint?",
+      "decision_status": "resolved",
+      "resolved_by_story": "S1-set-status-api",
+      "resolution": "PATCH /api/actions/{id} reading only status (IA flow 12). F4 may extend the same resource with more fields; status validation stays single-sourced in ActionService."
+    },
+    {
+      "id": "OD2-status-read-back",
+      "question": "How does AC1 'read the item back'?",
+      "decision_status": "resolved",
+      "resolved_by_story": "S1-set-status-api",
+      "resolution": "Via the inherited GET /api/meetings/{id} (F1 EP3) actions[] plus the PATCH 200 body; no new GET-single-action endpoint is added."
+    }
+  ]
+}

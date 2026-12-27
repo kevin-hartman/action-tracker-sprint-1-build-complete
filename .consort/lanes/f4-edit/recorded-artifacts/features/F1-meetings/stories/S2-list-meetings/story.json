@@ -1,0 +1,11 @@
+{
+  "id": "S2-list-meetings",
+  "asA": "team member",
+  "iWantTo": "see a list of meetings",
+  "soThat": "I can find a meeting",
+  "requires_e2e": true,
+  "independence": {
+    "distinct_from_prior": true,
+    "rationale": "Browsing the meeting list including imported history is separate from creating a meeting; list can be built with seeded data while create is unbuilt."
+  }
+}

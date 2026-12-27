@@ -1,0 +1,25 @@
+{
+  "ordinal": 80,
+  "step": 0,
+  "label": "await-acceptance",
+  "kind": "await-acceptance",
+  "story": "S3-reject-invalid-edit",
+  "action": {
+    "kind": "await-acceptance",
+    "story": "S3-reject-invalid-edit"
+  },
+  "produced": [
+    ".consort/cycles/F4-edit/S3-reject-invalid-edit/review.json",
+    ".consort/deploy/local.pid",
+    ".consort/features/F4-edit/pipeline.json",
+    ".consort/features/F4-edit/stories/S3-reject-invalid-edit/deploy-evidence.json",
+    ".consort/table-snapshots.jsonl",
+    ".consort/test-interactions.jsonl",
+    ".consort/test-run.jsonl",
+    "client/playwright-report/index.html"
+  ],
+  "deleted": [
+    ".consort/turn-in-flight.json"
+  ],
+  "snapshotted": false
+}

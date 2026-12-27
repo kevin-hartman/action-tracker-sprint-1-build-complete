@@ -1,0 +1,6 @@
+{
+  "reviewed_at": "2026-12-27T09:01:52.878Z",
+  "refactor_requested": true,
+  "refactor_notes": "consort-layering-clean fails DRY: duplicated 6-line blocks in app/services/action_status_service.py and app/services/meeting_service.py. Extract a shared helper into app/services/common.py. Behavior and tests are unchanged.",
+  "refactored_at": "2026-12-27T09:07:07.307Z"
+}

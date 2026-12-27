@@ -1,0 +1,4 @@
+[
+  {"id":"client-1","description":"Playwright e2e at client/tests/e2e/list-meetings.spec.ts navigates the deployed app's real route `/` against the live paired-branch DB and sees the imported history rendered as meeting-row items inside meeting-list, each showing a non-empty title and a date as text","ac_id":"AC1-list-shows-imported-meetings","status":"pending","kind":"client","scenario_file":"client/tests/e2e/list-meetings.spec.ts"},
+  {"id":"client-2","description":"Playwright e2e at client/tests/e2e/list-meetings.spec.ts creates a meeting through the create-meeting-form at route `/` with a crypto.randomUUID()-suffixed title (same key in fill and locator) and then sees a meeting-row with that title and its date as text in meeting-list after reload","ac_id":"AC1-list-shows-imported-meetings","status":"pending","kind":"client","scenario_file":"client/tests/e2e/list-meetings.spec.ts"}
+]

@@ -1,0 +1,31 @@
+{
+  "ordinal": 52,
+  "step": 0,
+  "label": "navigator",
+  "kind": "invoke-role",
+  "role": "navigator",
+  "story": "S1-edit-item-details",
+  "action": {
+    "kind": "invoke-role",
+    "role": "navigator",
+    "story": "S1-edit-item-details"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    "client/tests/components/ActionRow.test.tsx",
+    "client/tests/components/EditActionForm.test.tsx",
+    "client/tests/components/edit-support.tsx",
+    "client/tests/e2e/edit-action-persists.spec.ts",
+    "client/tests/e2e/edit-action-prefilled.spec.ts",
+    "client/tests/e2e/edit-action-support.ts",
+    "tests/test_edit_action_fitness.py"
+  ],
+  "deleted": [],
+  "snapshotted": false,
+  "transcript": {
+    "role": "navigator",
+    "model": "sonnet",
+    "toolCount": 10,
+    "finalTextChars": 1400
+  }
+}

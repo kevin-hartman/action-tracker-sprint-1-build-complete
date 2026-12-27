@@ -1,0 +1,27 @@
+{
+  "ordinal": 17,
+  "step": 0,
+  "label": "dba",
+  "kind": "invoke-role",
+  "role": "dba",
+  "story": "S2-list-meetings",
+  "action": {
+    "kind": "invoke-role",
+    "role": "dba",
+    "story": "S2-list-meetings"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/features/F1-meetings/db-design.json",
+    ".consort/features/F1-meetings/db-design.md",
+    ".consort/turn-in-flight.json"
+  ],
+  "deleted": [],
+  "snapshotted": false,
+  "transcript": {
+    "role": "dba",
+    "model": "opus",
+    "toolCount": 1,
+    "finalTextChars": 254
+  }
+}

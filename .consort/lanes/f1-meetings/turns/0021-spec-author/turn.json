@@ -1,0 +1,38 @@
+{
+  "ordinal": 21,
+  "step": 0,
+  "label": "spec-author",
+  "kind": "invoke-role",
+  "role": "spec-author",
+  "story": "S3-open-meeting",
+  "action": {
+    "kind": "invoke-role",
+    "role": "spec-author",
+    "story": "S3-open-meeting"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/features/F1-meetings/feature-spec.md",
+    ".consort/features/F1-meetings/stories/S3-open-meeting/acs/AC1-open-meeting-shows-actions.json",
+    ".consort/features/F1-meetings/stories/S3-open-meeting/acs/AC1-open-meeting-shows-actions.md",
+    ".consort/features/F1-meetings/stories/S3-open-meeting/acs/AC2-unowned-action-shows-unassigned.json",
+    ".consort/features/F1-meetings/stories/S3-open-meeting/acs/AC2-unowned-action-shows-unassigned.md",
+    ".consort/features/F1-meetings/stories/S3-open-meeting/acs/AC3-no-due-date-shown-as-text.json",
+    ".consort/features/F1-meetings/stories/S3-open-meeting/acs/AC3-no-due-date-shown-as-text.md",
+    ".consort/features/F1-meetings/stories/S3-open-meeting/acs/AC4-departed-owner-shows-unassigned.json",
+    ".consort/features/F1-meetings/stories/S3-open-meeting/acs/AC4-departed-owner-shows-unassigned.md",
+    ".consort/features/F1-meetings/stories/S3-open-meeting/acs/AC5-meeting-without-actions-shows-empty-state.json",
+    ".consort/features/F1-meetings/stories/S3-open-meeting/acs/AC5-meeting-without-actions-shows-empty-state.md",
+    ".consort/features/F1-meetings/stories/S3-open-meeting/acs/AC6-open-meeting-unavailable-shows-error.json",
+    ".consort/features/F1-meetings/stories/S3-open-meeting/acs/AC6-open-meeting-unavailable-shows-error.md",
+    ".consort/turn-in-flight.json"
+  ],
+  "deleted": [],
+  "snapshotted": false,
+  "transcript": {
+    "role": "spec-author",
+    "model": "opus",
+    "toolCount": 1,
+    "finalTextChars": 996
+  }
+}

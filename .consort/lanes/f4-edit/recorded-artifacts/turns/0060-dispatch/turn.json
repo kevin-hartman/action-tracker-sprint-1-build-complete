@@ -1,0 +1,16 @@
+{
+  "ordinal": 60,
+  "step": 0,
+  "label": "dispatch",
+  "kind": "dispatch",
+  "story": "S2-reassign-owner",
+  "action": {
+    "kind": "dispatch",
+    "story": "S2-reassign-owner"
+  },
+  "produced": [
+    ".consort/features/F4-edit/pipeline.json"
+  ],
+  "deleted": [],
+  "snapshotted": false
+}

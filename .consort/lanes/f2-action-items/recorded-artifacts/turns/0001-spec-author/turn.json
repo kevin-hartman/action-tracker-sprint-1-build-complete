@@ -1,0 +1,39 @@
+{
+  "ordinal": 1,
+  "step": 0,
+  "label": "spec-author",
+  "kind": "invoke-role",
+  "role": "spec-author",
+  "story": "S1-create-action-item",
+  "action": {
+    "kind": "invoke-role",
+    "role": "spec-author",
+    "story": "S1-create-action-item"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/features/F2-action-items/feature-spec.md",
+    ".consort/features/F2-action-items/pipeline.json",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/acs/AC1-create-open-item.json",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/acs/AC1-create-open-item.md",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/acs/AC2-past-due-date-accepted.json",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/acs/AC2-past-due-date-accepted.md",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/acs/AC3-reject-bad-owner.json",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/acs/AC3-reject-bad-owner.md",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/acs/AC4-reject-bad-due-date.json",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/acs/AC4-reject-bad-due-date.md",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/acs/AC5-reject-invalid-status.json",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/acs/AC5-reject-invalid-status.md",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/acs/AC6-failed-save-atomic.json",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/acs/AC6-failed-save-atomic.md",
+    ".consort/turn-in-flight.json"
+  ],
+  "deleted": [],
+  "snapshotted": false,
+  "transcript": {
+    "role": "spec-author",
+    "model": "opus",
+    "toolCount": 1,
+    "finalTextChars": 1357
+  }
+}

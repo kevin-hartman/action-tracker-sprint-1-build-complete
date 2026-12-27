@@ -1,0 +1,44 @@
+{
+  "ordinal": 40,
+  "step": 0,
+  "label": "navigator-review",
+  "kind": "invoke-role",
+  "role": "navigator",
+  "mode": "review",
+  "story": "S2-set-status-ui",
+  "action": {
+    "kind": "invoke-role",
+    "role": "navigator",
+    "story": "S2-set-status-ui",
+    "buildMode": "review"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/cycles/F3-status/S2-set-status-ui/AC1-change-status-on-meeting-page/cycle-001.json",
+    ".consort/cycles/F3-status/S2-set-status-ui/review-verdict.json",
+    ".consort/deploy/serve-registry.json",
+    ".consort/experiments/F3-status/S2-set-status-ui/exp1/outcomes.json",
+    ".consort/features/F3-status/stories/S2-set-status-ui/acs/AC1-change-status-on-meeting-page.json",
+    ".consort/features/F3-status/stories/S2-set-status-ui/acs/AC2-keyboard-only.json",
+    ".consort/features/F3-status/stories/S2-set-status-ui/acs/AC3-text-status-labels.json",
+    ".consort/features/F3-status/stories/S2-set-status-ui/acs/AC4-save-failure-feedback.json",
+    ".consort/features/F3-status/stories/S2-set-status-ui/test-list-per-story.json",
+    ".consort/features/F3-status/test-list.json",
+    ".consort/features/F3-status/test-list.md",
+    ".consort/table-snapshots.jsonl",
+    ".consort/test-interactions.jsonl",
+    ".consort/test-run.jsonl",
+    ".consort/turn-in-flight.json",
+    "client/playwright-report/index.html"
+  ],
+  "deleted": [
+    ".consort/deploy/local.pid"
+  ],
+  "snapshotted": false,
+  "transcript": {
+    "role": "navigator",
+    "model": "sonnet",
+    "toolCount": 1,
+    "finalTextChars": 214
+  }
+}

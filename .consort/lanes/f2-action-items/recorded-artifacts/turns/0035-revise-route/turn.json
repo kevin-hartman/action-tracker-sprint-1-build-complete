@@ -1,0 +1,32 @@
+{
+  "ordinal": 35,
+  "step": 0,
+  "label": "revise-route",
+  "kind": "revise-route",
+  "role": "architect-reviewer",
+  "story": "S2-add-item-from-meeting-page",
+  "action": {
+    "kind": "revise-route",
+    "story": "S2-add-item-from-meeting-page",
+    "role": "architect-reviewer",
+    "gate": "architecture",
+    "reason": "blocking smell \"reflect-architecture-defect\": reflection gate: AC1 architectural_notes say 'Playwright seeds its own person via the branch and asserts it is offered and a departed one is not'. That conflicts with T63/T64 ('no out-of-band seeding') and with the e2e rule that seeds go only through the app's /api. No people-create endpoint exists, and EP2 is read-only per OD5. Rewrite the notes so the e2e compares the select to the app's own GET /api/people, and so departed-person exclusion is asserted in the component or API layer.",
+    "source": "smell:reflect-architecture-defect"
+  },
+  "produced": [
+    ".consort/features/F2-action-items/.handback/architect-reviewer.S2-add-item-from-meeting-page.md",
+    ".consort/features/F2-action-items/.handback/test-strategist.S2-add-item-from-meeting-page.md",
+    ".consort/features/F2-action-items/pipeline.json",
+    ".consort/features/F2-action-items/stories/S2-add-item-from-meeting-page/acs/AC1-owner-dropdown-lists-people.json",
+    ".consort/features/F2-action-items/stories/S2-add-item-from-meeting-page/acs/AC2-submit-shows-open-item-in-list.json",
+    ".consort/features/F2-action-items/stories/S2-add-item-from-meeting-page/acs/AC3-missing-owner-error-next-to-field.json",
+    ".consort/features/F2-action-items/stories/S2-add-item-from-meeting-page/acs/AC4-bad-due-date-error-next-to-field.json",
+    ".consort/features/F2-action-items/stories/S2-add-item-from-meeting-page/acs/AC5-failed-save-clear-error.json",
+    ".consort/smells.json"
+  ],
+  "deleted": [
+    ".consort/features/F2-action-items/stories/S2-add-item-from-meeting-page/reflect-verdict.json",
+    ".consort/turn-in-flight.json"
+  ],
+  "snapshotted": false
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "feature_id": "F4-edit",
+  "parent": "staging",
+  "parent_sha": "add4116a5d709f0e9108955e7eb32280906bfced",
+  "status": "up-to-date",
+  "head": "8d4e59c25ae4dba52b0b7d8271184c616847ba2d",
+  "at": "2026-12-27T09:37:53.920Z"
+}

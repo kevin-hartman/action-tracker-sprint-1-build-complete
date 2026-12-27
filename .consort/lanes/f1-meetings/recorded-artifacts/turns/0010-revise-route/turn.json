@@ -1,0 +1,29 @@
+{
+  "ordinal": 10,
+  "step": 0,
+  "label": "revise-route",
+  "kind": "revise-route",
+  "role": "test-strategist",
+  "story": "S1-create-meeting",
+  "action": {
+    "kind": "revise-route",
+    "story": "S1-create-meeting",
+    "role": "test-strategist",
+    "gate": "test_list",
+    "reason": "blocking smell \"reflect-testlist-defect\": reflection gate: AC4's client-visible outcome (form-error role=alert + toast-error, title/date inputs retained) has no covering test. Its architectural_notes say component tests cover it, but T22-T25 are all server-side. Add a kind:component test in client/tests/components/CreateMeetingForm.test.tsx for form-error, toast-error and retained inputs. Don't stub the endpoint or fetch; use a real failure that needs no mock, or render with the failure state already applied as props.",
+    "source": "smell:reflect-testlist-defect"
+  },
+  "produced": [
+    ".consort/features/F1-meetings/.handback/test-strategist.S1-create-meeting.md",
+    ".consort/features/F1-meetings/pipeline.json",
+    ".consort/features/F1-meetings/stories/S1-create-meeting/test-list-patch.json",
+    ".consort/features/F1-meetings/test-list.json",
+    ".consort/smells.json"
+  ],
+  "deleted": [
+    ".consort/features/F1-meetings/stories/S1-create-meeting/reflect-verdict.json",
+    ".consort/features/F1-meetings/stories/S1-create-meeting/test-list-per-story.json",
+    ".consort/turn-in-flight.json"
+  ],
+  "snapshotted": false
+}

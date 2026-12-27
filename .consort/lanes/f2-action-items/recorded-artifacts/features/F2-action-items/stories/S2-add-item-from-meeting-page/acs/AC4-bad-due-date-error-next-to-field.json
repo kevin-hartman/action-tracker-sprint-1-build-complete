@@ -1,0 +1,21 @@
+{
+  "id": "AC4-bad-due-date-error-next-to-field",
+  "given": "the organizer is on a meeting's page with the add-action-item form",
+  "when": "they submit with a title and an owner selected but the due date missing or invalid",
+  "then": "a message naming the due date field is shown next to the due date input, no item is added to the meeting's list, and no item is saved (none appears after reload)",
+  "status": "passing",
+  "independence": {
+    "distinct_from_prior": true,
+    "rationale": "Due-date-field error placement; can fail while owner-error handling works and vice versa."
+  },
+  "layer": "E2E",
+  "ui_seams": [
+    "add-action-form",
+    "action-due-input",
+    "action-due-error",
+    "add-action-submit",
+    "action-table"
+  ],
+  "api_contract_id": "EP1-create-action-item",
+  "architectural_notes": "E2E client<->server contract: a cleared/invalid action-due-input is submitted to EP1; the service rejects with 422 errors.due_date (date-only YYYY-MM-DD per OD3, S1 AC4 rule) and the client maps it onto action-due-error adjacent to the input. Owner is chosen from the options GET /api/people returns and the meeting is created via POST /api/meetings (no out-of-band seeding); the e2e asserts no action-row before and after reload."
+}

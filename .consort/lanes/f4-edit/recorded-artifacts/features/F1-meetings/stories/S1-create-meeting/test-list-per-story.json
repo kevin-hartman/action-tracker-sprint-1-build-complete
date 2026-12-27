@@ -1,0 +1,206 @@
+{
+  "feature_id": "F1-meetings",
+  "story_id": "S1-create-meeting",
+  "ordered_for": "design-momentum",
+  "items": [
+    {
+      "id": "T4",
+      "description": "Downgrading to the meetings migration's own down_revision (read from the migration) then upgrade head recreates the meetings table with its columns, NOT NULL constraints and ck_meetings_title_not_blank",
+      "ac_id": "AC1-create-meeting-succeeds",
+      "status": "green",
+      "kind": "fitness",
+      "invariant_id": "PI5-meetings-migration-reversible",
+      "schema_change_id": "SC1-create-meetings"
+    },
+    {
+      "id": "T1",
+      "description": "POST /api/meetings with a valid title and date against the paired branch responds in under 500 ms",
+      "ac_id": "AC1-create-meeting-succeeds",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR6-performance"
+    },
+    {
+      "id": "T3",
+      "description": "No connection string or credential is hard-coded in any module under app/",
+      "ac_id": "AC1-create-meeting-succeeds",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR8-config-in-env"
+    },
+    {
+      "id": "T5",
+      "description": "CreateMeetingForm submitted with a valid title and date against the real API shows the toast-success confirmation",
+      "ac_id": "AC1-create-meeting-succeeds",
+      "status": "green",
+      "kind": "component",
+      "scenario_file": "client/tests/components/CreateMeetingForm.test.tsx"
+    },
+    {
+      "id": "T6",
+      "description": "CreateMeetingForm submitted with a valid uniquely-keyed title and date reports the created meeting with that title and date to its parent",
+      "ac_id": "AC1-create-meeting-succeeds",
+      "status": "green",
+      "kind": "component",
+      "scenario_file": "client/tests/components/CreateMeetingForm.test.tsx"
+    },
+    {
+      "id": "T7",
+      "description": "Playwright e2e navigates the deployed app route / and submitting the create-meeting-form with a crypto.randomUUID()-suffixed title and a valid date shows the toast-success confirmation",
+      "ac_id": "AC1-create-meeting-succeeds",
+      "status": "green",
+      "kind": "client",
+      "scenario_file": "client/tests/e2e/create-meeting.spec.ts"
+    },
+    {
+      "id": "T8",
+      "description": "Playwright e2e at route / shows a meeting-row carrying the same unique title and date after create, and it is still listed after a page reload (persisted in the real DB)",
+      "ac_id": "AC1-create-meeting-succeeds",
+      "status": "green",
+      "kind": "client",
+      "scenario_file": "client/tests/e2e/create-meeting.spec.ts"
+    },
+    {
+      "id": "T10",
+      "description": "A direct INSERT into meetings on the real branch with a NULL title is rejected by the NOT NULL constraint",
+      "ac_id": "AC2-missing-title-rejected",
+      "status": "green",
+      "kind": "fitness",
+      "invariant_id": "PI1-meeting-title-not-null"
+    },
+    {
+      "id": "T11",
+      "description": "A direct INSERT into meetings on the real branch with an empty or whitespace-only title (parametrised) is rejected by CHECK ck_meetings_title_not_blank",
+      "ac_id": "AC2-missing-title-rejected",
+      "status": "green",
+      "kind": "fitness",
+      "invariant_id": "PI2-meeting-title-not-blank"
+    },
+    {
+      "id": "T9",
+      "description": "Calling MeetingService.create with its injected session and an empty or whitespace-only title raises a title-named validation error and the repository add is never called (patched, assert-not-called)",
+      "ac_id": "AC2-missing-title-rejected",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR1-meeting-write-validation"
+    },
+    {
+      "id": "T12",
+      "description": "CreateMeetingForm submitted with an empty title renders the field-named error in meeting-title-error from the real 422",
+      "ac_id": "AC2-missing-title-rejected",
+      "status": "green",
+      "kind": "component",
+      "scenario_file": "client/tests/components/CreateMeetingForm.test.tsx"
+    },
+    {
+      "id": "T13",
+      "description": "CreateMeetingForm submitted with a whitespace-only title renders meeting-title-error and no success toast",
+      "ac_id": "AC2-missing-title-rejected",
+      "status": "green",
+      "kind": "component",
+      "scenario_file": "client/tests/components/CreateMeetingForm.test.tsx"
+    },
+    {
+      "id": "T14",
+      "description": "Playwright e2e at route / submitting create-meeting-form with a blank title shows meeting-title-error naming the title field",
+      "ac_id": "AC2-missing-title-rejected",
+      "status": "green",
+      "kind": "client",
+      "scenario_file": "client/tests/e2e/create-meeting-validation.spec.ts"
+    },
+    {
+      "id": "T15",
+      "description": "Playwright e2e at route / after a blank-title submit no meeting-row is added for the unique title",
+      "ac_id": "AC2-missing-title-rejected",
+      "status": "green",
+      "kind": "client",
+      "scenario_file": "client/tests/e2e/create-meeting-validation.spec.ts"
+    },
+    {
+      "id": "T17",
+      "description": "A direct INSERT into meetings on the real branch with a NULL meeting_date is rejected by the NOT NULL constraint",
+      "ac_id": "AC3-missing-or-invalid-date-rejected",
+      "status": "green",
+      "kind": "fitness",
+      "invariant_id": "PI3-meeting-date-not-null"
+    },
+    {
+      "id": "T16",
+      "description": "Calling MeetingService.create with its injected session and a missing, non-ISO or impossible date raises a date-named validation error and the repository add is never called (patched, assert-not-called)",
+      "ac_id": "AC3-missing-or-invalid-date-rejected",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR1-meeting-write-validation"
+    },
+    {
+      "id": "T18",
+      "description": "CreateMeetingForm submitted with the date missing renders the field-named error in meeting-date-error from the real 422",
+      "ac_id": "AC3-missing-or-invalid-date-rejected",
+      "status": "green",
+      "kind": "component",
+      "scenario_file": "client/tests/components/CreateMeetingForm.test.tsx"
+    },
+    {
+      "id": "T19",
+      "description": "CreateMeetingForm submitted with a non-date value renders meeting-date-error and no success toast",
+      "ac_id": "AC3-missing-or-invalid-date-rejected",
+      "status": "green",
+      "kind": "component",
+      "scenario_file": "client/tests/components/CreateMeetingForm.test.tsx"
+    },
+    {
+      "id": "T20",
+      "description": "Playwright e2e at route / submitting create-meeting-form with a title but no date shows meeting-date-error naming the date field",
+      "ac_id": "AC3-missing-or-invalid-date-rejected",
+      "status": "green",
+      "kind": "client",
+      "scenario_file": "client/tests/e2e/create-meeting-validation.spec.ts"
+    },
+    {
+      "id": "T21",
+      "description": "Playwright e2e at route / after a missing-date submit no meeting-row is added for the unique title",
+      "ac_id": "AC3-missing-or-invalid-date-rejected",
+      "status": "green",
+      "kind": "client",
+      "scenario_file": "client/tests/e2e/create-meeting-validation.spec.ts"
+    },
+    {
+      "id": "T25",
+      "description": "With the commit forced to raise mid-transaction on the real branch, creating a meeting rolls back and no meetings row (partial or complete) persists",
+      "ac_id": "AC4-save-failure-shows-error-nothing-saved",
+      "status": "green",
+      "kind": "fitness",
+      "invariant_id": "PI4-meeting-insert-atomic"
+    },
+    {
+      "id": "T22",
+      "description": "POST /api/meetings with a valid title and date when the commit fails returns a 5xx status whose JSON body has a non-empty clear 'error' message",
+      "ac_id": "AC4-save-failure-shows-error-nothing-saved",
+      "status": "green",
+      "kind": "behavior"
+    },
+    {
+      "id": "T23",
+      "description": "POST /api/meetings with a valid title and date when the commit fails returns no created-meeting object (no id) in the response body",
+      "ac_id": "AC4-save-failure-shows-error-nothing-saved",
+      "status": "green",
+      "kind": "behavior"
+    },
+    {
+      "id": "T24",
+      "description": "When the meeting INSERT/commit is forced to fail on the real branch, POST /api/meetings returns a 5xx with a clear error message and no meetings row for the test's unique title exists",
+      "ac_id": "AC4-save-failure-shows-error-nothing-saved",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR11-atomic-saves-clear-errors"
+    },
+    {
+      "id": "T26",
+      "description": "CreateMeetingForm rendered with the save-failure state applied via props shows the form-error element (role=alert) and the toast-error, and the title and date inputs retain their entered values (no stubbed fetch/endpoint)",
+      "ac_id": "AC4-save-failure-shows-error-nothing-saved",
+      "status": "green",
+      "kind": "component",
+      "scenario_file": "client/tests/components/CreateMeetingForm.test.tsx"
+    }
+  ]
+}

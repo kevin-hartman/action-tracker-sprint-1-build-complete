@@ -1,0 +1,34 @@
+{
+  "ordinal": 44,
+  "step": 0,
+  "label": "driver-repair",
+  "kind": "invoke-role",
+  "role": "driver",
+  "mode": "repair",
+  "story": "S2-list-meetings",
+  "ac": "AC1-list-shows-imported-meetings",
+  "action": {
+    "kind": "invoke-role",
+    "role": "driver",
+    "story": "S2-list-meetings",
+    "buildMode": "repair",
+    "ac": "AC1-list-shows-imported-meetings"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/cycles/F1-meetings/S2-list-meetings/AC1-list-shows-imported-meetings/green-failure.json",
+    ".consort/table-snapshots.jsonl",
+    ".consort/test-interactions.jsonl",
+    ".consort/test-run.jsonl",
+    "client/tests/components/MeetingsPage.test.tsx",
+    "tests/test_list_meetings_fitness.py"
+  ],
+  "deleted": [],
+  "snapshotted": false,
+  "transcript": {
+    "role": "driver",
+    "model": "sonnet",
+    "toolCount": 4,
+    "finalTextChars": 865
+  }
+}

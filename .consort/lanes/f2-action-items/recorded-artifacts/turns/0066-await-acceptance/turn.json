@@ -1,0 +1,25 @@
+{
+  "ordinal": 66,
+  "step": 0,
+  "label": "await-acceptance",
+  "kind": "await-acceptance",
+  "story": "S2-add-item-from-meeting-page",
+  "action": {
+    "kind": "await-acceptance",
+    "story": "S2-add-item-from-meeting-page"
+  },
+  "produced": [
+    ".consort/cycles/F2-action-items/S2-add-item-from-meeting-page/review.json",
+    ".consort/deploy/local.pid",
+    ".consort/features/F2-action-items/pipeline.json",
+    ".consort/features/F2-action-items/stories/S2-add-item-from-meeting-page/deploy-evidence.json",
+    ".consort/table-snapshots.jsonl",
+    ".consort/test-interactions.jsonl",
+    ".consort/test-run.jsonl",
+    "client/playwright-report/index.html"
+  ],
+  "deleted": [
+    ".consort/turn-in-flight.json"
+  ],
+  "snapshotted": false
+}

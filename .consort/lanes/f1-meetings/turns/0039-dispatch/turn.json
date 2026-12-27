@@ -1,0 +1,16 @@
+{
+  "ordinal": 39,
+  "step": 0,
+  "label": "dispatch",
+  "kind": "dispatch",
+  "story": "S2-list-meetings",
+  "action": {
+    "kind": "dispatch",
+    "story": "S2-list-meetings"
+  },
+  "produced": [
+    ".consort/features/F1-meetings/pipeline.json"
+  ],
+  "deleted": [],
+  "snapshotted": false
+}

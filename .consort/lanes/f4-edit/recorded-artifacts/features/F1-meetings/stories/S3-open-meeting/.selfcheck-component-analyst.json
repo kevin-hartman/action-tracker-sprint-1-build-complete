@@ -1,0 +1,58 @@
+[
+ {
+  "id": "cmp-1",
+  "description": "MeetingDetailPage rendered for a real meeting shows the meeting-heading title and meeting-date text from the real API",
+  "ac_id": "AC1-open-meeting-shows-actions",
+  "status": "pending",
+  "kind": "component",
+  "scenario_file": "client/tests/components/MeetingDetailPage.test.tsx"
+ },
+ {
+  "id": "cmp-2",
+  "description": "ActionTable renders one action-row per supplied action with action-title, action-owner, action-due and action-status text",
+  "ac_id": "AC1-open-meeting-shows-actions",
+  "status": "pending",
+  "kind": "component",
+  "scenario_file": "client/tests/components/ActionTable.test.tsx"
+ },
+ {
+  "id": "cmp-3",
+  "description": "ActionTable renders the text Unassigned in action-owner (muted-value) for an action with null owner_name",
+  "ac_id": "AC2-unowned-action-shows-unassigned",
+  "status": "pending",
+  "kind": "component",
+  "scenario_file": "client/tests/components/ActionTable.test.tsx"
+ },
+ {
+  "id": "cmp-4",
+  "description": "ActionTable renders the text No due date in action-due (muted-value) for an action with null due_date, never a blank cell",
+  "ac_id": "AC3-no-due-date-shown-as-text",
+  "status": "pending",
+  "kind": "component",
+  "scenario_file": "client/tests/components/ActionTable.test.tsx"
+ },
+ {
+  "id": "cmp-5",
+  "description": "ActionTable renders Unassigned for a departed-owner action (null owner_name) while the action-table and its other rows still render",
+  "ac_id": "AC4-departed-owner-shows-unassigned",
+  "status": "pending",
+  "kind": "component",
+  "scenario_file": "client/tests/components/ActionTable.test.tsx"
+ },
+ {
+  "id": "cmp-6",
+  "description": "MeetingDetailPage for a freshly created meeting with a unique title shows meeting-heading, meeting-date and actions-empty message and no action-table",
+  "ac_id": "AC5-meeting-without-actions-shows-empty-state",
+  "status": "pending",
+  "kind": "component",
+  "scenario_file": "client/tests/components/MeetingDetailPage.test.tsx"
+ },
+ {
+  "id": "cmp-7",
+  "description": "MeetingDetailPage shows a role=alert error-banner instead of meeting-heading and action-table when the real API returns an error response",
+  "ac_id": "AC6-open-meeting-unavailable-shows-error",
+  "status": "pending",
+  "kind": "component",
+  "scenario_file": "client/tests/components/MeetingDetailPage.test.tsx"
+ }
+]

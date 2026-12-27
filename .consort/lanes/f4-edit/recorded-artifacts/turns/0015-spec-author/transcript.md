@@ -1,0 +1,21 @@
+# spec-author (spec-author) – opus
+
+## Prompt
+
+```
+Draft the acceptance criteria for story S2-reassign-owner and NOTHING else. The story: As a meeting participant, I want to reassign an item to a different owner via the shared owner dropdown, so that the tracker reflects changed plans. Write ONE file per AC as acs/<AC>.json (+ optional acs/<AC>.md), and put NOTHING else in acs/ (no test lists, no -tests.json / -test-list.json, no scratch files, the spec gate validates every acs/*.json against the AC schema and rejects non-AC files). The AC id MUST match AC<n>-<slug>: AC1-create-form, AC2-form-accepts-input, ... (an "AC" prefix + a number, then a kebab slug). A bare slug id like "create-form-displays" FAILS the schema and hard-blocks the spec gate. The file's "id" field MUST equal its basename (acs/AC1-foo.json has {"id":"AC1-foo"}). Write only under story S2-reassign-owner's acs/ directory. Do not create, draft, or modify acceptance criteria for any other story in this feature, each other story is drafted in its own separate step that you are not performing now, and you will be invoked again, once per story, for the rest. Authoring more than S2-reassign-owner here delays S2-reassign-owner reaching its spec gate and build, and is rejected at the gate. Write every artifact under the ABSOLUTE artifact root <PROJECT_ROOT>/.consort (this feature: <PROJECT_ROOT>/.consort/features/F4-edit/; this story: <PROJECT_ROOT>/.consort/features/F4-edit/stories/S2-reassign-owner/); use that absolute path and never resolve or guess the project root yourself. Be terse: produce ONLY the required artifact file(s) on disk, then stop with at most a one-line confirmation. Do NOT print a plan, a summary of what you did, rationale, tables, or restate the artifacts to stdout, that output is wasted latency. The files on disk are the deliverable, not your prose.
+```
+
+## Tools used
+
+- Bash {"command":"cd <PROJECT_ROOT>/.consort/features/F4-edit && mkdir -p stories/S2-reassign-owner/acs && python3 - <<'E'\nimport json\nd=\"stories/S2-reassign-owner/acs/\"\nA=[(\"AC1-edit-form-owner-dropdown\",\"an action item with an owner, open in the edit form on the meeting page\",\"the participant opens the owner field\",\"an owner dropdown appears with the current owner selected and the same owner options as the add-item form\",None),\n(\"AC2-reassigned-owner-persists-after-reload\",\"an action item owned by one person, open in the edit form\",\"the participant picks a different owner from the dropdown, saves, and reloads the page\",\"the meeting page shows the item with the new owner, both immediately after saving and after the reload\",\"Covers saving a changed owner; AC1 only renders the dropdown and stays green without any reassignment.\"),\n(\"AC3-assign-owner-to-unowned-imported-item\",\"an imported action item that has no owner\",\"the participant picks an owner from the dropdown in the edit form, saves, and reloads\",\"the item shows the chosen owner after the reload\",\"Covers going from no owner to an owner on an imported row; AC2 can pass by swapping one existing owner for another while this one still fails.\")]\nfor i,g,w,t,r in A:\n    j={\"id\":i,\"given\":g,\"when\":w,\"then\":t,\"status\":\"draft\"}\n    if r:j[\"independence\"]={\"distinct_from_prior\":True,\"rationale\":r}\n    json.dump(j,open(d+i+\".json\",\"w\"),indent=2)\n    open(d+i+\".md\",\"w\").write(f\"# {i}\\n\\n**Given** {g}\\n**When** {w}\\n**Then** {t}\\n\")\nE\ncd ../../.. && ./scripts/lk consort-response-formatter --role spec-author --feature F4-edit --story S2-reassign-owner 2>&1 | tail -3","description":"Write S2 ACs and self-check"}
+
+## Final reasoning
+
+I wrote three acceptance criteria for S2-reassign-owner and the self-check passes:
+
+- **AC1-edit-form-owner-dropdown:** the edit form's owner dropdown shows the current owner selected and the same options as the add-item form.
+- **AC2-reassigned-owner-persists-after-reload:** picking a different owner and saving shows the new owner right away and after a reload.
+- **AC3-assign-owner-to-unowned-imported-item:** an imported item with no owner can be given one, and it shows after a reload.
+
+I left `feature-spec.md` as it was, since its Stories section already describes S2.

@@ -1,0 +1,33 @@
+{
+  "startedAt": "2026-12-27T07:26:11.849Z",
+  "phase": "sprint",
+  "cap": 1,
+  "lanes": [
+    {
+      "featureId": "F1-meetings",
+      "status": "ok",
+      "recordDir": "/Users/kevin.hartman/code/action-tracker-p6-claude/.consort/lanes/f1-meetings"
+    },
+    {
+      "featureId": "F2-action-items",
+      "status": "ok",
+      "recordDir": "/Users/kevin.hartman/code/action-tracker-p6-claude/.consort/lanes/f2-action-items",
+      "startedAt": "2026-12-27T07:26:11.850Z",
+      "endedAt": "2026-12-27T07:49:43.925Z"
+    },
+    {
+      "featureId": "F3-status",
+      "status": "ok",
+      "recordDir": "/Users/kevin.hartman/code/action-tracker-p6-claude/.consort/lanes/f3-status",
+      "startedAt": "2026-12-27T07:49:45.553Z",
+      "endedAt": "2026-12-27T08:33:41.578Z"
+    },
+    {
+      "featureId": "F4-edit",
+      "status": "ok",
+      "recordDir": "/Users/kevin.hartman/code/action-tracker-p6-claude/.consort/lanes/f4-edit",
+      "startedAt": "2026-12-27T08:33:43.247Z",
+      "endedAt": "2026-12-27T09:47:42.119Z"
+    }
+  ]
+}

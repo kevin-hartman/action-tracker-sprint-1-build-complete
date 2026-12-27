@@ -1,0 +1,35 @@
+{
+  "ordinal": 50,
+  "step": 0,
+  "label": "navigator-assess",
+  "kind": "invoke-role",
+  "role": "navigator",
+  "mode": "assess",
+  "story": "S1-create-action-item",
+  "ac": "AC3-reject-bad-owner",
+  "action": {
+    "kind": "invoke-role",
+    "role": "navigator",
+    "story": "S1-create-action-item",
+    "buildMode": "assess",
+    "ac": "AC3-reject-bad-owner"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/cycles/F2-action-items/S1-create-action-item/AC3-reject-bad-owner/green-failure.json",
+    ".consort/cycles/F2-action-items/S1-create-action-item/AC3-reject-bad-owner/regression-assessment.json",
+    ".consort/cycles/F2-action-items/S1-create-action-item/AC3-reject-bad-owner/superseded-tests.json",
+    ".consort/experiments/F2-action-items/S1-create-action-item/exp1/outcomes.json",
+    ".consort/table-snapshots.jsonl",
+    ".consort/test-interactions.jsonl",
+    ".consort/test-run.jsonl"
+  ],
+  "deleted": [],
+  "snapshotted": false,
+  "transcript": {
+    "role": "navigator",
+    "model": "opus",
+    "toolCount": 6,
+    "finalTextChars": 1070
+  }
+}

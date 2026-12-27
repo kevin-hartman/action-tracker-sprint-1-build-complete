@@ -1,0 +1,38 @@
+{
+  "ordinal": 46,
+  "step": 0,
+  "label": "navigator",
+  "kind": "invoke-role",
+  "role": "navigator",
+  "story": "S1-create-action-item",
+  "action": {
+    "kind": "invoke-role",
+    "role": "navigator",
+    "story": "S1-create-action-item"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/cycles/F2-action-items/S1-create-action-item/AC1-create-open-item/cycle-001.json",
+    ".consort/experiments/F2-action-items/S1-create-action-item/exp1/outcomes.json",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/acs/AC1-create-open-item.json",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/acs/AC2-past-due-date-accepted.json",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/acs/AC4-reject-bad-due-date.json",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/acs/AC5-reject-invalid-status.json",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/acs/AC7-reject-missing-title.json",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/test-list-per-story.json",
+    ".consort/features/F2-action-items/test-list.json",
+    ".consort/features/F2-action-items/test-list.md",
+    ".consort/table-snapshots.jsonl",
+    ".consort/test-interactions.jsonl",
+    ".consort/test-run.jsonl",
+    "tests/step_defs/test_create_action_item.py"
+  ],
+  "deleted": [],
+  "snapshotted": false,
+  "transcript": {
+    "role": "navigator",
+    "model": "sonnet",
+    "toolCount": 4,
+    "finalTextChars": 738
+  }
+}

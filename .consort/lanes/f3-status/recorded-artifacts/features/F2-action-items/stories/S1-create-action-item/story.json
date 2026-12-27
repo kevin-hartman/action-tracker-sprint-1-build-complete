@@ -1,0 +1,1 @@
+{"id":"S1-create-action-item","asA":"meeting organizer","iWantTo":"create an action item with exactly one owner and a due date, rejected atomically when invalid","soThat":"every recorded action has an accountable owner"}

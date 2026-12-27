@@ -1,0 +1,33 @@
+{
+  "ordinal": 1,
+  "step": 0,
+  "label": "spec-author",
+  "kind": "invoke-role",
+  "role": "spec-author",
+  "story": "S1-edit-item-details",
+  "action": {
+    "kind": "invoke-role",
+    "role": "spec-author",
+    "story": "S1-edit-item-details"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/features/F4-edit/feature-spec.md",
+    ".consort/features/F4-edit/pipeline.json",
+    ".consort/features/F4-edit/stories/S1-edit-item-details/acs/AC1-edit-form-prefilled.json",
+    ".consort/features/F4-edit/stories/S1-edit-item-details/acs/AC1-edit-form-prefilled.md",
+    ".consort/features/F4-edit/stories/S1-edit-item-details/acs/AC2-saved-edit-persists-after-reload.json",
+    ".consort/features/F4-edit/stories/S1-edit-item-details/acs/AC2-saved-edit-persists-after-reload.md",
+    ".consort/features/F4-edit/stories/S1-edit-item-details/acs/AC3-imported-item-edit-without-owner-or-due-date.json",
+    ".consort/features/F4-edit/stories/S1-edit-item-details/acs/AC3-imported-item-edit-without-owner-or-due-date.md",
+    ".consort/turn-in-flight.json"
+  ],
+  "deleted": [],
+  "snapshotted": false,
+  "transcript": {
+    "role": "spec-author",
+    "model": "opus",
+    "toolCount": 1,
+    "finalTextChars": 862
+  }
+}

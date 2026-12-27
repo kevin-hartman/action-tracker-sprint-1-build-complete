@@ -1,0 +1,30 @@
+{
+  "ordinal": 8,
+  "step": 0,
+  "label": "ux-designer-ia",
+  "kind": "invoke-role",
+  "role": "ux-designer",
+  "mode": "ia",
+  "story": "S1-edit-item-details",
+  "action": {
+    "kind": "invoke-role",
+    "role": "ux-designer",
+    "mode": "ia",
+    "story": "S1-edit-item-details"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/design/ia.md",
+    ".consort/turn-in-flight.json"
+  ],
+  "deleted": [
+    ".consort/features/F4-edit/.handback/ux-designer.S1-edit-item-details.md"
+  ],
+  "snapshotted": false,
+  "transcript": {
+    "role": "ux-designer",
+    "model": "opus",
+    "toolCount": 1,
+    "finalTextChars": 200
+  }
+}

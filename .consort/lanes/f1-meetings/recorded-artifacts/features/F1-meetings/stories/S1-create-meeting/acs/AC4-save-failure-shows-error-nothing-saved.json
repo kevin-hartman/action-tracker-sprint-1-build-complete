@@ -1,0 +1,23 @@
+{
+  "id": "AC4-save-failure-shows-error-nothing-saved",
+  "given": "the organizer has filled in a valid title and date",
+  "when": "they submit and the save fails or the database cannot be reached",
+  "then": "a clear error is shown to the organizer and no meeting (partial or complete) is persisted",
+  "status": "passing",
+  "independence": {
+    "distinct_from_prior": true,
+    "rationale": "Infrastructure failure handling with atomicity; distinct from input validation and success."
+  },
+  "layer": "E2E",
+  "api_contract_id": "EP1-create-meeting",
+  "architectural_notes": "E2E-layer (client-visible): on an EP1 failure response the client renders form-error (role=alert) + toast-error and retains the title/date inputs, verified by component tests rendering the create form against a rejected request. The server half stays covered by the API-level tests (T22-T25): the service owns the transaction and rolls back on a repository/DB error, the boundary maps it to EP1's 500/503 {error} body, and no meeting row exists on the paired branch.",
+  "ui_seams": [
+    "create-meeting-form",
+    "meeting-title-input",
+    "meeting-date-input",
+    "create-meeting-submit",
+    "form-error",
+    "toast-error"
+  ],
+  "e2e_exempt_reason": "a save/DB failure cannot be induced against the single shared deployed app without mocking the endpoint or taking the DB down (both forbidden), so no satisfiable browser e2e exists"
+}

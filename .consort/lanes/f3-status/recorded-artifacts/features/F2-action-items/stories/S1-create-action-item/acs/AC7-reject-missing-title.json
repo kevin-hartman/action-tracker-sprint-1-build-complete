@@ -1,0 +1,14 @@
+{
+  "id": "AC7-reject-missing-title",
+  "given": "a meeting exists and a person is on record",
+  "when": "a create request is sent with the title missing, empty, or whitespace-only, and a valid owner and due date",
+  "then": "the request is rejected with an error naming the title field, and no action item is saved",
+  "status": "passing",
+  "independence": {
+    "distinct_from_prior": true,
+    "rationale": "Title validation rejection; the required title rule can be absent while owner/due-date/status rules and the happy path all pass."
+  },
+  "layer": "API",
+  "api_contract_id": "EP1-create-action-item",
+  "architectural_notes": "Layer API, placed per the project architecture canon established by F1-meetings. Inherits the project NFR posture (data-integrity, testing, layering, performance, scalability, config-in-env, observability, operability, resilience). Projected deterministically (no novel cross-cutting concern); the design gate + layering fitness are the backstop."
+}

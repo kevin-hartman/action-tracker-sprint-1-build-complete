@@ -1,0 +1,4 @@
+{
+  "diagnosis": "Test-authoring defect in client/tests/e2e/reject-departed-owner.spec.ts (@T62), app is correct: the /api/people page.route handler stays installed through page.reload(); the reloaded page re-requests /api/people, the handler's route.fetch() is still in flight when the test ends, raising 'route.fetch: Test ended' as a worker-level error that aborts the worker so T58 (reject-invalid-due-date.spec.ts) did not run.",
+  "fixDirective": "In client/tests/e2e/reject-departed-owner.spec.ts insert 'await page.unrouteAll({ behavior: \"ignoreErrors\" });' immediately before 'await page.reload();' (line 26), so the post-reload verification reads the real people list and no route callback outlives the test. Change nothing else; no app code change."
+}

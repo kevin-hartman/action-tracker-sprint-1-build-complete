@@ -1,0 +1,22 @@
+{
+  "id": "AC1-open-meeting-shows-actions",
+  "given": "an imported meeting has actions with owners, due dates and statuses",
+  "when": "a team lead selects that meeting from the meetings list",
+  "then": "the meeting page shows the meeting title and date and lists each of its actions with its owner name, due date and status as text",
+  "status": "passing",
+  "layer": "E2E",
+  "architectural_notes": "E2E read: MeetingDetailPage (/meetings/:id via meeting-link) loads EP3 via client/api -> app/routes/meetings.py -> meeting service get_meeting -> meeting + action repositories (LEFT JOIN people) -> app/models meeting/action_item/person; the client renders heading, date and one action-row per action as text. Imported history comes from S3's data migration (NFR14) on the paired branch, no mocks.",
+  "ui_seams": [
+    "meeting-link",
+    "meeting-heading",
+    "meeting-date",
+    "action-table",
+    "action-row",
+    "action-title",
+    "action-owner",
+    "action-due",
+    "action-status"
+  ],
+  "api_contract_id": "EP3-get-meeting",
+  "e2e_exempt_reason": "no create path for action_items in this feature; covered by component tests on supplied rows + API test of EP3 against migrated history"
+}

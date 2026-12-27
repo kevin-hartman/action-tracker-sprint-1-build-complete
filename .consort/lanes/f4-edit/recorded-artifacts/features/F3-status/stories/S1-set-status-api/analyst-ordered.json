@@ -1,0 +1,183 @@
+{
+  "items": [
+    {
+      "id": "T1",
+      "description": "PATCH /api/actions/{id} with status open on a done action item (seeded with a per-run uuid4 title) returns 200 with status open",
+      "ac_id": "AC1-any-direction-transition",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T2",
+      "description": "After PATCHing a done action item to open, GET /api/meetings/{id} lists that action with status open",
+      "ac_id": "AC1-any-direction-transition",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T3",
+      "description": "PATCH with status in progress on an open action item returns 200 with status in progress",
+      "ac_id": "AC1-any-direction-transition",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T4",
+      "description": "PATCH with status done on an in progress action item returns 200 with status done and read-back via GET /api/meetings/{id} shows done",
+      "ac_id": "AC1-any-direction-transition",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T5",
+      "description": "PATCH with status done on a done action item (same status) returns 200 with status done",
+      "ac_id": "AC1-any-direction-transition",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T6",
+      "description": "When the status UPDATE commit is forced to fail, the real action_items row keeps its previous saved status (nothing persisted)",
+      "ac_id": "AC1-any-direction-transition",
+      "status": "pending",
+      "kind": "fitness",
+      "invariant_id": "PI1-status-update-atomic"
+    },
+    {
+      "id": "T7",
+      "description": "When the status UPDATE commit fails, the PATCH API returns an {error} response with a 5xx status",
+      "ac_id": "AC1-any-direction-transition",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR11-atomic-status-save"
+    },
+    {
+      "id": "T9",
+      "description": "The median of 7-11 warm status PATCH requests on the branch completes in under 500 ms",
+      "ac_id": "AC1-any-direction-transition",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR6-performance"
+    },
+    {
+      "id": "T10",
+      "description": "The median of 7-11 warm GET /api/meetings/{id} requests returns the actions with a just-changed status in under 500 ms",
+      "ac_id": "AC1-any-direction-transition",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR7-scalability"
+    },
+    {
+      "id": "T11",
+      "description": "A PATCH /api/actions/{id} request emits a console request log line",
+      "ac_id": "AC1-any-direction-transition",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR9-observability"
+    },
+    {
+      "id": "T12",
+      "description": "PATCH with an invalid status value (e.g. blocked) on an open action item returns 422 with errors.status naming open, in progress and done",
+      "ac_id": "AC2-rejects-invalid-status",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T13",
+      "description": "After a rejected invalid-status PATCH, reading the item back via GET /api/meetings/{id} still shows status open",
+      "ac_id": "AC2-rejects-invalid-status",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T14",
+      "description": "PATCH with the status field omitted returns 422 with errors.status naming the allowed values",
+      "ac_id": "AC2-rejects-invalid-status",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T15",
+      "description": "PATCH with an empty-string status returns 422 with errors.status and the saved status is unchanged",
+      "ac_id": "AC2-rejects-invalid-status",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T16",
+      "description": "An invalid status PATCH against a real branch row returns 422 errors.status naming open, in progress and done",
+      "ac_id": "AC2-rejects-invalid-status",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR1-status-write-validation"
+    },
+    {
+      "id": "T17",
+      "description": "After an invalid status PATCH the real row's status reads back unchanged",
+      "ac_id": "AC2-rejects-invalid-status",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR1-status-write-validation"
+    },
+    {
+      "id": "T18",
+      "description": "ActionService.set_status called with its injected session and an invalid status raises ValidationError and the repository update_status write is never reached (patched, assert-not-called)",
+      "ac_id": "AC2-rejects-invalid-status",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR1-status-write-validation"
+    },
+    {
+      "id": "T19",
+      "description": "PATCH status on an imported action item with no owner and no due date returns 200 with the new status",
+      "ac_id": "AC3-preserves-owner-and-due",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T20",
+      "description": "After a status change on an imported unowned undated item, the response and GET /api/meetings/{id} show owner_id, owner_name and due_date still null",
+      "ac_id": "AC3-preserves-owner-and-due",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T21",
+      "description": "After a status change, the item's title and meeting_id are unchanged on read-back",
+      "ac_id": "AC3-preserves-owner-and-due",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T22",
+      "description": "PATCH carrying extra fields (owner_id, due_date) alongside status changes only status and leaves owner and due date null",
+      "ac_id": "AC3-preserves-owner-and-due",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T23",
+      "description": "Changing status of an imported row with NULL owner_id and NULL due_date leaves both NULL on read-back",
+      "ac_id": "AC3-preserves-owner-and-due",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR2-history-untouched"
+    },
+    {
+      "id": "T24",
+      "description": "Schema inspection on the branch after upgrade head shows no foreign key on action_items.owner_id",
+      "ac_id": "AC3-preserves-owner-and-due",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR3-owner-column-unconstrained"
+    },
+    {
+      "id": "T25",
+      "description": "Schema inspection on the branch after upgrade head shows no index on action_items.owner_id",
+      "ac_id": "AC3-preserves-owner-and-due",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR3-owner-column-unconstrained"
+    }
+  ]
+}

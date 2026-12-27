@@ -1,0 +1,20 @@
+{
+  "cycle_id": "cycle-001",
+  "feature_id": "F2-action-items",
+  "story_id": "S1-create-action-item",
+  "ac_id": "AC3-reject-bad-owner",
+  "test_id": "T39",
+  "test_description": "POST with owner_id missing returns 422 with errors.owner_id and no action item is saved",
+  "experiment_slug": "exp1",
+  "branch_id": "experiment-s1-create-action-item-exp1",
+  "red_at": "2026-12-27T06:58:36.317Z",
+  "layer": "API",
+  "test_ids": [
+    "T39",
+    "T40",
+    "T49"
+  ],
+  "chunk": "API-2",
+  "green_at": "2026-12-27T07:27:36.829Z",
+  "navigator_verdict": "passed"
+}

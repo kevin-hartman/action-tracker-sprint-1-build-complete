@@ -1,0 +1,28 @@
+{
+  "ordinal": 74,
+  "step": 0,
+  "label": "driver",
+  "kind": "invoke-role",
+  "role": "driver",
+  "story": "S3-reject-invalid-edit",
+  "action": {
+    "kind": "invoke-role",
+    "role": "driver",
+    "story": "S3-reject-invalid-edit"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/cycles/F4-edit/S3-reject-invalid-edit/AC2-invalid-owner-field-message/cycle-001.json",
+    ".consort/table-snapshots.jsonl",
+    ".consort/test-interactions.jsonl",
+    ".consort/test-run.jsonl"
+  ],
+  "deleted": [],
+  "snapshotted": false,
+  "transcript": {
+    "role": "driver",
+    "model": "opus",
+    "toolCount": 11,
+    "finalTextChars": 1009
+  }
+}

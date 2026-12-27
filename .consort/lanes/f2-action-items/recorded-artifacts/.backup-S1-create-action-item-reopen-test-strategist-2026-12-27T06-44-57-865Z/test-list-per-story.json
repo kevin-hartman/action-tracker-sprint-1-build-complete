@@ -1,0 +1,185 @@
+{
+  "feature_id": "F2-action-items",
+  "story_id": "S1-create-action-item",
+  "ordered_for": "design-momentum",
+  "items": [
+    {
+      "id": "T1",
+      "description": "POST /api/meetings/{id}/actions with a non-blank title, a current person as owner, a valid due date and no status returns 201 with that title, owner_id, owner_name, due_date and status 'open'",
+      "ac_id": "AC1-create-open-item",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T2",
+      "description": "After a valid create, GET /api/meetings/{id} lists exactly one action for that request's unique title, owned by the given person",
+      "ac_id": "AC1-create-open-item",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T3",
+      "description": "A valid POST /api/meetings/{id}/actions persists exactly one action_items row whose owner_id is the given person and status is 'open'",
+      "ac_id": "AC1-create-open-item",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR1-action-write-validation"
+    },
+    {
+      "id": "T4",
+      "description": "POST /api/meetings/{id}/actions against the paired branch responds in under 500 ms",
+      "ac_id": "AC1-create-open-item",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR7-performance"
+    },
+    {
+      "id": "T6",
+      "description": "POST with a due date earlier than today returns 201 and the stored action keeps that exact past due date when retrieved",
+      "ac_id": "AC2-past-due-date-accepted",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T8",
+      "description": "POST with owner_id omitted returns 422 with errors.owner_id and no action is stored for that title",
+      "ac_id": "AC3-reject-bad-owner",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T9",
+      "description": "POST with an owner_id that is not a current person on record (unknown or departed) returns 422 with errors.owner_id and no action is stored for that title",
+      "ac_id": "AC3-reject-bad-owner",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T10",
+      "description": "A POST with missing owner_id or an owner_id with no current people row returns 422 with errors.owner_id and inserts no action_items row",
+      "ac_id": "AC3-reject-bad-owner",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR1-action-write-validation"
+    },
+    {
+      "id": "T11",
+      "description": "Service called with its injected session and an owner with no current people row rejects the create without the repository insert ever being called (assert-not-called)",
+      "ac_id": "AC3-reject-bad-owner",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR1-action-write-validation"
+    },
+    {
+      "id": "T12",
+      "description": "POST with due_date omitted returns 422 with errors.due_date and no action is stored",
+      "ac_id": "AC4-reject-bad-due-date",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T13",
+      "description": "POST with a due_date not in YYYY-MM-DD form returns 422 with errors.due_date and no action is stored",
+      "ac_id": "AC4-reject-bad-due-date",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T14",
+      "description": "POST with an impossible calendar due_date (2026-02-30) returns 422 with errors.due_date and no action is stored",
+      "ac_id": "AC4-reject-bad-due-date",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T15",
+      "description": "A POST with missing or non-ISO/impossible due_date returns 422 with errors.due_date and inserts no action_items row",
+      "ac_id": "AC4-reject-bad-due-date",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR1-action-write-validation"
+    },
+    {
+      "id": "T16",
+      "description": "POST with a status other than 'open' returns 422 with errors.status and no action is stored",
+      "ac_id": "AC5-reject-invalid-status",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T17",
+      "description": "POST with status 'open' explicitly is accepted with 201 and the returned status is 'open'",
+      "ac_id": "AC5-reject-invalid-status",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T18",
+      "description": "A POST with a status other than 'open' returns 422 with errors.status and inserts no action_items row",
+      "ac_id": "AC5-reject-invalid-status",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR1-action-write-validation"
+    },
+    {
+      "id": "T19",
+      "description": "POST whose save fails after validation (injected commit failure) returns a clear {error} with a 409/500/503 status and no action exists for that title, none without an owner",
+      "ac_id": "AC6-failed-save-atomic",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T20",
+      "description": "When the owner's people row is removed before the save completes or the INSERT/commit fails, POST returns a clear {error} and no action_items row exists for the request, none with a NULL owner_id",
+      "ac_id": "AC6-failed-save-atomic",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR2-atomic-action-save"
+    },
+    {
+      "id": "T21",
+      "description": "On the real branch DB, when the action_items commit is forced to raise, neither the action_items row nor any partial row persists for the request",
+      "ac_id": "AC6-failed-save-atomic",
+      "status": "pending",
+      "kind": "fitness",
+      "invariant_id": "PI1-action-create-atomic"
+    },
+    {
+      "id": "T22",
+      "description": "A failed POST /api/meetings/{id}/actions logs the error to the console and GET /api/health still returns 200",
+      "ac_id": "AC6-failed-save-atomic",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR10-observability"
+    },
+    {
+      "id": "T23",
+      "description": "POST with the title omitted returns 422 with errors.title and no action is stored",
+      "ac_id": "AC7-reject-missing-title",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T24",
+      "description": "POST with an empty title returns 422 with errors.title and no action is stored",
+      "ac_id": "AC7-reject-missing-title",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T25",
+      "description": "POST with a whitespace-only title returns 422 with errors.title and no action is stored",
+      "ac_id": "AC7-reject-missing-title",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T26",
+      "description": "A POST with a missing, empty, or whitespace-only title returns 422 with errors.title and inserts no action_items row",
+      "ac_id": "AC7-reject-missing-title",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR1-action-write-validation"
+    }
+  ]
+}

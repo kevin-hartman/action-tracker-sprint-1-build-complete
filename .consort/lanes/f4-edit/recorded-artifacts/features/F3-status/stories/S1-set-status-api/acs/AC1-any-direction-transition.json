@@ -1,0 +1,10 @@
+{
+  "id": "AC1-any-direction-transition",
+  "given": "an existing action item whose saved status is done",
+  "when": "a status update to open is submitted via the API (and likewise any other of open, in progress, done)",
+  "then": "the request succeeds and reading the item back returns the newly set status",
+  "status": "passing",
+  "layer": "API",
+  "architectural_notes": "API: PATCH /api/actions/{id} in app/routes/actions.py delegates to ActionService.set_status (app/services/action_service.py), which accepts any of open/in progress/done from any current status with no transition guard, and ActionRepository.update_status (app/repositories/action_repository.py) persists it in one transaction (PI1). Read-back via the PATCH 200 body and inherited GET /api/meetings/{id}, tested on the real branch.",
+  "api_contract_id": "EP1-set-action-status"
+}

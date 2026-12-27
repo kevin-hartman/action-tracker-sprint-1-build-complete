@@ -1,0 +1,18 @@
+{
+  "ordinal": 41,
+  "step": 0,
+  "label": "gate-surface",
+  "kind": "surface-gate",
+  "story": "S2-reassign-owner",
+  "action": {
+    "kind": "surface-gate",
+    "story": "S2-reassign-owner"
+  },
+  "produced": [
+    ".consort/features/F4-edit/pipeline.json"
+  ],
+  "deleted": [
+    ".consort/turn-in-flight.json"
+  ],
+  "snapshotted": false
+}

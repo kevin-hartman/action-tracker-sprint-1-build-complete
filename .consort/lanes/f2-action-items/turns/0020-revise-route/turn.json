@@ -1,0 +1,38 @@
+{
+  "ordinal": 20,
+  "step": 0,
+  "label": "revise-route",
+  "kind": "revise-route",
+  "role": "ux-designer",
+  "story": "S1-create-action-item",
+  "action": {
+    "kind": "revise-route",
+    "story": "S1-create-action-item",
+    "role": "ux-designer",
+    "gate": "ia",
+    "reason": "blocking smell \"reflect-ia-defect\": reflection gate: IA says action-owner-select options are ALL people on record, but OD1/AC3 make a person with left_at set an invalid owner (422 errors.owner_id). The IA control would offer departed people the user can pick, which then fail. IA must say the select lists only CURRENT people (left_at IS NULL), matching OD1 and the S2 note that its dropdown lists the same current people.",
+    "source": "smell:reflect-ia-defect"
+  },
+  "produced": [
+    ".consort/features/F2-action-items/.handback/architect-reviewer.S1-create-action-item.md",
+    ".consort/features/F2-action-items/.handback/ux-designer.S1-create-action-item.md",
+    ".consort/features/F2-action-items/pipeline.json",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/acs/AC1-create-open-item.json",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/acs/AC2-past-due-date-accepted.json",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/acs/AC3-reject-bad-owner.json",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/acs/AC4-reject-bad-due-date.json",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/acs/AC5-reject-invalid-status.json",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/acs/AC6-failed-save-atomic.json",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/acs/AC7-reject-missing-title.json",
+    ".consort/features/F2-action-items/test-list.json",
+    ".consort/smells.json"
+  ],
+  "deleted": [
+    ".consort/features/F2-action-items/stories/S1-create-action-item/analyst-ordered.json",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/ia-coverage.json",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/reflect-verdict.json",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/test-list-per-story.json",
+    ".consort/turn-in-flight.json"
+  ],
+  "snapshotted": false
+}

@@ -1,0 +1,3 @@
+REVISE (Product Owner): blocking smell "reflect-ia-defect": reflection gate: ia.md (Edit action surface, F4 S1 states) says save → `PATCH /api/actions/:id`, but EP1-edit-action and the ACs/tests use `PUT /api/actions/{id}` (OD2 keeps F3's PATCH {status} unchanged). The IA must say PUT so the build does not reuse the F3 status PATCH.
+
+Re-author this story's architectural annotations + architecture.json to address the above. Do NOT re-emit the same overlap/redundancy; if no honest, not-already-delivered behavior remains, say so as an open question rather than fabricating one.

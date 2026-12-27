@@ -1,0 +1,8 @@
+[
+{"id":"cmp-1","description":"CreateMeetingForm submitted with a valid title and date against the real API shows the toast-success confirmation","ac_id":"AC1-create-meeting-succeeds","status":"pending","kind":"component","scenario_file":"client/tests/components/CreateMeetingForm.test.tsx"},
+{"id":"cmp-2","description":"CreateMeetingForm submitted with a valid uniquely-keyed title and date reports the created meeting with that title and date to its parent","ac_id":"AC1-create-meeting-succeeds","status":"pending","kind":"component","scenario_file":"client/tests/components/CreateMeetingForm.test.tsx"},
+{"id":"cmp-3","description":"CreateMeetingForm submitted with an empty title renders the field-named error in meeting-title-error from the real 422","ac_id":"AC2-missing-title-rejected","status":"pending","kind":"component","scenario_file":"client/tests/components/CreateMeetingForm.test.tsx"},
+{"id":"cmp-4","description":"CreateMeetingForm submitted with a whitespace-only title renders meeting-title-error and no success toast","ac_id":"AC2-missing-title-rejected","status":"pending","kind":"component","scenario_file":"client/tests/components/CreateMeetingForm.test.tsx"},
+{"id":"cmp-5","description":"CreateMeetingForm submitted with the date missing renders the field-named error in meeting-date-error from the real 422","ac_id":"AC3-missing-or-invalid-date-rejected","status":"pending","kind":"component","scenario_file":"client/tests/components/CreateMeetingForm.test.tsx"},
+{"id":"cmp-6","description":"CreateMeetingForm submitted with a non-date value renders meeting-date-error and no success toast","ac_id":"AC3-missing-or-invalid-date-rejected","status":"pending","kind":"component","scenario_file":"client/tests/components/CreateMeetingForm.test.tsx"}
+]

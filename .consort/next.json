@@ -1,0 +1,89 @@
+{
+  "scope": "project",
+  "sprint": "sprint-2",
+  "state": {
+    "coarse_phase": "planning",
+    "derived_phase": null,
+    "stories": {},
+    "open_gates": [],
+    "blockers": []
+  },
+  "primary_action": {
+    "kind": "invoke-role",
+    "describe": "dispatch spec-author for propose",
+    "lane": "planning"
+  },
+  "options": [
+    {
+      "id": "sprint.drive",
+      "title": "Drive sprint sprint-2, several features at once (you choose how many)",
+      "hil_prompt": "Drive sprint sprint-2 with several features at once, each in its own lane? You choose how many. Every gate still stops for you.",
+      "kind": "action",
+      "enact": {
+        "bin": "consort-drive",
+        "args": [
+          "--sprint",
+          "sprint-2",
+          "--cap",
+          "<lanes>"
+        ],
+        "inputs": [
+          {
+            "token": "<lanes>",
+            "prompt": "How many features at once? (2 is this project's default)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "sprint.drive-serial",
+      "title": "Drive sprint sprint-2, one feature at a time",
+      "hil_prompt": "Drive sprint sprint-2 one feature at a time? Every gate still stops for you.",
+      "kind": "action",
+      "enact": {
+        "bin": "consort-drive",
+        "args": [
+          "--sprint",
+          "sprint-2",
+          "--cap",
+          "1"
+        ]
+      }
+    },
+    {
+      "id": "sprint.drive-proxy",
+      "title": "Drive sprint sprint-2 with the Human Proxy approving every gate",
+      "hil_prompt": "Let the Human Proxy approve EVERY gate of sprint sprint-2 for you (spec, acceptance, deploy, and promote, which merges into the tier), with as many features at once as you choose? It runs headless until the sprint is done or a feature raises to you.",
+      "kind": "action",
+      "enact": {
+        "bin": "consort-drive",
+        "args": [
+          "--sprint",
+          "sprint-2",
+          "--cap",
+          "<lanes>",
+          "--human-proxy"
+        ],
+        "inputs": [
+          {
+            "token": "<lanes>",
+            "prompt": "How many features at once? (2 is this project's default)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hold",
+      "title": "Stop here (checkpoint)",
+      "hil_prompt": "Checkpoint and resume later?",
+      "kind": "noop",
+      "enact": null
+    }
+  ],
+  "awaiting_human": true,
+  "next_action_awaits_human": false,
+  "summary": "sprint sprint-2 is mid-flight (planning). The next step is: dispatch spec-author for propose. No drive is running; pick how to continue.",
+  "authoritative_playbook_version": "0.4.63",
+  "generated_at": "2026-12-27T09:47:43.367Z",
+  "drive_running": false
+}

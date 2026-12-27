@@ -1,0 +1,34 @@
+{
+  "scope": "feature",
+  "feature": "F4-edit",
+  "state": {
+    "coarse_phase": "done",
+    "derived_phase": "complete",
+    "stories": {
+      "S1-edit-item-details": "done",
+      "S2-reassign-owner": "done",
+      "S3-reject-invalid-edit": "done"
+    },
+    "open_gates": [],
+    "blockers": []
+  },
+  "primary_action": {
+    "kind": "done",
+    "describe": "release-engineer END promote (complete)",
+    "lane": "done"
+  },
+  "options": [
+    {
+      "id": "done",
+      "title": "Nothing to do (workflow complete)",
+      "hil_prompt": "This feature is fully shipped. Start a new feature or sprint?",
+      "kind": "noop",
+      "enact": null
+    }
+  ],
+  "awaiting_human": false,
+  "next_action_awaits_human": false,
+  "summary": "feature F4-edit is complete: every story was built, accepted, and deployed per story, and the feature is merged. Nothing left to do.",
+  "authoritative_playbook_version": "0.4.63",
+  "generated_at": "2026-12-27T09:47:38.781Z"
+}

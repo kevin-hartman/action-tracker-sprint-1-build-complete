@@ -1,0 +1,281 @@
+{
+  "feature_id": "F3-status",
+  "ordered_for": "design-momentum",
+  "items": [
+    {
+      "id": "T1",
+      "description": "PATCH /api/actions/{id} with status open on a done action item (seeded with a per-run uuid4 title) returns 200 with status open",
+      "ac_id": "AC1-any-direction-transition",
+      "status": "green",
+      "kind": "behavior"
+    },
+    {
+      "id": "T2",
+      "description": "After PATCHing a done action item to open, GET /api/meetings/{id} lists that action with status open",
+      "ac_id": "AC1-any-direction-transition",
+      "status": "green",
+      "kind": "behavior"
+    },
+    {
+      "id": "T3",
+      "description": "PATCH with status in progress on an open action item returns 200 with status in progress",
+      "ac_id": "AC1-any-direction-transition",
+      "status": "green",
+      "kind": "behavior"
+    },
+    {
+      "id": "T4",
+      "description": "PATCH with status done on an in progress action item returns 200 with status done and read-back via GET /api/meetings/{id} shows done",
+      "ac_id": "AC1-any-direction-transition",
+      "status": "green",
+      "kind": "behavior"
+    },
+    {
+      "id": "T5",
+      "description": "PATCH with status done on a done action item (same status) returns 200 with status done",
+      "ac_id": "AC1-any-direction-transition",
+      "status": "green",
+      "kind": "behavior"
+    },
+    {
+      "id": "T6",
+      "description": "When the status UPDATE commit is forced to fail, the real action_items row keeps its previous saved status (nothing persisted)",
+      "ac_id": "AC1-any-direction-transition",
+      "status": "green",
+      "kind": "fitness",
+      "invariant_id": "PI1-status-update-atomic"
+    },
+    {
+      "id": "T7",
+      "description": "When the status UPDATE commit fails, the PATCH API returns an {error} response with a 5xx status",
+      "ac_id": "AC1-any-direction-transition",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR11-atomic-status-save"
+    },
+    {
+      "id": "T9",
+      "description": "The median of 7-11 warm status PATCH requests on the branch completes in under 500 ms",
+      "ac_id": "AC1-any-direction-transition",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR6-performance"
+    },
+    {
+      "id": "T10",
+      "description": "The median of 7-11 warm GET /api/meetings/{id} requests returns the actions with a just-changed status in under 500 ms",
+      "ac_id": "AC1-any-direction-transition",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR7-scalability"
+    },
+    {
+      "id": "T11",
+      "description": "A PATCH /api/actions/{id} request emits a console request log line",
+      "ac_id": "AC1-any-direction-transition",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR9-observability"
+    },
+    {
+      "id": "T12",
+      "description": "PATCH with an invalid status value (e.g. blocked) on an open action item returns 422 with errors.status naming open, in progress and done",
+      "ac_id": "AC2-rejects-invalid-status",
+      "status": "green",
+      "kind": "behavior"
+    },
+    {
+      "id": "T13",
+      "description": "After a rejected invalid-status PATCH, reading the item back via GET /api/meetings/{id} still shows status open",
+      "ac_id": "AC2-rejects-invalid-status",
+      "status": "green",
+      "kind": "behavior"
+    },
+    {
+      "id": "T14",
+      "description": "PATCH with the status field omitted returns 422 with errors.status naming the allowed values",
+      "ac_id": "AC2-rejects-invalid-status",
+      "status": "green",
+      "kind": "behavior"
+    },
+    {
+      "id": "T15",
+      "description": "PATCH with an empty-string status returns 422 with errors.status and the saved status is unchanged",
+      "ac_id": "AC2-rejects-invalid-status",
+      "status": "green",
+      "kind": "behavior"
+    },
+    {
+      "id": "T16",
+      "description": "An invalid status PATCH against a real branch row returns 422 errors.status naming open, in progress and done",
+      "ac_id": "AC2-rejects-invalid-status",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR1-status-write-validation"
+    },
+    {
+      "id": "T17",
+      "description": "After an invalid status PATCH the real row's status reads back unchanged",
+      "ac_id": "AC2-rejects-invalid-status",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR1-status-write-validation"
+    },
+    {
+      "id": "T18",
+      "description": "ActionService.set_status called with its injected session and an invalid status raises ValidationError and the repository update_status write is never reached (patched, assert-not-called)",
+      "ac_id": "AC2-rejects-invalid-status",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR1-status-write-validation"
+    },
+    {
+      "id": "T19",
+      "description": "PATCH status on an imported action item with no owner and no due date returns 200 with the new status",
+      "ac_id": "AC3-preserves-owner-and-due",
+      "status": "green",
+      "kind": "behavior"
+    },
+    {
+      "id": "T20",
+      "description": "After a status change on an imported unowned undated item, the response and GET /api/meetings/{id} show owner_id, owner_name and due_date still null",
+      "ac_id": "AC3-preserves-owner-and-due",
+      "status": "green",
+      "kind": "behavior"
+    },
+    {
+      "id": "T21",
+      "description": "After a status change, the item's title and meeting_id are unchanged on read-back",
+      "ac_id": "AC3-preserves-owner-and-due",
+      "status": "green",
+      "kind": "behavior"
+    },
+    {
+      "id": "T22",
+      "description": "PATCH carrying extra fields (owner_id, due_date) alongside status changes only status and leaves owner and due date null",
+      "ac_id": "AC3-preserves-owner-and-due",
+      "status": "green",
+      "kind": "behavior"
+    },
+    {
+      "id": "T23",
+      "description": "Changing status of an imported row with NULL owner_id and NULL due_date leaves both NULL on read-back",
+      "ac_id": "AC3-preserves-owner-and-due",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR2-history-untouched"
+    },
+    {
+      "id": "T24",
+      "description": "Schema inspection on the branch after upgrade head shows no foreign key on action_items.owner_id",
+      "ac_id": "AC3-preserves-owner-and-due",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR3-owner-column-unconstrained"
+    },
+    {
+      "id": "T25",
+      "description": "Schema inspection on the branch after upgrade head shows no index on action_items.owner_id",
+      "ac_id": "AC3-preserves-owner-and-due",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR3-owner-column-unconstrained"
+    },
+    {
+      "id": "T26",
+      "description": "After a status change, GET /api/meetings/{id} against the real branch with imported history returns the meeting's actions including the just-changed status with a median latency under 500 ms over 7-11 warm requests",
+      "ac_id": "AC1-change-status-on-meeting-page",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR7-scalability"
+    },
+    {
+      "id": "T27",
+      "description": "Choosing 'open' in the status-select of a row seeded as done sends the real PATCH, and the row's action-status badge then reads 'open' with the same value read back from the real API",
+      "ac_id": "AC1-change-status-on-meeting-page",
+      "status": "green",
+      "kind": "component",
+      "scenario_file": "client/tests/components/ActionRow.set-status.test.tsx"
+    },
+    {
+      "id": "T28",
+      "description": "E2E journey on /meetings/:id in a real browser: seed an action via the add-action form (per-run crypto.randomUUID()-suffixed title), set its status-select to done then to open, see toast-success, reload, and the action-status still reads open",
+      "ac_id": "AC1-change-status-on-meeting-page",
+      "status": "green",
+      "kind": "client",
+      "scenario_file": "client/tests/e2e/set-status.spec.ts"
+    },
+    {
+      "id": "T29",
+      "description": "The status-select is a native select with accessible name 'Status for <title>' that is reachable by Tab and offers open, in progress and done options",
+      "ac_id": "AC2-keyboard-only",
+      "status": "green",
+      "kind": "component",
+      "scenario_file": "client/tests/components/ActionRow.status-keyboard.test.tsx"
+    },
+    {
+      "id": "T30",
+      "description": "Selecting 'in progress' by keyboard alone on a focused status-select saves via the real API and the action-status badge reads 'in progress'",
+      "ac_id": "AC2-keyboard-only",
+      "status": "green",
+      "kind": "component",
+      "scenario_file": "client/tests/components/ActionRow.status-keyboard.test.tsx"
+    },
+    {
+      "id": "T31",
+      "description": "E2E journey on /meetings/:id using only the keyboard: create an action through the add-action form (per-run crypto.randomUUID()-suffixed title), then Tab to its 'Status for <title>' status-select, ArrowDown to in progress, no pointer; the action-status reads in progress and persists after reload",
+      "ac_id": "AC2-keyboard-only",
+      "status": "green",
+      "kind": "client",
+      "scenario_file": "client/tests/e2e/set-status-keyboard.spec.ts"
+    },
+    {
+      "id": "T32",
+      "description": "Action row component renders an 'open' action's status badge with visible text 'open' and the badge--open design-guide class on the action-status seam",
+      "ac_id": "AC3-text-status-labels",
+      "status": "green",
+      "kind": "component",
+      "scenario_file": "client/tests/components/ActionRow.status-label.test.tsx"
+    },
+    {
+      "id": "T33",
+      "description": "Action row component renders an 'in progress' action's status badge with visible text 'in progress' and the badge--in-progress class on the action-status seam",
+      "ac_id": "AC3-text-status-labels",
+      "status": "green",
+      "kind": "component",
+      "scenario_file": "client/tests/components/ActionRow.status-label.test.tsx"
+    },
+    {
+      "id": "T34",
+      "description": "Action row component renders a 'done' action's status badge with visible text 'done' and the badge--done class on the action-status seam",
+      "ac_id": "AC3-text-status-labels",
+      "status": "green",
+      "kind": "component",
+      "scenario_file": "client/tests/components/ActionRow.status-label.test.tsx"
+    },
+    {
+      "id": "T35",
+      "description": "E2E journey on /meetings/:id: create three actions through the add-action form (per-run crypto.randomUUID()-suffixed titles), set them via the UI to open, in progress and done, and each row's action-status badge shows the visible text open, in progress or done",
+      "ac_id": "AC3-text-status-labels",
+      "status": "green",
+      "kind": "client",
+      "scenario_file": "client/tests/e2e/set-status-labels.spec.ts"
+    },
+    {
+      "id": "T36",
+      "description": "When the real PATCH returns a non-2xx error (row id unknown to the server), the toast-error seam with role=alert shows a clear message",
+      "ac_id": "AC4-save-failure-feedback",
+      "status": "green",
+      "kind": "component",
+      "scenario_file": "client/tests/components/ActionRow.save-failure.test.tsx"
+    },
+    {
+      "id": "T37",
+      "description": "When the real PATCH fails, the status-select and action-status badge revert to the last saved status 'open'",
+      "ac_id": "AC4-save-failure-feedback",
+      "status": "green",
+      "kind": "component",
+      "scenario_file": "client/tests/components/ActionRow.save-failure.test.tsx"
+    }
+  ]
+}

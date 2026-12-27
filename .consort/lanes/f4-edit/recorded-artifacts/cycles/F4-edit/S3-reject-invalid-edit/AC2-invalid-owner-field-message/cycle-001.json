@@ -1,0 +1,18 @@
+{
+  "cycle_id": "cycle-001",
+  "feature_id": "F4-edit",
+  "story_id": "S3-reject-invalid-edit",
+  "ac_id": "AC2-invalid-owner-field-message",
+  "test_id": "T62",
+  "test_description": "In a real browser on /meetings/:id, saving edit-action-form with an owner who departed after the form loaded shows edit-owner-error next to edit-owner-select with the form still open and inputs retained, and after reload action-owner shows the original owner. Spec: client/tests/e2e/reject-departed-owner.spec.ts",
+  "experiment_slug": "exp1",
+  "branch_id": "experiment-s3-reject-invalid-edit-exp1",
+  "red_at": "2026-12-27T09:25:52.181Z",
+  "layer": "E2E",
+  "test_ids": [
+    "T62"
+  ],
+  "chunk": "E2E-2",
+  "green_at": "2026-12-27T09:35:12.364Z",
+  "navigator_verdict": "passed"
+}

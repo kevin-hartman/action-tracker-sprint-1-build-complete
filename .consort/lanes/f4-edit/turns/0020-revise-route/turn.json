@@ -1,0 +1,32 @@
+{
+  "ordinal": 20,
+  "step": 0,
+  "label": "revise-route",
+  "kind": "revise-route",
+  "role": "spec-author",
+  "story": "S2-reassign-owner",
+  "action": {
+    "kind": "revise-route",
+    "story": "S2-reassign-owner",
+    "role": "spec-author",
+    "gate": "spec",
+    "reason": "blocking smell \"reflect-spec-defect\": reflection gate: OD3 (resolved by this story) requires ActionService.edit to accept an owner_id equal to the row's existing owner_id even if that person has departed, while rejecting a reassignment TO a departed/unknown person. No AC states this server rule, and no test covers it: T34 is only a client pre-select check, and T45 (422) covers only a non-current owner on a null-owner row, which is outside AC3's 'then'. Add an AC (or extend AC3) covering 'save with unchanged departed owner_id is accepted and the owner is preserved', and 'reassign to departed/unknown is 422 naming owner_id', so T45 and an OD3 test have an AC anchor.",
+    "source": "smell:reflect-spec-defect"
+  },
+  "produced": [
+    ".consort/features/F4-edit/.handback/spec-author.S2-reassign-owner.md",
+    ".consort/features/F4-edit/pipeline.json",
+    ".consort/features/F4-edit/stories/S2-reassign-owner/spec-revise-scope.json",
+    ".consort/features/F4-edit/test-list.json",
+    ".consort/smells.json"
+  ],
+  "deleted": [
+    ".consort/features/F4-edit/stories/S2-reassign-owner/acs/AC3-assign-owner-to-unowned-imported-item.json",
+    ".consort/features/F4-edit/stories/S2-reassign-owner/acs/AC3-assign-owner-to-unowned-imported-item.md",
+    ".consort/features/F4-edit/stories/S2-reassign-owner/analyst-ordered.json",
+    ".consort/features/F4-edit/stories/S2-reassign-owner/reflect-verdict.json",
+    ".consort/features/F4-edit/stories/S2-reassign-owner/test-list-per-story.json",
+    ".consort/turn-in-flight.json"
+  ],
+  "snapshotted": false
+}

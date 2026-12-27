@@ -1,0 +1,29 @@
+{
+  "detected": [
+    {
+      "smell": "reflect-architecture-defect",
+      "cycle_ids": [],
+      "detail": "reflection gate: AC4 outcome is client-visible ('a clear error is shown to the organizer': form-error + toast-error with inputs retained per IA) but its layer is API. Its notes claim component tests cover the client rendering, yet the test-list has none, and a component test is only accepted on an E2E-layer AC. Re-layer AC4 to E2E (keep its API-level tests T22-T25) so the client error rendering can be anchored.",
+      "story_id": "S1-create-meeting",
+      "detected_at": "2026-12-27T05:03:33.113Z",
+      "resolution": "revised by human-proxy: full design re-run (architecture gate)",
+      "resolution_kind": "revised",
+      "revised_artifact_sha": "9006825e9e156db81be90e89796d385f928264b0",
+      "revise_lap": "S1-create-meeting@2026-12-27T05:03:33.322Z#1"
+    },
+    {
+      "smell": "reflect-testlist-defect",
+      "cycle_ids": [],
+      "detail": "reflection gate: AC4's client-visible outcome (form-error role=alert + toast-error, title/date inputs retained) has no covering test. Its architectural_notes say component tests cover it, but T22-T25 are all server-side. Add a kind:component test in client/tests/components/CreateMeetingForm.test.tsx for form-error, toast-error and retained inputs. Don't stub the endpoint or fetch; use a real failure that needs no mock, or render with the failure state already applied as props.",
+      "story_id": "S1-create-meeting",
+      "detected_at": "2026-12-27T05:04:23.419Z",
+      "resolution": "revised by human-proxy: full design re-run (test_list gate)",
+      "resolution_kind": "revised",
+      "revised_artifact_sha": "9006825e9e156db81be90e89796d385f928264b0",
+      "revise_lap": "S1-create-meeting@2026-12-27T05:04:23.641Z#2"
+    }
+  ],
+  "reflect_revise_count": {
+    "S1-create-meeting": 2
+  }
+}

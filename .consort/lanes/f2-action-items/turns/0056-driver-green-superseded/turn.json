@@ -1,0 +1,32 @@
+{
+  "ordinal": 56,
+  "step": 0,
+  "label": "driver-green-superseded",
+  "kind": "invoke-role",
+  "role": "driver",
+  "mode": "green-superseded",
+  "story": "S1-create-action-item",
+  "action": {
+    "kind": "invoke-role",
+    "role": "driver",
+    "story": "S1-create-action-item",
+    "buildMode": "green-superseded"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/drive.pid",
+    ".consort/escalations/driver-green__F2-action-items__S1-create-action-item.json",
+    ".consort/run-config.json",
+    ".consort/table-snapshots.jsonl",
+    ".consort/test-interactions.jsonl",
+    ".consort/test-run.jsonl"
+  ],
+  "deleted": [],
+  "snapshotted": false,
+  "transcript": {
+    "role": "driver",
+    "model": "opus",
+    "toolCount": 2,
+    "finalTextChars": 203
+  }
+}

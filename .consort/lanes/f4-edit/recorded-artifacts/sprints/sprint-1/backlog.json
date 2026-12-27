@@ -1,0 +1,21 @@
+{
+  "sprint": "sprint-1",
+  "features": [
+    {
+      "id": "F1-meetings",
+      "size": "L"
+    },
+    {
+      "id": "F2-action-items",
+      "size": "M"
+    },
+    {
+      "id": "F3-status",
+      "size": "S"
+    },
+    {
+      "id": "F4-edit",
+      "size": "M"
+    }
+  ]
+}

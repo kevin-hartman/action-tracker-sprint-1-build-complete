@@ -1,0 +1,262 @@
+{
+  "items": [
+    {
+      "id": "T41",
+      "description": "GET /api/meetings/{id} for a meeting seeded with an owned, dated action returns 200 with the meeting id, title and date and an actions entry carrying that action's title, owner_name, due_date and status",
+      "ac_id": "AC1-open-meeting-shows-actions",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T42",
+      "description": "GET /api/meetings/{id} for a meeting with several actions returns every one of its actions and none belonging to another meeting",
+      "ac_id": "AC1-open-meeting-shows-actions",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T43",
+      "description": "GET /api/meetings/{id} for an id that matches no meeting returns 404 with an {error} body",
+      "ac_id": "AC1-open-meeting-shows-actions",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T44",
+      "description": "Direct INSERT into action_items with a meeting_id that matches no meetings row is rejected with a foreign-key violation on the real branch",
+      "ac_id": "AC1-open-meeting-shows-actions",
+      "status": "pending",
+      "kind": "fitness",
+      "invariant_id": "PI7-action-meeting-fk"
+    },
+    {
+      "id": "T45",
+      "description": "Direct INSERT into action_items with a NULL title is rejected with a NOT NULL violation on action_items.title",
+      "ac_id": "AC1-open-meeting-shows-actions",
+      "status": "pending",
+      "kind": "fitness",
+      "invariant_id": "PI8-action-title-not-null"
+    },
+    {
+      "id": "T46",
+      "description": "Direct INSERT into action_items with a status outside open/in progress/done is rejected with a CHECK violation on ck_action_items_status",
+      "ac_id": "AC1-open-meeting-shows-actions",
+      "status": "pending",
+      "kind": "fitness",
+      "invariant_id": "PI9-action-status-check"
+    },
+    {
+      "id": "T47",
+      "description": "@pytest.mark.migration: downgrade to the people/action_items migration's own down_revision (read from the migration) then upgrade head recreates people and action_items with their columns, FK, NOT NULL and CHECK constraints (schema only, no data-survival claim)",
+      "ac_id": "AC1-open-meeting-shows-actions",
+      "status": "pending",
+      "kind": "fitness",
+      "invariant_id": "PI10-people-actions-migration-reversible",
+      "schema_change_id": "SC2-create-people-action-items"
+    },
+    {
+      "id": "T48",
+      "description": "@pytest.mark.migration: after downgrade to the migration's own down_revision then upgrade head, index ix_action_items_meeting_id on action_items(meeting_id) exists again",
+      "ac_id": "AC1-open-meeting-shows-actions",
+      "status": "pending",
+      "kind": "fitness",
+      "schema_change_id": "SC3-add-action-items-meeting-index"
+    },
+    {
+      "id": "T50",
+      "description": "GET /api/meetings/{id} against the paired branch with the imported history responds in under 500 ms",
+      "ac_id": "AC1-open-meeting-shows-actions",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR6-performance"
+    },
+    {
+      "id": "T51",
+      "description": "After upgrade head on the paired branch, the imported action_items rows are present unchanged, including the null-owner, null-due-date and departed-owner rows",
+      "ac_id": "AC1-open-meeting-shows-actions",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR14-imported-actions-history"
+    },
+    {
+      "id": "T52",
+      "description": "After upgrade head on the paired branch, GET /api/meetings/{id} returns the imported action_items for their meeting",
+      "ac_id": "AC1-open-meeting-shows-actions",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR14-imported-actions-history"
+    },
+    {
+      "id": "T53",
+      "description": "MeetingDetailPage rendered for a real meeting shows the meeting-heading title and meeting-date text from the real API",
+      "ac_id": "AC1-open-meeting-shows-actions",
+      "status": "pending",
+      "kind": "component",
+      "scenario_file": "client/tests/components/MeetingDetailPage.test.tsx"
+    },
+    {
+      "id": "T54",
+      "description": "ActionTable renders one action-row per supplied action with action-title, action-owner, action-due and action-status text",
+      "ac_id": "AC1-open-meeting-shows-actions",
+      "status": "pending",
+      "kind": "component",
+      "scenario_file": "client/tests/components/ActionTable.test.tsx"
+    },
+    {
+      "id": "T55",
+      "description": "In a browser on the deployed app, a newly created meeting (per-run crypto.randomUUID()-suffixed title) is selected via its meeting-link from / and the app routes to /meetings/:id showing that meeting-heading title",
+      "ac_id": "AC1-open-meeting-shows-actions",
+      "status": "pending",
+      "kind": "client",
+      "scenario_file": "client/tests/e2e/open-meeting.spec.ts"
+    },
+    {
+      "id": "T56",
+      "description": "GET /api/meetings/{id} for a meeting with an action whose owner_id is null returns 200 with that action's owner_name null",
+      "ac_id": "AC2-unowned-action-shows-unassigned",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T57",
+      "description": "On the migrated branch action_items.owner_id carries no index (pg_indexes has none covering owner_id)",
+      "ac_id": "AC2-unowned-action-shows-unassigned",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR3-owner-column-unconstrained"
+    },
+    {
+      "id": "T58",
+      "description": "After upgrade head, the imported null-owner action row is present unchanged with owner_id NULL",
+      "ac_id": "AC2-unowned-action-shows-unassigned",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR14-imported-actions-history"
+    },
+    {
+      "id": "T59",
+      "description": "ActionTable renders the text Unassigned in action-owner (muted-value) for an action with null owner_name",
+      "ac_id": "AC2-unowned-action-shows-unassigned",
+      "status": "pending",
+      "kind": "component",
+      "scenario_file": "client/tests/components/ActionTable.test.tsx"
+    },
+    {
+      "id": "T60",
+      "description": "GET /api/meetings/{id} for a meeting with an action that has no due date returns 200 with that action's due_date null",
+      "ac_id": "AC3-no-due-date-shown-as-text",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T61",
+      "description": "After upgrade head, the imported undated action row is present unchanged with due_date NULL",
+      "ac_id": "AC3-no-due-date-shown-as-text",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR14-imported-actions-history"
+    },
+    {
+      "id": "T62",
+      "description": "ActionTable renders the text No due date in action-due (muted-value) for an action with null due_date, never a blank cell",
+      "ac_id": "AC3-no-due-date-shown-as-text",
+      "status": "pending",
+      "kind": "component",
+      "scenario_file": "client/tests/components/ActionTable.test.tsx"
+    },
+    {
+      "id": "T63",
+      "description": "GET /api/meetings/{id} for a meeting with an action whose owner_id matches no people row returns 200 with owner_name null and the rest of the meeting intact",
+      "ac_id": "AC4-departed-owner-shows-unassigned",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T64",
+      "description": "Direct INSERT into people with a NULL name on the real branch is rejected with a NOT NULL violation on people.name",
+      "ac_id": "AC4-departed-owner-shows-unassigned",
+      "status": "pending",
+      "kind": "fitness",
+      "invariant_id": "PI6-people-name-not-null"
+    },
+    {
+      "id": "T65",
+      "description": "On the migrated branch action_items.owner_id carries no foreign key constraint, so an action with an owner_id matching no people row can be inserted",
+      "ac_id": "AC4-departed-owner-shows-unassigned",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR3-owner-column-unconstrained"
+    },
+    {
+      "id": "T66",
+      "description": "After upgrade head, the imported departed-owner action row is present unchanged with an owner_id that matches no people row",
+      "ac_id": "AC4-departed-owner-shows-unassigned",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR14-imported-actions-history"
+    },
+    {
+      "id": "T67",
+      "description": "ActionTable renders Unassigned for a departed-owner action (null owner_name) while the action-table and its other rows still render",
+      "ac_id": "AC4-departed-owner-shows-unassigned",
+      "status": "pending",
+      "kind": "component",
+      "scenario_file": "client/tests/components/ActionTable.test.tsx"
+    },
+    {
+      "id": "T68",
+      "description": "MeetingDetailPage for a freshly created meeting with a unique title shows meeting-heading, meeting-date and actions-empty message and no action-table",
+      "ac_id": "AC5-meeting-without-actions-shows-empty-state",
+      "status": "pending",
+      "kind": "component",
+      "scenario_file": "client/tests/components/MeetingDetailPage.test.tsx"
+    },
+    {
+      "id": "T69",
+      "description": "In a browser, the opened meeting at /meetings/:id shows the meeting-date as text for the meeting just created",
+      "ac_id": "AC5-meeting-without-actions-shows-empty-state",
+      "status": "pending",
+      "kind": "client",
+      "scenario_file": "client/tests/e2e/open-meeting.spec.ts"
+    },
+    {
+      "id": "T70",
+      "description": "In a browser, opening a just-created meeting at /meetings/:id shows the actions-empty message 'No actions in this meeting yet' and no action-table",
+      "ac_id": "AC5-meeting-without-actions-shows-empty-state",
+      "status": "pending",
+      "kind": "client",
+      "scenario_file": "client/tests/e2e/open-meeting.spec.ts"
+    },
+    {
+      "id": "T71",
+      "description": "In a browser, the opened empty meeting at /meetings/:id shows its unique meeting-heading title above the actions-empty message",
+      "ac_id": "AC5-meeting-without-actions-shows-empty-state",
+      "status": "pending",
+      "kind": "client",
+      "scenario_file": "client/tests/e2e/open-meeting.spec.ts"
+    },
+    {
+      "id": "T72",
+      "description": "GET /api/meetings/{id} when the database cannot be reached returns 503 with a clear {error} message and no partial meeting body",
+      "ac_id": "AC6-open-meeting-unavailable-shows-error",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T73",
+      "description": "When the repository read raises a database-unreachable error, GET /api/meetings/{id} returns a 5xx with a clear {error} message and no partial meeting body",
+      "ac_id": "AC6-open-meeting-unavailable-shows-error",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR13-open-meeting-failure-clear-error"
+    },
+    {
+      "id": "T74",
+      "description": "MeetingDetailPage shows a role=alert error-banner instead of meeting-heading and action-table when the real API returns an error response",
+      "ac_id": "AC6-open-meeting-unavailable-shows-error",
+      "status": "pending",
+      "kind": "component",
+      "scenario_file": "client/tests/components/MeetingDetailPage.test.tsx"
+    }
+  ]
+}

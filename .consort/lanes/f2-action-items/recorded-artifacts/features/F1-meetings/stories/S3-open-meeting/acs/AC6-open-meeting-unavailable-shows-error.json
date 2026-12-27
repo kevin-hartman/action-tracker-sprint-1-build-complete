@@ -1,0 +1,20 @@
+{
+  "id": "AC6-open-meeting-unavailable-shows-error",
+  "given": "the database cannot be reached",
+  "when": "a team lead opens a meeting",
+  "then": "a clear error message is shown instead of an empty or partial meeting page",
+  "status": "passing",
+  "independence": {
+    "distinct_from_prior": true,
+    "rationale": "Read failure path, independent of every rendering case."
+  },
+  "layer": "E2E",
+  "architectural_notes": "E2E-layer (client-visible): on an EP3 failure response the client renders error-banner (role=alert) in place of heading/table, verified by component tests against a rejected request. Server half is an API test: the repository DB error propagates through the service and the boundary maps it to EP3's 503 {error} and logs it (NFR13, NFR9); no retries.",
+  "ui_seams": [
+    "error-banner",
+    "meeting-heading",
+    "action-table"
+  ],
+  "api_contract_id": "EP3-get-meeting",
+  "e2e_exempt_reason": "DB-unreachable cannot be induced in the shared deployed app without forbidden endpoint mocking; covered by component tests + an API test"
+}

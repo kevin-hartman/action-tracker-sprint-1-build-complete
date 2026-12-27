@@ -1,0 +1,29 @@
+{
+  "ordinal": 12,
+  "step": 0,
+  "label": "navigator-reflect",
+  "kind": "invoke-role",
+  "role": "navigator",
+  "mode": "reflect",
+  "story": "S1-create-meeting",
+  "action": {
+    "kind": "invoke-role",
+    "role": "navigator",
+    "story": "S1-create-meeting",
+    "buildMode": "reflect"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/features/F1-meetings/stories/S1-create-meeting/reflect-verdict.json",
+    ".consort/features/F1-meetings/stories/S1-create-meeting/test-list-per-story.json",
+    ".consort/turn-in-flight.json"
+  ],
+  "deleted": [],
+  "snapshotted": false,
+  "transcript": {
+    "role": "navigator",
+    "model": "sonnet",
+    "toolCount": 3,
+    "finalTextChars": 365
+  }
+}

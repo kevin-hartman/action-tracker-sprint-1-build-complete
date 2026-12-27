@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "feature_id": "F3-status",
+  "parent": "staging",
+  "parent_sha": "a8eba028c35410d413484a5b4a6934863dbc2359",
+  "status": "up-to-date",
+  "head": "34adc9259151c720a3417ca9c52336ebc4568db5",
+  "at": "2026-12-27T08:24:59.439Z"
+}

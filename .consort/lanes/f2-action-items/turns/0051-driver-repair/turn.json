@@ -1,0 +1,30 @@
+{
+  "ordinal": 51,
+  "step": 0,
+  "label": "driver-repair",
+  "kind": "invoke-role",
+  "role": "driver",
+  "mode": "repair",
+  "story": "S1-create-action-item",
+  "ac": "AC3-reject-bad-owner",
+  "action": {
+    "kind": "invoke-role",
+    "role": "driver",
+    "story": "S1-create-action-item",
+    "buildMode": "repair",
+    "ac": "AC3-reject-bad-owner"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/cycles/F2-action-items/S1-create-action-item/AC3-reject-bad-owner/green-failure.json",
+    "tests/test_create_action_fitness.py"
+  ],
+  "deleted": [],
+  "snapshotted": false,
+  "transcript": {
+    "role": "driver",
+    "model": "sonnet",
+    "toolCount": 8,
+    "finalTextChars": 689
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "AC1-owner-dropdown-lists-people",
+  "given": "a meeting exists and people are on record",
+  "when": "the organizer opens that meeting's page and the add-action-item form",
+  "then": "the owner field is a dropdown whose options are exactly the current people on record (by name), with no free-text entry possible, alongside a due date input",
+  "status": "passing",
+  "layer": "E2E",
+  "ui_seams": [
+    "add-action-form",
+    "action-owner-select",
+    "action-due-input",
+    "action-title-input"
+  ],
+  "api_contract_id": "EP2-list-current-people",
+  "architectural_notes": "E2E client<->server contract: MeetingDetailPage's add-action-form populates action-owner-select from the app's own GET /api/people (EP2, read-only per OD5: app/routes/people.py -> app/services/people_service.py -> app/repositories/people_repository.py, left_at IS NULL ordered by name). The Playwright e2e seeds NOTHING out-of-band: it creates its meeting only via the app's POST /api/meetings, fetches GET /api/people through the same deployed app, and asserts the select's non-placeholder option names equal that response exactly (plus a native <select> with no free-text entry and a type=date action-due-input). Departed-person exclusion is NOT asserted in the e2e (no people-create endpoint exists and EP2 is read-only): it is defended by an API-layer pytest-bdd test of EP2 against the paired branch (a left_at-set person is absent from the list) and a component test rendering the select from a supplied people list."
+}

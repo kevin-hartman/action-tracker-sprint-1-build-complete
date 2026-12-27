@@ -1,0 +1,38 @@
+{
+  "ordinal": 56,
+  "step": 0,
+  "label": "navigator-review",
+  "kind": "invoke-role",
+  "role": "navigator",
+  "mode": "review",
+  "story": "S1-edit-item-details",
+  "action": {
+    "kind": "invoke-role",
+    "role": "navigator",
+    "story": "S1-edit-item-details",
+    "buildMode": "review"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/cycles/F4-edit/S1-edit-item-details/AC3-imported-item-edit-without-owner-or-due-date/cycle-001.json",
+    ".consort/cycles/F4-edit/S1-edit-item-details/review-verdict.json",
+    ".consort/deploy/serve-registry.json",
+    ".consort/experiments/F4-edit/S1-edit-item-details/exp1/outcomes.json",
+    ".consort/features/F4-edit/stories/S1-edit-item-details/acs/AC3-imported-item-edit-without-owner-or-due-date.json",
+    ".consort/features/F4-edit/stories/S1-edit-item-details/test-list-per-story.json",
+    ".consort/features/F4-edit/test-list.json",
+    ".consort/features/F4-edit/test-list.md",
+    ".consort/table-snapshots.jsonl",
+    ".consort/test-interactions.jsonl",
+    ".consort/test-run.jsonl",
+    ".consort/turn-in-flight.json"
+  ],
+  "deleted": [],
+  "snapshotted": false,
+  "transcript": {
+    "role": "navigator",
+    "model": "sonnet",
+    "toolCount": 3,
+    "finalTextChars": 403
+  }
+}

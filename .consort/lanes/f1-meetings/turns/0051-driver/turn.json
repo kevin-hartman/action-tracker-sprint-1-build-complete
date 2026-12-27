@@ -1,0 +1,41 @@
+{
+  "ordinal": 51,
+  "step": 0,
+  "label": "driver",
+  "kind": "invoke-role",
+  "role": "driver",
+  "story": "S3-open-meeting",
+  "action": {
+    "kind": "invoke-role",
+    "role": "driver",
+    "story": "S3-open-meeting"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/cycles/F1-meetings/S3-open-meeting/AC1-open-meeting-shows-actions/cycle-001.json",
+    ".consort/table-snapshots.jsonl",
+    ".consort/test-interactions.jsonl",
+    ".consort/test-run.jsonl",
+    "alembic/versions/20261227052914_create_people_action_items.py",
+    "alembic/versions/20261227052915_load_action_items_history.py",
+    "app/models/__init__.py",
+    "app/models/action_item.py",
+    "app/models/person.py",
+    "app/repositories/meeting_repository.py",
+    "app/routes/meetings.py",
+    "app/services/meeting_service.py",
+    "client/src/App.tsx",
+    "client/src/api/meetings.ts",
+    "client/src/components/ActionTable.tsx",
+    "client/src/hooks/useMeeting.ts",
+    "client/src/pages/MeetingDetailPage.tsx"
+  ],
+  "deleted": [],
+  "snapshotted": false,
+  "transcript": {
+    "role": "driver",
+    "model": "opus",
+    "toolCount": 17,
+    "finalTextChars": 824
+  }
+}

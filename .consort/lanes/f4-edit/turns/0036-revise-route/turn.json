@@ -1,0 +1,32 @@
+{
+  "ordinal": 36,
+  "step": 0,
+  "label": "revise-route",
+  "kind": "revise-route",
+  "role": "test-strategist",
+  "story": "S2-reassign-owner",
+  "action": {
+    "kind": "revise-route",
+    "story": "S2-reassign-owner",
+    "role": "test-strategist",
+    "gate": "test_list",
+    "reason": "blocking smell \"reflect-testlist-defect\": feature-wide invariant DISTINCTNESS (design-complete): S2-reassign-owner carries a fitness item for persistence invariant PI1-edit-update-atomic, which belongs to S1-edit-item-details (the earliest realizing story). DROP the PI1-edit-update-atomic fitness item(s) from S2-reassign-owner's test-list; a story must not re-test an invariant it does not realize (anchor by the realizing story, not AC keyword proximity; see test-strategy.md).",
+    "source": "smell:reflect-testlist-defect"
+  },
+  "produced": [
+    ".consort/features/F4-edit/.handback/architect-reviewer.S2-reassign-owner.md",
+    ".consort/features/F4-edit/.handback/test-strategist.S2-reassign-owner.md",
+    ".consort/features/F4-edit/pipeline.json",
+    ".consort/features/F4-edit/stories/S2-reassign-owner/acs/AC1-edit-form-owner-dropdown.json",
+    ".consort/features/F4-edit/stories/S2-reassign-owner/acs/AC2-reassigned-owner-persists-after-reload.json",
+    ".consort/features/F4-edit/stories/S2-reassign-owner/acs/AC3-assign-owner-to-unowned-imported-item.json",
+    ".consort/features/F4-edit/test-list.json",
+    ".consort/smells.json"
+  ],
+  "deleted": [
+    ".consort/features/F4-edit/stories/S2-reassign-owner/analyst-ordered.json",
+    ".consort/features/F4-edit/stories/S2-reassign-owner/reflect-verdict.json",
+    ".consort/features/F4-edit/stories/S2-reassign-owner/test-list-per-story.json"
+  ],
+  "snapshotted": false
+}

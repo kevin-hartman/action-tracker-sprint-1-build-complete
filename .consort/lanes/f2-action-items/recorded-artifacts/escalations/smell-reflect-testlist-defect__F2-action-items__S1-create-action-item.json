@@ -1,0 +1,11 @@
+{
+  "id": "smell-reflect-testlist-defect__F2-action-items__S1-create-action-item",
+  "source": "smell:reflect-testlist-defect",
+  "reason": "blocking smell \"reflect-testlist-defect\": reflection gate: Required product-tier NFR3-history-untouched has no fitness test in S1's test-list (imported null-owner/null-due/departed-owner action_items rows unchanged after upgrade head; F2 adds no rewriting migration). Add a fitness item with nfr_id NFR3-history-untouched.; Required product-tier NFR4-owner-column-unconstrained has no fitness test in S1's test-list (action_items.owner_id still has no FK and no index after F2, inspected on the migrated branch). Add a fitness item with nfr_id NFR4-owner-column-unconstrained.",
+  "feature_id": "F2-action-items",
+  "story_id": "S1-create-action-item",
+  "raised_at": "2026-12-27T05:54:53.704Z",
+  "how_to_resolve": "After fixing the ROOT CAUSE, clear this with: consort-resolve-escalation --id smell-reflect-testlist-defect__F2-action-items__S1-create-action-item --resolution \"<what you fixed>\". That clears this escalation (and any blocking smell) and KEEPS the audit trail. Do NOT hand-edit or delete this file, and do NOT edit smells.json, to move the run forward – that desyncs on-disk state from the drive.",
+  "resolved_at": "2026-12-27T06:44:57.869Z",
+  "resolution": "reopened for re-authoring (consort-reopen-story)"
+}

@@ -1,0 +1,929 @@
+{"ts": "2026-12-27T05:14:25.362049+00:00", "test_id": "T22", "status": "running", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:26.528925+00:00", "test_id": "T22", "status": "green", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:26.782491+00:00", "test_id": "T23", "status": "running", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:26.986541+00:00", "test_id": "T23", "status": "green", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:27.183803+00:00", "test_id": "T4", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:29.951951+00:00", "test_id": "T4", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:31.116764+00:00", "test_id": "T1", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:31.926732+00:00", "test_id": "T1", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:32.127282+00:00", "test_id": "T3", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:32.131310+00:00", "test_id": "T3", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:32.329719+00:00", "test_id": "T10", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:32.524497+00:00", "test_id": "T10", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:32.746131+00:00", "test_id": "T11", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:32.943868+00:00", "test_id": "T11", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:33.140689+00:00", "test_id": "T11", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:33.347775+00:00", "test_id": "T11", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:33.544647+00:00", "test_id": "T11", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:33.765210+00:00", "test_id": "T11", "status": "red", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:33.961362+00:00", "test_id": "T17", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:34.161275+00:00", "test_id": "T17", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:34.358613+00:00", "test_id": "T9", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:34.359376+00:00", "test_id": "T9", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:34.557162+00:00", "test_id": "T9", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:34.557846+00:00", "test_id": "T9", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:34.754571+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:34.755266+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:34.951561+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:34.952623+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:35.150313+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:35.151691+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:35.350231+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:35.350977+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:35.547501+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:35.548153+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:35.743781+00:00", "test_id": "T25", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:36.137415+00:00", "test_id": "T25", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:36.338338+00:00", "test_id": "T24", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:36.735974+00:00", "test_id": "T24", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:46.678915+00:00", "test_id": "T22", "status": "running", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:47.842976+00:00", "test_id": "T22", "status": "green", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:48.093172+00:00", "test_id": "T23", "status": "running", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:48.310497+00:00", "test_id": "T23", "status": "green", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:48.507381+00:00", "test_id": "T4", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:51.404086+00:00", "test_id": "T4", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:52.617532+00:00", "test_id": "T1", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:53.437395+00:00", "test_id": "T1", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:53.633627+00:00", "test_id": "T3", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:53.637887+00:00", "test_id": "T3", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:53.847425+00:00", "test_id": "T10", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:54.044930+00:00", "test_id": "T10", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:54.265754+00:00", "test_id": "T11", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:54.458802+00:00", "test_id": "T11", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:54.664021+00:00", "test_id": "T11", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:54.869058+00:00", "test_id": "T11", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:55.066356+00:00", "test_id": "T11", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:55.260722+00:00", "test_id": "T11", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:55.458022+00:00", "test_id": "T17", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:55.663510+00:00", "test_id": "T17", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:55.859967+00:00", "test_id": "T9", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:55.860773+00:00", "test_id": "T9", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:56.056735+00:00", "test_id": "T9", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:56.057363+00:00", "test_id": "T9", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:56.255460+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:56.256225+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:56.457302+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:56.458041+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:56.653481+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:56.654093+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:56.853073+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:56.854041+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:57.053032+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:57.053628+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:57.252384+00:00", "test_id": "T25", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:57.650784+00:00", "test_id": "T25", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:57.870941+00:00", "test_id": "T24", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:14:58.303999+00:00", "test_id": "T24", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts":"2026-12-27T05:15:48.215Z","test_id":"T5","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:15:48.216Z","test_id":"T6","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:15:48.216Z","test_id":"T12","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:15:48.216Z","test_id":"T13","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:15:48.216Z","test_id":"T18","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:15:48.216Z","test_id":"T19","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:15:48.217Z","test_id":"T26","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:16:06.736Z","test_id":"T14","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:16:09.563Z","test_id":"T14","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:16:09.568Z","test_id":"T15","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:16:09.728Z","test_id":"T15","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:16:09.729Z","test_id":"T20","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:16:09.887Z","test_id":"T20","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:16:09.888Z","test_id":"T21","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:16:10.062Z","test_id":"T21","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:16:10.066Z","test_id":"T7","status":"running","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:16:10.784Z","test_id":"T7","status":"green","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:16:10.786Z","test_id":"T8","status":"running","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:16:11.328Z","test_id":"T8","status":"red","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:16:24.293Z","test_id":"T14","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:16:24.861Z","test_id":"T14","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:16:24.864Z","test_id":"T15","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:16:25.017Z","test_id":"T15","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:16:25.018Z","test_id":"T20","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:16:25.190Z","test_id":"T20","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:16:25.191Z","test_id":"T21","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:16:25.355Z","test_id":"T21","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:16:25.358Z","test_id":"T7","status":"running","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:16:26.073Z","test_id":"T7","status":"green","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:16:26.074Z","test_id":"T8","status":"running","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:16:27.377Z","test_id":"T8","status":"green","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts": "2026-12-27T05:16:54.345606+00:00", "test_id": "T22", "status": "running", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:16:55.292433+00:00", "test_id": "T22", "status": "green", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:16:55.542954+00:00", "test_id": "T23", "status": "running", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:16:55.738202+00:00", "test_id": "T23", "status": "green", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:16:55.934102+00:00", "test_id": "T1", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:16:56.712995+00:00", "test_id": "T1", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:16:56.906707+00:00", "test_id": "T3", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:16:56.911312+00:00", "test_id": "T3", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:16:57.104581+00:00", "test_id": "T10", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:16:57.309932+00:00", "test_id": "T10", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:16:57.506071+00:00", "test_id": "T11", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:16:57.700529+00:00", "test_id": "T11", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:16:57.896341+00:00", "test_id": "T11", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:16:58.093140+00:00", "test_id": "T11", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:16:58.291796+00:00", "test_id": "T11", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:16:58.487939+00:00", "test_id": "T11", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:16:58.681206+00:00", "test_id": "T17", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:16:58.874241+00:00", "test_id": "T17", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:16:59.071128+00:00", "test_id": "T9", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:16:59.071825+00:00", "test_id": "T9", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:16:59.263613+00:00", "test_id": "T9", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:16:59.264210+00:00", "test_id": "T9", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:16:59.454783+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:16:59.455612+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:16:59.647616+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:16:59.648246+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:16:59.843855+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:16:59.844634+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:17:00.036426+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:17:00.037060+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:17:00.232562+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:17:00.233240+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:17:00.431684+00:00", "test_id": "T25", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:17:00.820696+00:00", "test_id": "T25", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:17:01.015913+00:00", "test_id": "T24", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:17:01.406209+00:00", "test_id": "T24", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:17:16.691959+00:00", "test_id": "T4", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:17:20.275852+00:00", "test_id": "T4", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts":"2026-12-27T05:17:48.863Z","test_id":"T5","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:17:48.864Z","test_id":"T6","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:17:48.864Z","test_id":"T12","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:17:48.864Z","test_id":"T13","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:17:48.865Z","test_id":"T18","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:17:48.865Z","test_id":"T19","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:17:48.865Z","test_id":"T26","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:18:01.019Z","test_id":"T14","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:18:01.204Z","test_id":"T14","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:18:01.208Z","test_id":"T15","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:18:01.368Z","test_id":"T15","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:18:01.369Z","test_id":"T20","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:18:01.535Z","test_id":"T20","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:18:01.536Z","test_id":"T21","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:18:01.704Z","test_id":"T21","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:18:01.708Z","test_id":"T7","status":"running","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:18:02.682Z","test_id":"T7","status":"green","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:18:02.683Z","test_id":"T8","status":"running","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:18:04.220Z","test_id":"T8","status":"green","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts": "2026-12-27T05:18:33.846844+00:00", "test_id": "T22", "status": "running", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:34.728988+00:00", "test_id": "T22", "status": "green", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:34.979786+00:00", "test_id": "T23", "status": "running", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:35.193185+00:00", "test_id": "T23", "status": "green", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:35.388837+00:00", "test_id": "T4", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:38.186584+00:00", "test_id": "T4", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:39.403953+00:00", "test_id": "T1", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:40.216041+00:00", "test_id": "T1", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:40.421093+00:00", "test_id": "T3", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:40.430417+00:00", "test_id": "T3", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:40.625011+00:00", "test_id": "T10", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:40.847557+00:00", "test_id": "T10", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:41.042271+00:00", "test_id": "T11", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:41.233693+00:00", "test_id": "T11", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:41.434264+00:00", "test_id": "T11", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:41.654138+00:00", "test_id": "T11", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:41.851706+00:00", "test_id": "T11", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:42.042629+00:00", "test_id": "T11", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:42.238683+00:00", "test_id": "T17", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:42.431927+00:00", "test_id": "T17", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:42.632433+00:00", "test_id": "T9", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:42.633891+00:00", "test_id": "T9", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:42.827805+00:00", "test_id": "T9", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:42.828710+00:00", "test_id": "T9", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:43.024247+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:43.025575+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:43.223448+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:43.224210+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:43.418948+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:43.420277+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:43.613795+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:43.614602+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:43.808171+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:43.809213+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:44.003811+00:00", "test_id": "T25", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:44.393527+00:00", "test_id": "T25", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:44.587288+00:00", "test_id": "T24", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:18:44.972099+00:00", "test_id": "T24", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts":"2026-12-27T05:18:53.764Z","test_id":"T5","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:18:53.765Z","test_id":"T6","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:18:53.765Z","test_id":"T12","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:18:53.766Z","test_id":"T13","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:18:53.766Z","test_id":"T18","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:18:53.766Z","test_id":"T19","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:18:53.766Z","test_id":"T26","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:19:05.296Z","test_id":"T14","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:19:05.840Z","test_id":"T14","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:19:05.844Z","test_id":"T15","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:19:06.017Z","test_id":"T15","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:19:06.018Z","test_id":"T20","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:19:06.182Z","test_id":"T20","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:19:06.183Z","test_id":"T21","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:19:06.357Z","test_id":"T21","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:19:06.363Z","test_id":"T7","status":"running","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:19:07.151Z","test_id":"T7","status":"green","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:19:07.152Z","test_id":"T8","status":"running","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:19:08.448Z","test_id":"T8","status":"green","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts": "2026-12-27T05:20:12.954814+00:00", "test_id": "T27", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:20:12.985510+00:00", "test_id": "T27", "status": "red", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:20:14.462868+00:00", "test_id": "T28", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:20:14.465794+00:00", "test_id": "T28", "status": "red", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:20:14.668126+00:00", "test_id": "T29", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:20:15.078146+00:00", "test_id": "T29", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:20:15.286884+00:00", "test_id": "T30", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:20:15.295204+00:00", "test_id": "T30", "status": "red", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:20:15.498247+00:00", "test_id": "T32", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:20:15.503632+00:00", "test_id": "T32", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:20:15.704264+00:00", "test_id": "T37", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:20:15.719139+00:00", "test_id": "T37", "status": "red", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:20:15.930860+00:00", "test_id": "T38", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:20:15.935436+00:00", "test_id": "T38", "status": "red", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:21:16.500296+00:00", "test_id": "T27", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:21:18.278099+00:00", "test_id": "T27", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:21:18.556922+00:00", "test_id": "T28", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:21:18.786152+00:00", "test_id": "T28", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:21:18.993541+00:00", "test_id": "T29", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:21:19.427793+00:00", "test_id": "T29", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:21:19.632191+00:00", "test_id": "T30", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:21:20.060489+00:00", "test_id": "T30", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:21:20.267795+00:00", "test_id": "T32", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:21:20.272986+00:00", "test_id": "T32", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:21:20.492689+00:00", "test_id": "T37", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:21:20.495613+00:00", "test_id": "T37", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:21:20.709272+00:00", "test_id": "T38", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:21:20.714538+00:00", "test_id": "T38", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts":"2026-12-27T05:21:31.724Z","test_id":"T33","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:21:31.725Z","test_id":"T34","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:21:31.726Z","test_id":"T39","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:21:31.726Z","test_id":"T40","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:21:48.586Z","test_id":"T35","status":"running","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:21:53.535Z","test_id":"T35","status":"green","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:21:53.539Z","test_id":"T36","status":"running","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:21:55.071Z","test_id":"T36","status":"green","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts": "2026-12-27T05:22:18.250006+00:00", "test_id": "T27", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:22:19.188551+00:00", "test_id": "T27", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:22:19.461558+00:00", "test_id": "T28", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:22:19.675620+00:00", "test_id": "T28", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:22:19.886133+00:00", "test_id": "T29", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:22:20.310712+00:00", "test_id": "T29", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:22:20.516660+00:00", "test_id": "T30", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:22:20.940907+00:00", "test_id": "T30", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:22:21.151176+00:00", "test_id": "T32", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:22:21.158061+00:00", "test_id": "T32", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:22:21.366302+00:00", "test_id": "T37", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:22:21.368578+00:00", "test_id": "T37", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:22:21.573763+00:00", "test_id": "T38", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:22:21.576182+00:00", "test_id": "T38", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts":"2026-12-27T05:22:59.868Z","test_id":"T5","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:22:59.869Z","test_id":"T6","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:22:59.870Z","test_id":"T12","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:22:59.870Z","test_id":"T13","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:22:59.870Z","test_id":"T18","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:22:59.870Z","test_id":"T19","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:22:59.870Z","test_id":"T26","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:22:59.870Z","test_id":"T33","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:22:59.871Z","test_id":"T34","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:22:59.871Z","test_id":"T39","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:22:59.871Z","test_id":"T40","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:23:11.949Z","test_id":"T14","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:23:12.106Z","test_id":"T14","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:23:12.111Z","test_id":"T15","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:23:12.278Z","test_id":"T15","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:23:12.279Z","test_id":"T20","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:23:12.457Z","test_id":"T20","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:23:12.459Z","test_id":"T21","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:23:12.623Z","test_id":"T21","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:23:12.627Z","test_id":"T7","status":"running","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:23:13.380Z","test_id":"T7","status":"green","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:23:13.381Z","test_id":"T8","status":"running","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:23:14.661Z","test_id":"T8","status":"green","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:23:14.770Z","test_id":"T35","status":"running","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:23:16.010Z","test_id":"T35","status":"green","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:23:16.011Z","test_id":"T36","status":"running","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:23:17.294Z","test_id":"T36","status":"green","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:24:09.918Z","test_id":"T33","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:24:09.919Z","test_id":"T34","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:24:09.919Z","test_id":"T39","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:24:09.920Z","test_id":"T40","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts": "2026-12-27T05:24:38.420899+00:00", "test_id": "T27", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:24:39.319011+00:00", "test_id": "T27", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:24:39.568240+00:00", "test_id": "T28", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:24:39.772456+00:00", "test_id": "T28", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:24:39.968475+00:00", "test_id": "T29", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:24:40.360613+00:00", "test_id": "T29", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:24:40.565467+00:00", "test_id": "T30", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:24:40.974642+00:00", "test_id": "T30", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:24:41.163445+00:00", "test_id": "T32", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:24:41.168681+00:00", "test_id": "T32", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:24:41.358819+00:00", "test_id": "T37", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:24:41.361491+00:00", "test_id": "T37", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:24:41.557983+00:00", "test_id": "T38", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:24:41.560950+00:00", "test_id": "T38", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts":"2026-12-27T05:25:19.616Z","test_id":"T5","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:25:19.617Z","test_id":"T6","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:25:19.617Z","test_id":"T12","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:25:19.618Z","test_id":"T13","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:25:19.618Z","test_id":"T18","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:25:19.618Z","test_id":"T19","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:25:19.618Z","test_id":"T26","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:25:19.619Z","test_id":"T33","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:25:19.619Z","test_id":"T34","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:25:19.619Z","test_id":"T39","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:25:19.619Z","test_id":"T40","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:25:31.818Z","test_id":"T14","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:25:31.982Z","test_id":"T14","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:25:31.986Z","test_id":"T15","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:25:32.134Z","test_id":"T15","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:25:32.135Z","test_id":"T20","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:25:32.299Z","test_id":"T20","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:25:32.300Z","test_id":"T21","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:25:32.465Z","test_id":"T21","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:25:32.468Z","test_id":"T7","status":"running","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:25:33.198Z","test_id":"T7","status":"green","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:25:33.199Z","test_id":"T8","status":"running","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:25:34.498Z","test_id":"T8","status":"green","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:25:34.601Z","test_id":"T35","status":"running","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:25:35.819Z","test_id":"T35","status":"green","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:25:35.820Z","test_id":"T36","status":"running","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:25:37.132Z","test_id":"T36","status":"green","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts": "2026-12-27T05:26:12.889438+00:00", "test_id": "T22", "status": "running", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:13.767535+00:00", "test_id": "T22", "status": "green", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:14.021425+00:00", "test_id": "T23", "status": "running", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:14.222740+00:00", "test_id": "T23", "status": "green", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:14.418949+00:00", "test_id": "T27", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:14.617830+00:00", "test_id": "T27", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:14.821790+00:00", "test_id": "T28", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:15.018779+00:00", "test_id": "T28", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:15.219719+00:00", "test_id": "T29", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:15.610218+00:00", "test_id": "T29", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:15.805099+00:00", "test_id": "T30", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:16.224232+00:00", "test_id": "T30", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:16.434741+00:00", "test_id": "T32", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:16.442968+00:00", "test_id": "T32", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:16.639910+00:00", "test_id": "T37", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:16.646115+00:00", "test_id": "T37", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:16.859824+00:00", "test_id": "T38", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:16.862513+00:00", "test_id": "T38", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:17.071861+00:00", "test_id": "T4", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:20.552496+00:00", "test_id": "T4", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:21.777020+00:00", "test_id": "T1", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:22.612856+00:00", "test_id": "T1", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:22.808870+00:00", "test_id": "T3", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:22.815417+00:00", "test_id": "T3", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:23.009831+00:00", "test_id": "T10", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:23.207951+00:00", "test_id": "T10", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:23.403475+00:00", "test_id": "T11", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:23.598157+00:00", "test_id": "T11", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:23.794527+00:00", "test_id": "T11", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:23.987856+00:00", "test_id": "T11", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:24.179411+00:00", "test_id": "T11", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:24.372291+00:00", "test_id": "T11", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:24.569733+00:00", "test_id": "T17", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:24.761419+00:00", "test_id": "T17", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:24.953567+00:00", "test_id": "T9", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:24.954262+00:00", "test_id": "T9", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:25.157620+00:00", "test_id": "T9", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:25.173852+00:00", "test_id": "T9", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:25.367367+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:25.368272+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:25.562044+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:25.565211+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:25.764232+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:25.764858+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:25.966085+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:25.967156+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:26.166503+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:26.168239+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:26.363308+00:00", "test_id": "T25", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:26.762702+00:00", "test_id": "T25", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:26.957724+00:00", "test_id": "T24", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:26:27.351878+00:00", "test_id": "T24", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts":"2026-12-27T05:26:35.851Z","test_id":"T5","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:26:35.853Z","test_id":"T6","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:26:35.853Z","test_id":"T12","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:26:35.853Z","test_id":"T13","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:26:35.853Z","test_id":"T18","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:26:35.854Z","test_id":"T19","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:26:35.854Z","test_id":"T26","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:26:35.854Z","test_id":"T33","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:26:35.854Z","test_id":"T34","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:26:35.855Z","test_id":"T39","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:26:35.855Z","test_id":"T40","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:26:47.307Z","test_id":"T14","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:26:47.878Z","test_id":"T14","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:26:47.883Z","test_id":"T15","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:26:48.028Z","test_id":"T15","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:26:48.029Z","test_id":"T20","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:26:48.201Z","test_id":"T20","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:26:48.202Z","test_id":"T21","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:26:48.367Z","test_id":"T21","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:26:48.371Z","test_id":"T7","status":"running","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:26:49.516Z","test_id":"T7","status":"green","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:26:49.517Z","test_id":"T8","status":"running","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:26:50.860Z","test_id":"T8","status":"green","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:26:50.863Z","test_id":"T35","status":"running","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:26:52.080Z","test_id":"T35","status":"green","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:26:52.081Z","test_id":"T36","status":"running","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:26:53.386Z","test_id":"T36","status":"green","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts": "2026-12-27T05:30:06.102448+00:00", "test_id": "T41", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:07.652750+00:00", "test_id": "T41", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:07.923274+00:00", "test_id": "T42", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:08.715981+00:00", "test_id": "T42", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:08.914020+00:00", "test_id": "T43", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:09.122165+00:00", "test_id": "T43", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:09.314990+00:00", "test_id": "T56", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:09.794878+00:00", "test_id": "T56", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:09.984552+00:00", "test_id": "T60", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:10.683791+00:00", "test_id": "T60", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:10.878179+00:00", "test_id": "T63", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:11.368345+00:00", "test_id": "T63", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:11.562819+00:00", "test_id": "T72", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:11.901568+00:00", "test_id": "T72", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:12.109507+00:00", "test_id": "T44", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:12.308848+00:00", "test_id": "T44", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:12.507111+00:00", "test_id": "T45", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:12.761292+00:00", "test_id": "T45", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:12.954520+00:00", "test_id": "T46", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:13.195996+00:00", "test_id": "T46", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:13.387627+00:00", "test_id": "T47", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:17.512826+00:00", "test_id": "T47", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:18.654726+00:00", "test_id": "T48", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:21.907473+00:00", "test_id": "T48", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:23.139640+00:00", "test_id": "T50", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:23.818641+00:00", "test_id": "T50", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:24.018229+00:00", "test_id": "T51", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:24.654383+00:00", "test_id": "T51", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:24.847945+00:00", "test_id": "T52", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:26.547733+00:00", "test_id": "T52", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:26.818635+00:00", "test_id": "T57", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:27.166509+00:00", "test_id": "T57", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:27.361187+00:00", "test_id": "T58", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:27.602064+00:00", "test_id": "T58", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:27.799945+00:00", "test_id": "T61", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:28.041854+00:00", "test_id": "T61", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:28.236276+00:00", "test_id": "T64", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:28.428617+00:00", "test_id": "T64", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:28.644883+00:00", "test_id": "T65", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:29.128556+00:00", "test_id": "T65", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:29.320057+00:00", "test_id": "T66", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:29.755321+00:00", "test_id": "T66", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:29.947079+00:00", "test_id": "T73", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:30:29.949190+00:00", "test_id": "T73", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts":"2026-12-27T05:31:01.822Z","test_id":"T54","status":"green","file":"client/tests/components/ActionTable.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:31:01.823Z","test_id":"T59","status":"green","file":"client/tests/components/ActionTable.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:31:01.824Z","test_id":"T62","status":"green","file":"client/tests/components/ActionTable.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:31:01.824Z","test_id":"T67","status":"green","file":"client/tests/components/ActionTable.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:31:01.824Z","test_id":"T53","status":"green","file":"client/tests/components/MeetingDetailPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:31:01.824Z","test_id":"T68","status":"green","file":"client/tests/components/MeetingDetailPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:31:01.824Z","test_id":"T74","status":"green","file":"client/tests/components/MeetingDetailPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:31:19.001Z","test_id":"T55","status":"running","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:31:21.757Z","test_id":"T55","status":"green","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:31:21.761Z","test_id":"T69","status":"running","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:31:24.289Z","test_id":"T69","status":"green","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:31:24.290Z","test_id":"T70","status":"running","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:31:25.768Z","test_id":"T70","status":"green","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:31:25.769Z","test_id":"T71","status":"running","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:31:27.065Z","test_id":"T71","status":"green","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts": "2026-12-27T05:31:55.487514+00:00", "test_id": "T41", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:31:56.765068+00:00", "test_id": "T41", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:31:57.028991+00:00", "test_id": "T42", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:31:57.748885+00:00", "test_id": "T42", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:31:57.944021+00:00", "test_id": "T43", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:31:58.134284+00:00", "test_id": "T43", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:31:58.331840+00:00", "test_id": "T56", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:31:58.816873+00:00", "test_id": "T56", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:31:59.007167+00:00", "test_id": "T60", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:31:59.485449+00:00", "test_id": "T60", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:31:59.674838+00:00", "test_id": "T63", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:32:00.168888+00:00", "test_id": "T63", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:32:00.366065+00:00", "test_id": "T72", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:32:00.718053+00:00", "test_id": "T72", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:32:00.918250+00:00", "test_id": "T44", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:32:01.110516+00:00", "test_id": "T44", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:32:01.302430+00:00", "test_id": "T45", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:32:01.552921+00:00", "test_id": "T45", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:32:01.745459+00:00", "test_id": "T46", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:32:01.979681+00:00", "test_id": "T46", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:32:02.168979+00:00", "test_id": "T50", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:32:02.850692+00:00", "test_id": "T50", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:32:03.047197+00:00", "test_id": "T51", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:32:03.700343+00:00", "test_id": "T51", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:32:03.895747+00:00", "test_id": "T52", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:32:05.313897+00:00", "test_id": "T52", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:32:05.504540+00:00", "test_id": "T57", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:32:06.104644+00:00", "test_id": "T57", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:32:06.306782+00:00", "test_id": "T58", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:32:06.552824+00:00", "test_id": "T58", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:32:06.743889+00:00", "test_id": "T61", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:32:06.988719+00:00", "test_id": "T61", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:32:07.179399+00:00", "test_id": "T64", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:32:07.368456+00:00", "test_id": "T64", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:32:07.631636+00:00", "test_id": "T65", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:32:08.118094+00:00", "test_id": "T65", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:32:08.308183+00:00", "test_id": "T66", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:32:08.741798+00:00", "test_id": "T66", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:32:08.930933+00:00", "test_id": "T73", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:32:08.933664+00:00", "test_id": "T73", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:32:24.127061+00:00", "test_id": "T47", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:32:28.950507+00:00", "test_id": "T47", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:32:30.157920+00:00", "test_id": "T48", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:32:33.406929+00:00", "test_id": "T48", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts":"2026-12-27T05:32:58.344Z","test_id":"T54","status":"green","file":"client/tests/components/ActionTable.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:32:58.347Z","test_id":"T59","status":"green","file":"client/tests/components/ActionTable.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:32:58.347Z","test_id":"T62","status":"green","file":"client/tests/components/ActionTable.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:32:58.348Z","test_id":"T67","status":"green","file":"client/tests/components/ActionTable.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:32:58.348Z","test_id":"T5","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:32:58.348Z","test_id":"T6","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:32:58.349Z","test_id":"T12","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:32:58.349Z","test_id":"T13","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:32:58.349Z","test_id":"T18","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:32:58.350Z","test_id":"T19","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:32:58.350Z","test_id":"T26","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:32:58.350Z","test_id":"T53","status":"green","file":"client/tests/components/MeetingDetailPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:32:58.351Z","test_id":"T68","status":"green","file":"client/tests/components/MeetingDetailPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:32:58.351Z","test_id":"T74","status":"green","file":"client/tests/components/MeetingDetailPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:32:58.351Z","test_id":"T33","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:32:58.352Z","test_id":"T34","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:32:58.352Z","test_id":"T39","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:32:58.352Z","test_id":"T40","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:33:10.528Z","test_id":"T14","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:33:10.690Z","test_id":"T14","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:33:10.694Z","test_id":"T15","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:33:10.842Z","test_id":"T15","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:33:10.843Z","test_id":"T20","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:33:11.008Z","test_id":"T20","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:33:11.009Z","test_id":"T21","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:33:11.157Z","test_id":"T21","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:33:11.161Z","test_id":"T7","status":"running","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:33:11.866Z","test_id":"T7","status":"green","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:33:11.866Z","test_id":"T8","status":"running","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:33:12.662Z","test_id":"T8","status":"green","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:33:12.765Z","test_id":"T35","status":"running","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:33:13.996Z","test_id":"T35","status":"green","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:33:13.997Z","test_id":"T36","status":"running","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:33:15.275Z","test_id":"T36","status":"green","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:33:15.281Z","test_id":"T55","status":"running","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:33:16.579Z","test_id":"T55","status":"green","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:33:16.580Z","test_id":"T69","status":"running","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:33:17.906Z","test_id":"T69","status":"green","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:33:17.907Z","test_id":"T70","status":"running","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:33:19.189Z","test_id":"T70","status":"green","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:33:19.190Z","test_id":"T71","status":"running","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:33:20.500Z","test_id":"T71","status":"green","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts": "2026-12-27T05:34:11.047724+00:00", "test_id": "T41", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:12.350375+00:00", "test_id": "T41", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:12.614660+00:00", "test_id": "T42", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:13.365038+00:00", "test_id": "T42", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:13.573478+00:00", "test_id": "T43", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:13.780331+00:00", "test_id": "T43", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:13.983533+00:00", "test_id": "T56", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:14.499168+00:00", "test_id": "T56", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:14.703467+00:00", "test_id": "T60", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:15.217237+00:00", "test_id": "T60", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:15.421753+00:00", "test_id": "T63", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:15.933107+00:00", "test_id": "T63", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:16.134288+00:00", "test_id": "T72", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:16.494471+00:00", "test_id": "T72", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:16.719709+00:00", "test_id": "T44", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:16.921299+00:00", "test_id": "T44", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:17.129642+00:00", "test_id": "T45", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:17.383218+00:00", "test_id": "T45", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:17.587573+00:00", "test_id": "T46", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:17.837207+00:00", "test_id": "T46", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:18.037448+00:00", "test_id": "T50", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:18.745048+00:00", "test_id": "T50", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:18.949181+00:00", "test_id": "T51", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:19.604686+00:00", "test_id": "T51", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:19.815139+00:00", "test_id": "T52", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:21.244012+00:00", "test_id": "T52", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:21.455500+00:00", "test_id": "T57", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:21.880594+00:00", "test_id": "T57", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:22.098111+00:00", "test_id": "T58", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:22.349132+00:00", "test_id": "T58", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:22.551870+00:00", "test_id": "T61", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:22.808104+00:00", "test_id": "T61", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:23.014640+00:00", "test_id": "T64", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:23.213102+00:00", "test_id": "T64", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:23.415150+00:00", "test_id": "T65", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:23.957446+00:00", "test_id": "T65", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:24.157996+00:00", "test_id": "T66", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:24.608491+00:00", "test_id": "T66", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:24.809905+00:00", "test_id": "T73", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:24.812379+00:00", "test_id": "T73", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:41.894500+00:00", "test_id": "T47", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:47.139083+00:00", "test_id": "T47", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:48.288425+00:00", "test_id": "T48", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:34:51.806558+00:00", "test_id": "T48", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts":"2026-12-27T05:35:17.580Z","test_id":"T54","status":"green","file":"client/tests/components/ActionTable.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:35:17.583Z","test_id":"T59","status":"green","file":"client/tests/components/ActionTable.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:35:17.583Z","test_id":"T62","status":"green","file":"client/tests/components/ActionTable.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:35:17.584Z","test_id":"T67","status":"green","file":"client/tests/components/ActionTable.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:35:17.584Z","test_id":"T5","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:35:17.585Z","test_id":"T6","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:35:17.585Z","test_id":"T12","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:35:17.585Z","test_id":"T13","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:35:17.586Z","test_id":"T18","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:35:17.586Z","test_id":"T19","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:35:17.587Z","test_id":"T26","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:35:17.587Z","test_id":"T53","status":"green","file":"client/tests/components/MeetingDetailPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:35:17.587Z","test_id":"T68","status":"green","file":"client/tests/components/MeetingDetailPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:35:17.588Z","test_id":"T74","status":"green","file":"client/tests/components/MeetingDetailPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:35:17.588Z","test_id":"T33","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:35:17.588Z","test_id":"T34","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:35:17.588Z","test_id":"T39","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:35:17.589Z","test_id":"T40","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:35:29.725Z","test_id":"T14","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:35:29.890Z","test_id":"T14","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:35:29.895Z","test_id":"T15","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:35:30.034Z","test_id":"T15","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:35:30.035Z","test_id":"T20","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:35:30.185Z","test_id":"T20","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:35:30.186Z","test_id":"T21","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:35:30.343Z","test_id":"T21","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:35:30.347Z","test_id":"T7","status":"running","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:35:31.060Z","test_id":"T7","status":"green","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:35:31.061Z","test_id":"T8","status":"running","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:35:32.372Z","test_id":"T8","status":"green","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:35:32.494Z","test_id":"T35","status":"running","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:35:33.712Z","test_id":"T35","status":"green","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:35:33.713Z","test_id":"T36","status":"running","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:35:34.984Z","test_id":"T36","status":"green","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:35:34.988Z","test_id":"T55","status":"running","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:35:36.289Z","test_id":"T55","status":"green","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:35:36.290Z","test_id":"T69","status":"running","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:35:37.581Z","test_id":"T69","status":"green","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:35:37.582Z","test_id":"T70","status":"running","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:35:38.887Z","test_id":"T70","status":"green","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:35:38.888Z","test_id":"T71","status":"running","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:35:40.194Z","test_id":"T71","status":"green","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts": "2026-12-27T05:36:21.075103+00:00", "test_id": "T22", "status": "running", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:21.955298+00:00", "test_id": "T22", "status": "green", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:22.203989+00:00", "test_id": "T23", "status": "running", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:22.399915+00:00", "test_id": "T23", "status": "green", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:22.593513+00:00", "test_id": "T41", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:23.174642+00:00", "test_id": "T41", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:23.369085+00:00", "test_id": "T42", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:24.058747+00:00", "test_id": "T42", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:24.255222+00:00", "test_id": "T43", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:24.450426+00:00", "test_id": "T43", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:24.641516+00:00", "test_id": "T56", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:25.123653+00:00", "test_id": "T56", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:25.319204+00:00", "test_id": "T60", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:25.824485+00:00", "test_id": "T60", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:26.015330+00:00", "test_id": "T63", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:26.505289+00:00", "test_id": "T63", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:26.703307+00:00", "test_id": "T72", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:27.059215+00:00", "test_id": "T72", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:27.258342+00:00", "test_id": "T27", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:27.452901+00:00", "test_id": "T27", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:27.643104+00:00", "test_id": "T28", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:27.842533+00:00", "test_id": "T28", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:28.033794+00:00", "test_id": "T29", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:28.422166+00:00", "test_id": "T29", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:28.654583+00:00", "test_id": "T30", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:29.066322+00:00", "test_id": "T30", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:29.256231+00:00", "test_id": "T32", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:29.261613+00:00", "test_id": "T32", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:29.453982+00:00", "test_id": "T37", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:29.457032+00:00", "test_id": "T37", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:29.669750+00:00", "test_id": "T38", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:29.674532+00:00", "test_id": "T38", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:29.867405+00:00", "test_id": "T4", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:34.269383+00:00", "test_id": "T4", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:35.442457+00:00", "test_id": "T1", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:36.211196+00:00", "test_id": "T1", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:36.401919+00:00", "test_id": "T3", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:36.408463+00:00", "test_id": "T3", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:36.599292+00:00", "test_id": "T10", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:36.793770+00:00", "test_id": "T10", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:36.986903+00:00", "test_id": "T11", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:37.178176+00:00", "test_id": "T11", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:37.370158+00:00", "test_id": "T11", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:37.564733+00:00", "test_id": "T11", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:37.760213+00:00", "test_id": "T11", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:37.959884+00:00", "test_id": "T11", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:38.153146+00:00", "test_id": "T17", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:38.345076+00:00", "test_id": "T17", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:38.535560+00:00", "test_id": "T9", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:38.536783+00:00", "test_id": "T9", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:38.727843+00:00", "test_id": "T9", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:38.728601+00:00", "test_id": "T9", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:38.920480+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:38.922317+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:39.119054+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:39.119938+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:39.312150+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:39.313326+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:39.511716+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:39.512600+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:39.708230+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:39.708932+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:39.900586+00:00", "test_id": "T25", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:40.281747+00:00", "test_id": "T25", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:40.509097+00:00", "test_id": "T24", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:40.914672+00:00", "test_id": "T24", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:41.134039+00:00", "test_id": "T44", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:41.358031+00:00", "test_id": "T44", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:41.594722+00:00", "test_id": "T45", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:41.835086+00:00", "test_id": "T45", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:42.030553+00:00", "test_id": "T46", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:42.275963+00:00", "test_id": "T46", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:42.470767+00:00", "test_id": "T47", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:46.664462+00:00", "test_id": "T47", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:47.825995+00:00", "test_id": "T48", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:50.966832+00:00", "test_id": "T48", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:52.126135+00:00", "test_id": "T50", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:52.796288+00:00", "test_id": "T50", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:52.987093+00:00", "test_id": "T51", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:53.614025+00:00", "test_id": "T51", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:53.803598+00:00", "test_id": "T52", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:55.161888+00:00", "test_id": "T52", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:55.358368+00:00", "test_id": "T57", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:55.692235+00:00", "test_id": "T57", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:55.883656+00:00", "test_id": "T58", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:56.124850+00:00", "test_id": "T58", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:56.316614+00:00", "test_id": "T61", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:56.564719+00:00", "test_id": "T61", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:56.755012+00:00", "test_id": "T64", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:56.944474+00:00", "test_id": "T64", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:57.136356+00:00", "test_id": "T65", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:57.615291+00:00", "test_id": "T65", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:57.806459+00:00", "test_id": "T66", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:58.243149+00:00", "test_id": "T66", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:58.442527+00:00", "test_id": "T73", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:36:58.446254+00:00", "test_id": "T73", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts":"2026-12-27T05:37:08.606Z","test_id":"T54","status":"green","file":"client/tests/components/ActionTable.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:37:08.608Z","test_id":"T59","status":"green","file":"client/tests/components/ActionTable.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:37:08.608Z","test_id":"T62","status":"green","file":"client/tests/components/ActionTable.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:37:08.608Z","test_id":"T67","status":"green","file":"client/tests/components/ActionTable.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:37:08.609Z","test_id":"T5","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:37:08.609Z","test_id":"T6","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:37:08.609Z","test_id":"T12","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:37:08.609Z","test_id":"T13","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:37:08.609Z","test_id":"T18","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:37:08.610Z","test_id":"T19","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:37:08.610Z","test_id":"T26","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:37:08.610Z","test_id":"T53","status":"green","file":"client/tests/components/MeetingDetailPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:37:08.610Z","test_id":"T68","status":"green","file":"client/tests/components/MeetingDetailPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:37:08.611Z","test_id":"T74","status":"green","file":"client/tests/components/MeetingDetailPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:37:08.611Z","test_id":"T33","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:37:08.611Z","test_id":"T34","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:37:08.611Z","test_id":"T39","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:37:08.611Z","test_id":"T40","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:37:20.113Z","test_id":"T14","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:37:20.775Z","test_id":"T14","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:37:20.779Z","test_id":"T15","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:37:20.937Z","test_id":"T15","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:37:20.938Z","test_id":"T20","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:37:21.101Z","test_id":"T20","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:37:21.102Z","test_id":"T21","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:37:21.267Z","test_id":"T21","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:37:21.270Z","test_id":"T7","status":"running","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:37:22.057Z","test_id":"T7","status":"green","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:37:22.059Z","test_id":"T8","status":"running","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:37:23.354Z","test_id":"T8","status":"green","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:37:23.357Z","test_id":"T35","status":"running","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:37:24.591Z","test_id":"T35","status":"green","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:37:24.592Z","test_id":"T36","status":"running","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:37:25.868Z","test_id":"T36","status":"green","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:37:25.871Z","test_id":"T55","status":"running","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:37:27.181Z","test_id":"T55","status":"green","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:37:27.182Z","test_id":"T69","status":"running","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:37:28.479Z","test_id":"T69","status":"green","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:37:28.480Z","test_id":"T70","status":"running","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:37:29.777Z","test_id":"T70","status":"green","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:37:29.778Z","test_id":"T71","status":"running","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:37:31.125Z","test_id":"T71","status":"green","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts": "2026-12-27T05:38:13.923617+00:00", "test_id": "T22", "status": "running", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:14.829121+00:00", "test_id": "T22", "status": "green", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:15.083465+00:00", "test_id": "T23", "status": "running", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:15.285512+00:00", "test_id": "T23", "status": "green", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:15.485765+00:00", "test_id": "T41", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:16.087249+00:00", "test_id": "T41", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:16.291889+00:00", "test_id": "T42", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:16.997365+00:00", "test_id": "T42", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:17.201176+00:00", "test_id": "T43", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:17.403307+00:00", "test_id": "T43", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:17.601051+00:00", "test_id": "T56", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:18.102546+00:00", "test_id": "T56", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:18.303605+00:00", "test_id": "T60", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:18.820342+00:00", "test_id": "T60", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:19.032391+00:00", "test_id": "T63", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:19.558301+00:00", "test_id": "T63", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:19.759670+00:00", "test_id": "T72", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:20.118892+00:00", "test_id": "T72", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:20.317206+00:00", "test_id": "T27", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:20.526431+00:00", "test_id": "T27", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:20.727260+00:00", "test_id": "T28", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:20.933847+00:00", "test_id": "T28", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:21.132373+00:00", "test_id": "T29", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:21.545416+00:00", "test_id": "T29", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:21.759787+00:00", "test_id": "T30", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:22.163869+00:00", "test_id": "T30", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:22.363682+00:00", "test_id": "T32", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:22.367711+00:00", "test_id": "T32", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:22.573644+00:00", "test_id": "T37", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:22.576306+00:00", "test_id": "T37", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:22.800151+00:00", "test_id": "T38", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:22.802404+00:00", "test_id": "T38", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:23.005395+00:00", "test_id": "T4", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:27.350889+00:00", "test_id": "T4", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:28.544060+00:00", "test_id": "T1", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:29.392832+00:00", "test_id": "T1", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:29.601613+00:00", "test_id": "T3", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:29.609061+00:00", "test_id": "T3", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:29.811328+00:00", "test_id": "T10", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:30.009188+00:00", "test_id": "T10", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:30.209843+00:00", "test_id": "T11", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:30.417123+00:00", "test_id": "T11", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:30.623250+00:00", "test_id": "T11", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:30.824473+00:00", "test_id": "T11", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:31.026918+00:00", "test_id": "T11", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:31.228841+00:00", "test_id": "T11", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:31.433816+00:00", "test_id": "T17", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:31.633595+00:00", "test_id": "T17", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:31.836556+00:00", "test_id": "T9", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:31.837328+00:00", "test_id": "T9", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:32.035693+00:00", "test_id": "T9", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:32.036409+00:00", "test_id": "T9", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:32.236237+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:32.237266+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:32.441289+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:32.443086+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:32.660403+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:32.660996+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:32.861490+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:32.862120+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:33.060824+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:33.061416+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:33.262117+00:00", "test_id": "T25", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:33.684086+00:00", "test_id": "T25", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:33.880816+00:00", "test_id": "T24", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:34.281117+00:00", "test_id": "T24", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:34.494543+00:00", "test_id": "T44", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:34.696164+00:00", "test_id": "T44", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:34.897405+00:00", "test_id": "T45", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:35.147845+00:00", "test_id": "T45", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:35.349245+00:00", "test_id": "T46", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:35.596945+00:00", "test_id": "T46", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:35.799711+00:00", "test_id": "T47", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:39.970527+00:00", "test_id": "T47", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:41.179013+00:00", "test_id": "T48", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:44.362992+00:00", "test_id": "T48", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:45.536483+00:00", "test_id": "T50", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:46.242676+00:00", "test_id": "T50", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:46.447097+00:00", "test_id": "T51", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:47.100966+00:00", "test_id": "T51", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:47.303587+00:00", "test_id": "T52", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:48.720273+00:00", "test_id": "T52", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:48.918552+00:00", "test_id": "T57", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:49.265240+00:00", "test_id": "T57", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:49.463384+00:00", "test_id": "T58", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:49.711884+00:00", "test_id": "T58", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:49.913704+00:00", "test_id": "T61", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:50.175424+00:00", "test_id": "T61", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:50.378214+00:00", "test_id": "T64", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:50.578251+00:00", "test_id": "T64", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:50.779465+00:00", "test_id": "T65", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:51.296982+00:00", "test_id": "T65", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:51.500238+00:00", "test_id": "T66", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:51.949848+00:00", "test_id": "T66", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:52.149358+00:00", "test_id": "T73", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T05:38:52.152089+00:00", "test_id": "T73", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts":"2026-12-27T05:39:04.605Z","test_id":"T54","status":"green","file":"client/tests/components/ActionTable.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:39:04.606Z","test_id":"T59","status":"green","file":"client/tests/components/ActionTable.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:39:04.606Z","test_id":"T62","status":"green","file":"client/tests/components/ActionTable.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:39:04.606Z","test_id":"T67","status":"green","file":"client/tests/components/ActionTable.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:39:04.606Z","test_id":"T5","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:39:04.606Z","test_id":"T6","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:39:04.607Z","test_id":"T12","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:39:04.607Z","test_id":"T13","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:39:04.607Z","test_id":"T18","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:39:04.607Z","test_id":"T19","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:39:04.607Z","test_id":"T26","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:39:04.607Z","test_id":"T53","status":"green","file":"client/tests/components/MeetingDetailPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:39:04.607Z","test_id":"T68","status":"green","file":"client/tests/components/MeetingDetailPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:39:04.608Z","test_id":"T74","status":"green","file":"client/tests/components/MeetingDetailPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:39:04.608Z","test_id":"T33","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:39:04.608Z","test_id":"T34","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:39:04.608Z","test_id":"T39","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:39:04.608Z","test_id":"T40","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T05:39:16.176Z","test_id":"T14","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:39:16.800Z","test_id":"T14","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:39:16.805Z","test_id":"T15","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:39:16.966Z","test_id":"T15","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:39:16.967Z","test_id":"T20","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:39:17.127Z","test_id":"T20","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:39:17.128Z","test_id":"T21","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:39:17.280Z","test_id":"T21","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:39:17.284Z","test_id":"T7","status":"running","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:39:18.056Z","test_id":"T7","status":"green","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:39:18.057Z","test_id":"T8","status":"running","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:39:19.373Z","test_id":"T8","status":"green","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:39:19.380Z","test_id":"T35","status":"running","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:39:20.126Z","test_id":"T35","status":"green","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:39:20.127Z","test_id":"T36","status":"running","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:39:21.403Z","test_id":"T36","status":"green","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:39:21.407Z","test_id":"T55","status":"running","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:39:22.700Z","test_id":"T55","status":"green","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:39:22.701Z","test_id":"T69","status":"running","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:39:24.005Z","test_id":"T69","status":"green","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:39:24.006Z","test_id":"T70","status":"running","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:39:25.289Z","test_id":"T70","status":"green","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:39:25.290Z","test_id":"T71","status":"running","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T05:39:26.622Z","test_id":"T71","status":"green","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}

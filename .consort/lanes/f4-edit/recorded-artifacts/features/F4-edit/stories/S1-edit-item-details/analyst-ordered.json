@@ -1,0 +1,225 @@
+{
+  "items": [
+    {
+      "id": "T7",
+      "description": "PI1: when the edit UPDATE's commit is forced to fail on the real branch, the action_items row reads back with every column (title, owner_id, due_date, status) as before",
+      "ac_id": "AC2-saved-edit-persists-after-reload",
+      "status": "pending",
+      "kind": "fitness",
+      "invariant_id": "PI1-edit-update-atomic"
+    },
+    {
+      "id": "T8",
+      "description": "NFR1: ActionService.edit called with its injected session and a blank title never reaches the repository update (patched repository write asserted not called)",
+      "ac_id": "AC2-saved-edit-persists-after-reload",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR1-edit-write-validation"
+    },
+    {
+      "id": "T10",
+      "description": "NFR6: the median of 9 warm PUT /api/actions/{id} requests on the branch completes in under 500 ms",
+      "ac_id": "AC2-saved-edit-persists-after-reload",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR6-performance"
+    },
+    {
+      "id": "T11",
+      "description": "NFR9: a PUT /api/actions/{id} request emits a console request log line",
+      "ac_id": "AC2-saved-edit-persists-after-reload",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR9-observability"
+    },
+    {
+      "id": "T12",
+      "description": "NFR11: when the edit UPDATE commit fails, the PUT returns an error response with an {error} body",
+      "ac_id": "AC2-saved-edit-persists-after-reload",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR11-atomic-edit-save"
+    },
+    {
+      "id": "T13",
+      "description": "NFR11: when the edit UPDATE commit fails, the row reads back with all its prior values",
+      "ac_id": "AC2-saved-edit-persists-after-reload",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR11-atomic-edit-save"
+    },
+    {
+      "id": "T14",
+      "description": "No database connection string is hard-coded in any module under app/",
+      "ac_id": "AC2-saved-edit-persists-after-reload",
+      "status": "pending",
+      "kind": "fitness"
+    },
+    {
+      "id": "T19",
+      "description": "PUT /api/actions/{id} with a new title and null owner_id and due_date on an imported null-owner/null-due action returns 200 with the new title and null owner_id and due_date",
+      "ac_id": "AC3-imported-item-edit-without-owner-or-due-date",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T20",
+      "description": "After editing only the description of an imported null-owner/null-due action, re-reading the meeting's actions shows the new title with owner and due date still empty",
+      "ac_id": "AC3-imported-item-edit-without-owner-or-due-date",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T21",
+      "description": "Editing one imported action leaves every other action in the same meeting unchanged when read back",
+      "ac_id": "AC3-imported-item-edit-without-owner-or-due-date",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T22",
+      "description": "PUT /api/actions/{id} omitting owner_id and due_date entirely is accepted with 200 and stores them as null",
+      "ac_id": "AC3-imported-item-edit-without-owner-or-due-date",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T23",
+      "description": "PUT /api/actions/{id} with the title omitted returns 422 with an error naming title and leaves the row unchanged",
+      "ac_id": "AC3-imported-item-edit-without-owner-or-due-date",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T24",
+      "description": "PUT /api/actions/{id} with the status omitted returns 422 with an error naming status and leaves the row unchanged",
+      "ac_id": "AC3-imported-item-edit-without-owner-or-due-date",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T25",
+      "description": "NFR1: a PUT with owner_id null and due_date null on an imported row returns 200",
+      "ac_id": "AC3-imported-item-edit-without-owner-or-due-date",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR1-edit-write-validation"
+    },
+    {
+      "id": "T26",
+      "description": "NFR1: after a PUT with owner_id null and due_date null, the row reads back with NULL owner_id and NULL due_date",
+      "ac_id": "AC3-imported-item-edit-without-owner-or-due-date",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR1-edit-write-validation"
+    },
+    {
+      "id": "T27",
+      "description": "NFR1: after a PUT with owner_id null and due_date null, the row reads back with the new title",
+      "ac_id": "AC3-imported-item-edit-without-owner-or-due-date",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR1-edit-write-validation"
+    },
+    {
+      "id": "T28",
+      "description": "NFR2: after editing one imported action, every other action in the same meeting reads back unchanged",
+      "ac_id": "AC3-imported-item-edit-without-owner-or-due-date",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR2-history-preserved"
+    },
+    {
+      "id": "T29",
+      "description": "NFR3: schema inspection on the branch after upgrade head shows no foreign key on action_items.owner_id",
+      "ac_id": "AC3-imported-item-edit-without-owner-or-due-date",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR3-owner-column-unconstrained"
+    },
+    {
+      "id": "T30",
+      "description": "NFR3: schema inspection on the branch after upgrade head shows no index on action_items.owner_id",
+      "ac_id": "AC3-imported-item-edit-without-owner-or-due-date",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR3-owner-column-unconstrained"
+    },
+    {
+      "id": "T1",
+      "description": "Edit form rendered alone in client/tests/components/EditActionForm.test.tsx against the real API shows edit-title-input pre-filled with the item's current title",
+      "ac_id": "AC1-edit-form-prefilled",
+      "status": "pending",
+      "kind": "component",
+      "scenario_file": "client/tests/components/EditActionForm.test.tsx"
+    },
+    {
+      "id": "T2",
+      "description": "Edit form owner select (edit-owner-select) pre-selects the item's current owner and lists the current people from the real people API plus an empty Unassigned option",
+      "ac_id": "AC1-edit-form-prefilled",
+      "status": "pending",
+      "kind": "component",
+      "scenario_file": "client/tests/components/EditActionForm.test.tsx"
+    },
+    {
+      "id": "T3",
+      "description": "Edit form pre-fills edit-due-input with the item's current due date and edit-status-select with its current status, offering open, in progress and done",
+      "ac_id": "AC1-edit-form-prefilled",
+      "status": "pending",
+      "kind": "component",
+      "scenario_file": "client/tests/components/EditActionForm.test.tsx"
+    },
+    {
+      "id": "T4",
+      "description": "Edit form for an imported item with null owner and null due date pre-selects the empty Unassigned owner option and leaves edit-due-input empty",
+      "ac_id": "AC1-edit-form-prefilled",
+      "status": "pending",
+      "kind": "component",
+      "scenario_file": "client/tests/components/EditActionForm.test.tsx"
+    },
+    {
+      "id": "T15",
+      "description": "Saving a changed title in the edit form through the real PUT /api/actions/{id} hands back the server-returned updated title to the caller and shows toast-success",
+      "ac_id": "AC2-saved-edit-persists-after-reload",
+      "status": "pending",
+      "kind": "component",
+      "scenario_file": "client/tests/components/EditActionForm.test.tsx"
+    },
+    {
+      "id": "T16",
+      "description": "Action row rendered from a freshly re-read action with null owner and null due date shows action-owner Unassigned and action-due No due date with the muted-value class",
+      "ac_id": "AC2-saved-edit-persists-after-reload",
+      "status": "pending",
+      "kind": "component",
+      "scenario_file": "client/tests/components/ActionRow.test.tsx"
+    },
+    {
+      "id": "T5",
+      "description": "Playwright e2e (client/tests/e2e/edit-action-prefilled.spec.ts) on the live app at route /meetings/:id: clicking the row's edit-action-button opens the edit-action-form in place of the row, with edit-title-input pre-filled with the item's title (a per-run crypto.randomUUID()-suffixed title used in both the create fill and the locator)",
+      "ac_id": "AC1-edit-form-prefilled",
+      "status": "pending",
+      "kind": "client"
+    },
+    {
+      "id": "T6",
+      "description": "Playwright e2e (client/tests/e2e/edit-action-prefilled.spec.ts) on the live app at route /meetings/:id: the opened edit-action-form shows edit-owner-select, edit-due-input and edit-status-select pre-selected with the item's saved owner, due date and status",
+      "ac_id": "AC1-edit-form-prefilled",
+      "status": "pending",
+      "kind": "client"
+    },
+    {
+      "id": "T17",
+      "description": "Playwright e2e (client/tests/e2e/edit-action-persists.spec.ts) on the live app at route /meetings/:id: after changing the title, owner, due date and status in edit-action-form and clicking edit-action-save, toast-success appears and the action-row shows the changed action-title, action-owner, action-due and action-status immediately (per-run crypto.randomUUID()-suffixed title used in the fill and the locator)",
+      "ac_id": "AC2-saved-edit-persists-after-reload",
+      "status": "pending",
+      "kind": "client"
+    },
+    {
+      "id": "T18",
+      "description": "Playwright e2e (client/tests/e2e/edit-action-persists.spec.ts) on the live app at route /meetings/:id: after saving an edit and reloading the page, the action-row still shows the changed action-title, action-owner, action-due and action-status read back from the real database",
+      "ac_id": "AC2-saved-edit-persists-after-reload",
+      "status": "pending",
+      "kind": "client"
+    }
+  ]
+}

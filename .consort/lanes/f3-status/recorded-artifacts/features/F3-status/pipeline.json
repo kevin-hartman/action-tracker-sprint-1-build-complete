@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "feature_id": "F3-status",
+  "stories": {
+    "S1-set-status-api": {
+      "status": "done",
+      "gate": {
+        "status": "approved",
+        "history": [
+          {
+            "action": "approved",
+            "at": "2026-12-27T07:56:35.488Z",
+            "approver": "human-proxy"
+          }
+        ],
+        "approver": "human-proxy",
+        "approved_at": "2026-12-27T07:56:35.488Z"
+      },
+      "experiment": {
+        "slug": "exp1",
+        "branch": "experiment-s1-set-status-api-exp1",
+        "parent": "feature-f3-status",
+        "n": 1,
+        "status": "merged",
+        "cut_at": "2026-12-27T07:56:47.353Z",
+        "design_fingerprint": "20e53aad893f62d1",
+        "closed_at": "2026-12-27T08:16:01.567Z"
+      },
+      "acceptance": {
+        "decision": "accepted",
+        "history": [
+          {
+            "decision": "accepted",
+            "at": "2026-12-27T08:16:01.567Z",
+            "approver": "human-proxy"
+          }
+        ],
+        "approver": "human-proxy",
+        "at": "2026-12-27T08:16:01.567Z"
+      }
+    },
+    "S2-set-status-ui": {
+      "status": "done",
+      "gate": {
+        "status": "approved",
+        "history": [
+          {
+            "action": "approved",
+            "at": "2026-12-27T07:56:35.718Z",
+            "approver": "human-proxy"
+          }
+        ],
+        "approver": "human-proxy",
+        "approved_at": "2026-12-27T07:56:35.718Z"
+      },
+      "experiment": {
+        "slug": "exp1",
+        "branch": "experiment-s2-set-status-ui-exp1",
+        "parent": "feature-f3-status",
+        "n": 1,
+        "status": "merged",
+        "cut_at": "2026-12-27T08:16:13.953Z",
+        "design_fingerprint": "3c494cd78cb8ff60",
+        "closed_at": "2026-12-27T08:24:39.296Z"
+      },
+      "acceptance": {
+        "decision": "accepted",
+        "history": [
+          {
+            "decision": "accepted",
+            "at": "2026-12-27T08:24:39.296Z",
+            "approver": "human-proxy"
+          }
+        ],
+        "approver": "human-proxy",
+        "at": "2026-12-27T08:24:39.296Z"
+      }
+    }
+  },
+  "build_queue": [],
+  "build_active": null
+}

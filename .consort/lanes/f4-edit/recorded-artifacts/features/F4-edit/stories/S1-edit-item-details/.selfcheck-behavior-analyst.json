@@ -1,0 +1,8 @@
+[
+{"id":"bhv-1","description":"PUT /api/actions/{id} with a new title and null owner_id and due_date on an imported null-owner/null-due action returns 200 with the new title and null owner_id and due_date","ac_id":"AC3-imported-item-edit-without-owner-or-due-date","status":"pending","kind":"behavior"},
+{"id":"bhv-2","description":"After editing only the description of an imported null-owner/null-due action, re-reading the meeting's actions shows the new title with owner and due date still empty","ac_id":"AC3-imported-item-edit-without-owner-or-due-date","status":"pending","kind":"behavior"},
+{"id":"bhv-3","description":"Editing one imported action leaves every other action in the same meeting unchanged when read back","ac_id":"AC3-imported-item-edit-without-owner-or-due-date","status":"pending","kind":"behavior"},
+{"id":"bhv-4","description":"PUT /api/actions/{id} omitting owner_id and due_date entirely is accepted with 200 and stores them as null","ac_id":"AC3-imported-item-edit-without-owner-or-due-date","status":"pending","kind":"behavior"},
+{"id":"bhv-5","description":"PUT /api/actions/{id} with the title omitted returns 422 with an error naming title and leaves the row unchanged","ac_id":"AC3-imported-item-edit-without-owner-or-due-date","status":"pending","kind":"behavior"},
+{"id":"bhv-6","description":"PUT /api/actions/{id} with the status omitted returns 422 with an error naming status and leaves the row unchanged","ac_id":"AC3-imported-item-edit-without-owner-or-due-date","status":"pending","kind":"behavior"}
+]

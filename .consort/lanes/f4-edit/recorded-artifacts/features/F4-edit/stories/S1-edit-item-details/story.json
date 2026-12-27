@@ -1,0 +1,7 @@
+{
+  "id": "S1-edit-item-details",
+  "asA": "meeting participant",
+  "iWantTo": "edit an item's details from the meeting page and see them persist after reload",
+  "soThat": "the tracker reflects changed plans",
+  "requires_e2e": true
+}

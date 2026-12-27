@@ -1,0 +1,54 @@
+{
+  "feature_id": "F2-action-items",
+  "schema_version": 1,
+  "gates": {
+    "spec": {
+      "status": "open",
+      "history": []
+    },
+    "plan": {
+      "status": "open",
+      "history": []
+    },
+    "test_list": {
+      "status": "open",
+      "history": []
+    },
+    "promote": {
+      "status": "approved",
+      "approver": "human-proxy",
+      "approved_at": "2026-12-27T07:48:00.112Z",
+      "artifact_hashes": {
+        "promote_ref": "dfea39de3c2ee57e65de9ad05bb82bc4d3870839dc51614bc57472920ce54f57"
+      },
+      "history": [
+        {
+          "action": "approved",
+          "at": "2026-12-27T07:48:00.112Z",
+          "approver": "human-proxy",
+          "artifact_hashes": {
+            "promote_ref": "dfea39de3c2ee57e65de9ad05bb82bc4d3870839dc51614bc57472920ce54f57"
+          }
+        }
+      ]
+    },
+    "deploy": {
+      "status": "approved",
+      "approver": "human-proxy",
+      "approved_at": "2026-12-27T07:44:15.292Z",
+      "artifact_hashes": {
+        "deploy-evidence.json": "3ce7fb51dfba464c981d8623a36500cc7974c5ddc72ba6c79ef51132ae28e7a5"
+      },
+      "history": [
+        {
+          "action": "approved",
+          "at": "2026-12-27T07:44:15.292Z",
+          "approver": "human-proxy",
+          "artifact_hashes": {
+            "deploy-evidence.json": "3ce7fb51dfba464c981d8623a36500cc7974c5ddc72ba6c79ef51132ae28e7a5"
+          }
+        }
+      ]
+    }
+  }
+}

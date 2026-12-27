@@ -1,0 +1,14 @@
+{
+  "id": "AC5-reject-invalid-status",
+  "given": "a meeting exists and a person is on record",
+  "when": "a create request is sent with a status value that is not a valid action status, and otherwise valid fields",
+  "then": "the request is rejected with an error naming the status field, and no action item is saved",
+  "status": "passing",
+  "independence": {
+    "distinct_from_prior": true,
+    "rationale": "Status validation rejection; distinct field rule from owner/due-date/title."
+  },
+  "layer": "API",
+  "api_contract_id": "EP1-create-action-item",
+  "architectural_notes": "Layer API, placed per the project architecture canon established by F1-meetings. Inherits the project NFR posture (data-integrity, testing, layering, performance, scalability, config-in-env, observability, operability, resilience). Projected deterministically (no novel cross-cutting concern); the design gate + layering fitness are the backstop."
+}

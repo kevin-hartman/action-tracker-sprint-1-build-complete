@@ -1,0 +1,22 @@
+# driver (driver) – opus
+
+## Prompt
+
+```
+Make ALL of story S1-create-action-item's failing tests GREEN in one pass (simplest honest code); implement until every one of the story's tests passes, then run the story's tests once. UI track is ON: the UI must adhere to the project design guide at <PROJECT_ROOT>/.consort/design/design-guide.md (+ the design-guide.json tokens). Build to it. RUBRIC (pre-extracted; judge against THIS) :: layer=API | required NFRs, NFR1-action-write-validation; NFR2-atomic-action-save; NFR3-history-untouched; NFR4-owner-column-unconstrained; NFR7-performance | request contracts (build validation FROM these), EP1-create-action-item (POST /api/meetings/{meeting_id}/actions): required {title, owner_id, due_date}, optional {status}. The rubric above is pre-extracted from <PROJECT_ROOT>/.consort/features/F2-action-items/architecture.md, <PROJECT_ROOT>/.consort/nfrs.md, and <PROJECT_ROOT>/.consort/design/design-guide.md, open those full files ONLY if you need more detail than it carries (do not re-read them by default). LAYOUT (place/judge code at THESE paths, do not scan for them) :: boundary=app/routes (react) | service=app/services | repository=app/repositories | models=app/models | infrastructure=app/database.py. RUN/REACHABILITY :: python project – source under app/. To confirm the app boots or is reachable, run `uv run uvicorn app.main:app` and GET the health path over HTTP. Reachability is an HTTP response, never just an import succeeding. TESTS :: this story's behavior tests are under tests/step_defs/ (one file per story). Iterate against the single failing test while fixing; the honest-GREEN full run is the authoritative verify. Be terse: produce ONLY the required artifact file(s) on disk, then stop with at most a one-line confirmation. Do NOT print a plan, a summary of what you did, rationale, tables, or restate the artifacts to stdout, that output is wasted latency. The files on disk are the deliverable, not your prose.
+```
+
+## Tools used
+
+- Bash {"command":"ls tests/step_defs app app/* client/src 2>/dev/null; ls tests tests/features 2>/dev/null; git status --short","description":"Survey project layout and changes"}
+- Bash {"command":"cat tests/step_defs/test_create_action_item.py tests/action_support.py tests/test_create_action_fitness.py tests/features/S1-create-action-item.feature; git diff app; cat app/services/action_service.py app/routes/meetings.py app/repositories/meeting_repository.py app/models/action_item.py app/models/__init__.py app/models/person.py","description":"Read story tests and current code"}
+- Read {"file_path":"/Users/kevin.hartman/.claude/projects/-Users-kevin-hartman--consort-lanes-action-tracker-p6-claude-ecfd3f74-consort-lane-f2-action-items/df7d6201-9f34-4e5d-ad9b-91847d9a874d/tool-results/bmh2f7aud.txt","offset":80}
+- Bash {"command":"uv run pytest tests/step_defs/test_create_action_item.py tests/test_create_action_fitness.py -q 2>&1 | tail -30","description":"Run story tests","timeout":300000}
+- Bash {"command":"./scripts/lk consort-response-formatter --role driver --feature F2-action-items --story S1-create-action-item 2>&1 | tail -15","description":"Run driver layering/ux self-check","timeout":180000}
+- Bash {"command":"./scripts/lk consort-log --role driver --feature F2-action-items --cycle S1-create-action-item --level info --event reasoning --message \"GREEN: POST /api/meetings/{id}/actions via route->ActionService->MeetingRepository (locked owner recheck, atomic commit/rollback). 31/32 story tests pass. T42 fails from a TEST defect: _never_written calls payload(pid, owner_id=...) -> TypeError 'multiple values for owner_id' before any request; not fixable in production code — Navigator must correct the test (e.g. pass owner via body_over only).\" 2>&1 | tail -3","description":"Log GREEN reasoning and T42 test defect"}
+
+## Final reasoning
+
+31 of the story's 32 tests pass. The one failure, T42 (`test_bad_owner_never_reaches_repository_write`), is caused by the test itself, so no production code change can fix it. Its helper `_never_written` calls `payload(pid, **{"owner_id": ...})`, which raises `TypeError: multiple values for argument 'owner_id'` before any request is sent. The Navigator needs to correct that call; I have logged the defect.
+
+The create-action endpoint (`POST /api/meetings/{meeting_id}/actions`) runs route → `ActionService` → `MeetingRepository`. The driver layering/design self-check passes.

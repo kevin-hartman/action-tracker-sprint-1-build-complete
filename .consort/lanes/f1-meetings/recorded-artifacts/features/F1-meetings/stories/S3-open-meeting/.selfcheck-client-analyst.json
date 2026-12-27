@@ -1,0 +1,6 @@
+[
+{"id":"cli-1","description":"In a browser on the deployed app, a newly created meeting (per-run crypto.randomUUID()-suffixed title) is selected via its meeting-link from / and the app routes to /meetings/:id showing that meeting-heading title","ac_id":"AC1-open-meeting-shows-actions","status":"pending","kind":"client","scenario_file":"client/tests/e2e/open-meeting.spec.ts"},
+{"id":"cli-2","description":"In a browser, the opened meeting at /meetings/:id shows the meeting-date as text for the meeting just created","ac_id":"AC5-meeting-without-actions-shows-empty-state","status":"pending","kind":"client","scenario_file":"client/tests/e2e/open-meeting.spec.ts"},
+{"id":"cli-3","description":"In a browser, opening a just-created meeting at /meetings/:id shows the actions-empty message 'No actions in this meeting yet' and no action-table","ac_id":"AC5-meeting-without-actions-shows-empty-state","status":"pending","kind":"client","scenario_file":"client/tests/e2e/open-meeting.spec.ts"},
+{"id":"cli-4","description":"In a browser, the opened empty meeting at /meetings/:id shows its unique meeting-heading title above the actions-empty message","ac_id":"AC5-meeting-without-actions-shows-empty-state","status":"pending","kind":"client","scenario_file":"client/tests/e2e/open-meeting.spec.ts"}
+]

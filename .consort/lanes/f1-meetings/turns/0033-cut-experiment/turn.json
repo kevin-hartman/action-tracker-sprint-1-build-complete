@@ -1,0 +1,20 @@
+{
+  "ordinal": 33,
+  "step": 0,
+  "label": "cut-experiment",
+  "kind": "cut-experiment",
+  "story": "S1-create-meeting",
+  "action": {
+    "kind": "cut-experiment",
+    "story": "S1-create-meeting"
+  },
+  "produced": [
+    ".consort/experiments/F1-meetings/S1-create-meeting/exp1/branch.txt",
+    ".consort/experiments/F1-meetings/S1-create-meeting/exp1/notes.md",
+    ".consort/experiments/F1-meetings/S1-create-meeting/exp1/outcomes.json",
+    ".consort/experiments/F1-meetings/S1-create-meeting/exp1/timeline.json",
+    ".consort/features/F1-meetings/pipeline.json"
+  ],
+  "deleted": [],
+  "snapshotted": false
+}

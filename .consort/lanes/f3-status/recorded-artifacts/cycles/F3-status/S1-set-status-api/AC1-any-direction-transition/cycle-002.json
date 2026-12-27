@@ -1,0 +1,29 @@
+{
+  "cycle_id": "cycle-002",
+  "feature_id": "F3-status",
+  "story_id": "S1-set-status-api",
+  "ac_id": "AC1-any-direction-transition",
+  "test_id": "T2",
+  "test_description": "After PATCHing a done action item to open, GET /api/meetings/{id} lists that action with status open",
+  "experiment_slug": "exp1",
+  "branch_id": "experiment-s1-set-status-api-exp1",
+  "red_at": "2026-12-27T08:02:02.758Z",
+  "layer": "API",
+  "test_ids": [
+    "T2",
+    "T5",
+    "T6",
+    "T7",
+    "T12",
+    "T13",
+    "T14",
+    "T15",
+    "T18",
+    "T19",
+    "T20",
+    "T21"
+  ],
+  "chunk": "API-2",
+  "green_at": "2026-12-27T08:10:10.335Z",
+  "navigator_verdict": "passed"
+}

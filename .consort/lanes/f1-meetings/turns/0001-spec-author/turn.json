@@ -1,0 +1,38 @@
+{
+  "ordinal": 1,
+  "step": 0,
+  "label": "spec-author",
+  "kind": "invoke-role",
+  "role": "spec-author",
+  "story": "S1-create-meeting",
+  "action": {
+    "kind": "invoke-role",
+    "role": "spec-author",
+    "story": "S1-create-meeting"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/features/F1-meetings/feature-spec.md",
+    ".consort/features/F1-meetings/pipeline.json",
+    ".consort/features/F1-meetings/stories/S1-create-meeting/acs/AC1-create-meeting-succeeds.json",
+    ".consort/features/F1-meetings/stories/S1-create-meeting/acs/AC1-create-meeting-succeeds.md",
+    ".consort/features/F1-meetings/stories/S1-create-meeting/acs/AC2-missing-title-rejected.json",
+    ".consort/features/F1-meetings/stories/S1-create-meeting/acs/AC2-missing-title-rejected.md",
+    ".consort/features/F1-meetings/stories/S1-create-meeting/acs/AC3-missing-or-invalid-date-rejected.json",
+    ".consort/features/F1-meetings/stories/S1-create-meeting/acs/AC3-missing-or-invalid-date-rejected.md",
+    ".consort/features/F1-meetings/stories/S1-create-meeting/acs/AC4-save-failure-shows-error-nothing-saved.json",
+    ".consort/features/F1-meetings/stories/S1-create-meeting/acs/AC4-save-failure-shows-error-nothing-saved.md",
+    ".consort/features/F1-meetings/stories/S1-create-meeting/story.json",
+    ".consort/features/F1-meetings/stories/S2-list-meetings/story.json",
+    ".consort/features/F1-meetings/stories/S3-open-meeting/story.json",
+    ".consort/turn-in-flight.json"
+  ],
+  "deleted": [],
+  "snapshotted": false,
+  "transcript": {
+    "role": "spec-author",
+    "model": "opus",
+    "toolCount": 1,
+    "finalTextChars": 733
+  }
+}

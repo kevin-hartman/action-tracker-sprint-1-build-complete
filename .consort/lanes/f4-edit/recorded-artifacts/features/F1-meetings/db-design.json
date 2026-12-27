@@ -1,0 +1,211 @@
+{
+  "feature_id": "F1-meetings",
+  "tables": [
+    {
+      "name": "meetings",
+      "columns": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false,
+          "default": "gen_random_uuid()",
+          "description": "Surrogate primary key"
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "nullable": false,
+          "description": "Meeting title (PI1, PI2)"
+        },
+        {
+          "name": "meeting_date",
+          "type": "date",
+          "nullable": false,
+          "description": "Meeting date (PI3)"
+        },
+        {
+          "name": "created_at",
+          "type": "timestamptz",
+          "nullable": false,
+          "default": "now()",
+          "description": "Row creation time"
+        }
+      ],
+      "primary_key": [
+        "id"
+      ],
+      "checks": [
+        {
+          "name": "ck_meetings_title_not_blank",
+          "expression": "length(trim(title)) > 0"
+        }
+      ]
+    },
+    {
+      "name": "people",
+      "columns": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false,
+          "default": "gen_random_uuid()",
+          "description": "Surrogate primary key"
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "nullable": false,
+          "description": "Person name (PI6)"
+        },
+        {
+          "name": "left_at",
+          "type": "timestamptz",
+          "nullable": true,
+          "description": "Set when the person has left; owner then shown as Unassigned (AC4)"
+        }
+      ],
+      "primary_key": [
+        "id"
+      ]
+    },
+    {
+      "name": "action_items",
+      "columns": [
+        {
+          "name": "id",
+          "type": "uuid",
+          "nullable": false,
+          "default": "gen_random_uuid()",
+          "description": "Surrogate primary key"
+        },
+        {
+          "name": "meeting_id",
+          "type": "uuid",
+          "nullable": false,
+          "description": "Owning meeting (PI7)"
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "nullable": false,
+          "description": "Action title (PI8)"
+        },
+        {
+          "name": "owner_id",
+          "type": "uuid",
+          "nullable": true,
+          "description": "Owner; NULL = unassigned (AC2)"
+        },
+        {
+          "name": "due_date",
+          "type": "date",
+          "nullable": true,
+          "description": "Due date; NULL = no due date (AC3)"
+        },
+        {
+          "name": "status",
+          "type": "text",
+          "nullable": false,
+          "default": "'open'",
+          "description": "open | in progress | done (PI9)"
+        }
+      ],
+      "primary_key": [
+        "id"
+      ],
+      "foreign_keys": [
+        {
+          "columns": [
+            "meeting_id"
+          ],
+          "references_table": "meetings",
+          "references_columns": [
+            "id"
+          ],
+          "on_delete": "cascade"
+        },
+        {
+          "columns": [
+            "owner_id"
+          ],
+          "references_table": "people",
+          "references_columns": [
+            "id"
+          ],
+          "on_delete": "set null"
+        }
+      ],
+      "checks": [
+        {
+          "name": "ck_action_items_status",
+          "expression": "status IN ('open', 'in progress', 'done')"
+        }
+      ],
+      "indexes": [
+        {
+          "name": "ix_action_items_meeting_id",
+          "columns": [
+            "meeting_id"
+          ],
+          "description": "Serves AP2-actions-by-meeting (WHERE meeting_id = ?) and FK lookups"
+        }
+      ]
+    }
+  ],
+  "schema_changes": [
+    {
+      "id": "SC1-create-meetings",
+      "story_id": "S1-create-meeting",
+      "kind": "create_table",
+      "table": "meetings",
+      "detail": "Create meetings (id uuid PK default gen_random_uuid(), title text NOT NULL, meeting_date date NOT NULL, created_at timestamptz NOT NULL default now()) with CHECK ck_meetings_title_not_blank (length(trim(title)) > 0).",
+      "migration_note": "Initial migration; downgrade drops the meetings table, upgrade recreates it (reversible, no data-survival claim).",
+      "realizes_invariants": [
+        "PI1-meeting-title-not-null",
+        "PI2-meeting-title-not-blank",
+        "PI3-meeting-date-not-null",
+        "PI4-meeting-insert-atomic",
+        "PI5-meetings-migration-reversible"
+      ]
+    },
+    {
+      "id": "SC2-create-people-action-items",
+      "story_id": "S3-open-meeting",
+      "kind": "create_table",
+      "table": "action_items",
+      "detail": "One migration creating people (id uuid PK, name text NOT NULL, left_at timestamptz NULL) then action_items (id uuid PK, meeting_id uuid NOT NULL FK meetings.id ON DELETE CASCADE, title text NOT NULL, owner_id uuid NULL FK people.id ON DELETE SET NULL, due_date date NULL, status text NOT NULL default 'open' CHECK ck_action_items_status IN ('open','in progress','done')).",
+      "migration_note": "Reversible: downgrade drops action_items then people; upgrade recreates both. No data-survival claim. meetings is untouched.",
+      "realizes_invariants": [
+        "PI6-people-name-not-null",
+        "PI7-action-meeting-fk",
+        "PI8-action-title-not-null",
+        "PI9-action-status-check",
+        "PI10-people-actions-migration-reversible"
+      ]
+    },
+    {
+      "id": "SC3-add-action-items-meeting-index",
+      "story_id": "S3-open-meeting",
+      "kind": "add_index",
+      "table": "action_items",
+      "detail": "CREATE INDEX ix_action_items_meeting_id ON action_items(meeting_id), in the same migration as SC2.",
+      "migration_note": "Dropped by the downgrade along with the table."
+    }
+  ],
+  "realizes_invariants": [
+    "PI1-meeting-title-not-null",
+    "PI2-meeting-title-not-blank",
+    "PI3-meeting-date-not-null",
+    "PI4-meeting-insert-atomic",
+    "PI5-meetings-migration-reversible",
+    "PI6-people-name-not-null",
+    "PI7-action-meeting-fk",
+    "PI8-action-title-not-null",
+    "PI9-action-status-check",
+    "PI10-people-actions-migration-reversible"
+  ],
+  "addresses_access_patterns": [
+    "AP1-meetings-by-date",
+    "AP2-actions-by-meeting"
+  ]
+}

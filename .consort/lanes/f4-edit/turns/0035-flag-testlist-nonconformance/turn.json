@@ -1,0 +1,19 @@
+{
+  "ordinal": 35,
+  "step": 0,
+  "label": "flag-testlist-nonconformance",
+  "kind": "flag-testlist-nonconformance",
+  "story": "S3-reject-invalid-edit",
+  "action": {
+    "kind": "flag-testlist-nonconformance",
+    "story": "S3-reject-invalid-edit"
+  },
+  "produced": [
+    ".consort/features/F4-edit/stories/S3-reject-invalid-edit/test-list-per-story.json",
+    ".consort/smells.json"
+  ],
+  "deleted": [
+    ".consort/turn-in-flight.json"
+  ],
+  "snapshotted": false
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "feature_id": "F4-edit",
+  "target": "local",
+  "url": "http://127.0.0.1:8013/health",
+  "reachable": true,
+  "verify": {
+    "passed": true,
+    "command": "./scripts/run-tests.sh",
+    "summary": "feature-verify passed against the running app"
+  },
+  "lakebase_branch": "feature-f4-edit",
+  "deployed_at": "2026-12-27T09:40:05.727Z"
+}

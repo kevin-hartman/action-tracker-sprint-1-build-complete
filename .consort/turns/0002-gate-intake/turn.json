@@ -1,0 +1,16 @@
+{
+  "ordinal": 2,
+  "step": 0,
+  "label": "gate-intake",
+  "kind": "approve-intake-gate",
+  "action": {
+    "kind": "approve-intake-gate"
+  },
+  "produced": [
+    ".consort/intake/approved"
+  ],
+  "deleted": [
+    ".consort/turn-in-flight.json"
+  ],
+  "snapshotted": false
+}

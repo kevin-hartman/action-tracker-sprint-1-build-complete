@@ -1,0 +1,21 @@
+{
+  "ordinal": 25,
+  "step": 0,
+  "label": "raise-to-hil",
+  "kind": "raise-to-hil",
+  "story": "S1-create-action-item",
+  "action": {
+    "kind": "raise-to-hil",
+    "reason": "blocking smell \"reflect-testlist-defect\": reflection gate: Required product-tier NFR3-history-untouched has no fitness test in S1's test-list (imported null-owner/null-due/departed-owner action_items rows unchanged after upgrade head; F2 adds no rewriting migration). Add a fitness item with nfr_id NFR3-history-untouched.; Required product-tier NFR4-owner-column-unconstrained has no fitness test in S1's test-list (action_items.owner_id still has no FK and no index after F2, inspected on the migrated branch). Add a fitness item with nfr_id NFR4-owner-column-unconstrained.",
+    "source": "smell:reflect-testlist-defect",
+    "story": "S1-create-action-item"
+  },
+  "produced": [
+    ".consort/escalations/smell-reflect-testlist-defect__F2-action-items__S1-create-action-item.json",
+    ".consort/smells.json"
+  ],
+  "deleted": [
+    ".consort/turn-in-flight.json"
+  ],
+  "snapshotted": false
+}

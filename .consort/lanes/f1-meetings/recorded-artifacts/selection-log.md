@@ -1,0 +1,8 @@
+# Selection log
+
+Append-only record of HITL gate decisions, experiment plans, and promote/synthesize outcomes. New entries go at the bottom.
+
+## 2026-12-27T05:39:28.694Z – Approve deploy for F1-meetings
+- **Approved by:** human-proxy
+- **Artifact hashes:**
+  - `deploy-evidence.json`: `sha256:5d0d7bddca54ec326a3227555583fb35a610491109962a97fbcb09414ed6b625`

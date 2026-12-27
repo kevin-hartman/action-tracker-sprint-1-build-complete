@@ -1,0 +1,14 @@
+{
+  "id": "AC3-preserves-owner-and-due",
+  "given": "an imported action item with no owner and no due date",
+  "when": "its status is changed via the API",
+  "then": "the status change succeeds and the item still has no owner and no due date (other fields unchanged)",
+  "status": "passing",
+  "independence": {
+    "distinct_from_prior": true,
+    "rationale": "Asserts a status change leaves owner/due-date untouched on items lacking them; an update could set status correctly (AC1) yet clobber or require those fields."
+  },
+  "layer": "API",
+  "architectural_notes": "API: the route reads only the status field and ActionRepository.update_status issues an UPDATE of the status column alone, so owner_id/due_date (NULL on imported rows, unconstrained per R3) are never written or validated. Verified on an imported unowned/undated history row on the real branch (NFR2, PI1).",
+  "api_contract_id": "EP1-set-action-status"
+}

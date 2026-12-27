@@ -1,0 +1,30 @@
+{
+  "ordinal": 26,
+  "step": 0,
+  "label": "ux-designer-ia",
+  "kind": "invoke-role",
+  "role": "ux-designer",
+  "mode": "ia",
+  "story": "S2-reassign-owner",
+  "action": {
+    "kind": "invoke-role",
+    "role": "ux-designer",
+    "mode": "ia",
+    "story": "S2-reassign-owner"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/design/ia.md",
+    ".consort/turn-in-flight.json"
+  ],
+  "deleted": [
+    ".consort/features/F4-edit/.handback/ux-designer.S2-reassign-owner.md"
+  ],
+  "snapshotted": false,
+  "transcript": {
+    "role": "ux-designer",
+    "model": "opus",
+    "toolCount": 5,
+    "finalTextChars": 432
+  }
+}

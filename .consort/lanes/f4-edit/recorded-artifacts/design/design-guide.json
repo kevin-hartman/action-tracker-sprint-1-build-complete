@@ -1,0 +1,163 @@
+{
+  "app_name": "action-tracker",
+  "typography": {
+    "font_family": "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif",
+    "font_mono": "ui-monospace, 'SF Mono', Menlo, monospace",
+    "scale": {
+      "text-xs": "11px",
+      "text-sm": "12px",
+      "text-base": "13px",
+      "text-md": "14px",
+      "text-lg": "16px",
+      "text-xl": "20px"
+    },
+    "line_heights": {
+      "body": "1.5",
+      "heading": "1.25",
+      "row": "1.2"
+    },
+    "font_weights": {
+      "regular": "400",
+      "medium": "500",
+      "semibold": "600"
+    }
+  },
+  "colors": {
+    "brand": {
+      "accent": "#5E6AD2",
+      "accent-hover": "#4F5ABF",
+      "accent-text": "#FFFFFF"
+    },
+    "semantic": {
+      "success": "#1F7A35",
+      "success-bg": "#E6F4EA",
+      "error": "#C52828",
+      "error-bg": "#FDECEC",
+      "info": "#5E6AD2",
+      "status-open": "#5C6370",
+      "status-open-bg": "#F0F1F3",
+      "status-in-progress": "#8A6100",
+      "status-in-progress-bg": "#FDF3D7",
+      "status-done": "#1F7A35",
+      "status-done-bg": "#E6F4EA",
+      "priority-low": "#5C6370",
+      "priority-medium": "#3B5BA9",
+      "priority-high": "#B54708",
+      "muted-value": "#6B6F76"
+    },
+    "surface": {
+      "page": "#F7F8F9",
+      "card": "#FFFFFF",
+      "row-hover": "#F3F4F6",
+      "navbar": "#FFFFFF",
+      "border": "#E4E5E9",
+      "border-strong": "#D0D3D9",
+      "text-primary": "#1B1C1F",
+      "text-secondary": "#3C4049",
+      "text-tertiary": "#6B6F76"
+    }
+  },
+  "spacing": {
+    "space-1": "4px",
+    "space-2": "8px",
+    "space-3": "12px",
+    "space-4": "16px",
+    "space-5": "24px",
+    "space-6": "32px",
+    "space-7": "48px",
+    "size-badge": "20px",
+    "size-select": "24px",
+    "size-control": "28px",
+    "size-input": "32px",
+    "size-row": "36px",
+    "content-max": "960px"
+  },
+  "radius": {
+    "radius-sm": "4px",
+    "radius-md": "6px",
+    "radius-lg": "8px",
+    "radius-pill": "999px"
+  },
+  "shadows": {
+    "shadow-sm": "0 2px 4px rgba(0,0,0,0.10)",
+    "shadow-md": "0 4px 24px rgba(0,0,0,0.20)",
+    "shadow-lg": "0 7px 32px rgba(0,0,0,0.35)",
+    "shadow-focus": "0 0 0 2px #5E6AD2"
+  },
+  "breakpoints": {
+    "bp-desktop": "1024px"
+  },
+  "motion": {
+    "transition-base": "0.12s"
+  },
+  "components": {
+    "navbar": {
+      "class": "navbar",
+      "notes": "top bar, white, 1px bottom border; plain-text title 'action-tracker' (.navbar__title, no logo/icon); nav links .navbar__link, active = accent text"
+    },
+    "page": {
+      "class": "page",
+      "notes": "centered column max 960px, page bg; .page__header holds .page__title (text-xl semibold) + primary action"
+    },
+    "card": {
+      "class": "card",
+      "notes": "white surface, 1px border, radius-lg, shadow-sm, space-5 padding; hosts forms"
+    },
+    "button": {
+      "class": "btn",
+      "variants": "btn--primary (accent fill), btn--secondary (white, border), btn--ghost (text only); 28px high, radius-md, visible focus ring; no destructive/delete variant"
+    },
+    "form_field": {
+      "class": "field",
+      "notes": ".field__label persistent visible label above input; .field__input / select radius-md; .field__error below field in error color, names the field, role=alert, aria-describedby"
+    },
+    "owner_select": {
+      "class": "owner-select",
+      "notes": "native <select> of people on record (never free text); styled as field__input"
+    },
+    "meeting_list": {
+      "class": "meeting-list",
+      "notes": "dense rows (.meeting-list__row, 36px): title link + date in tertiary text; hover row-hover; whole row keyboard-focusable link"
+    },
+    "action_table": {
+      "class": "action-table",
+      "notes": "dense table, 36px rows, 1px row dividers, header text-xs uppercase tertiary; columns title | owner | due | status; dates tabular-nums"
+    },
+    "muted_value": {
+      "class": "muted-value",
+      "notes": "explicit placeholder text 'Unassigned' / 'No due date' in tertiary italic-free text; never a blank cell"
+    },
+    "status_badge": {
+      "class": "badge",
+      "variants": "badge--open, badge--in-progress, badge--done; pill, text label + leading shape glyph (\u25cb open, \u25d0 in progress, \u25cf done); never color alone"
+    },
+    "status_select": {
+      "class": "status-select",
+      "notes": "inline control in the row to change status any direction (open/in progress/done); shows badge styling; keyboard operable; saves immediately with toast feedback"
+    },
+    "priority_badge": {
+      "class": "priority",
+      "variants": "priority--low, priority--medium, priority--high; text label always shown (Sprint 2)"
+    },
+    "filter_bar": {
+      "class": "filter-bar",
+      "notes": "row above action table holding the Overdue checkbox and Filter by owner select (Sprint 2), each with visible label"
+    },
+    "empty_state": {
+      "class": "empty-state",
+      "notes": "heading + teaching copy + CTA ('No meetings yet', 'No actions in this meeting'); never a blank region"
+    },
+    "toast": {
+      "class": "toast",
+      "variants": "toast--success (auto-dismiss 4s), toast--error (persists until dismissed); fixed top-right, aria-live polite / role=alert; no layout shift"
+    },
+    "error_banner": {
+      "class": "error-banner",
+      "notes": "page-level persistent error (failed save, database unreachable); error-bg, role=alert, states nothing was saved"
+    },
+    "app_title": {
+      "class": "app-title",
+      "notes": "plain-text product name 'action-tracker'; NO app icon or logo asset per brief; favicon left as browser default"
+    }
+  }
+}

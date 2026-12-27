@@ -1,0 +1,31 @@
+{
+  "ordinal": 10,
+  "step": 0,
+  "label": "architect-reviewer",
+  "kind": "invoke-role",
+  "role": "architect-reviewer",
+  "story": "S2-set-status-ui",
+  "action": {
+    "kind": "invoke-role",
+    "role": "architect-reviewer",
+    "story": "S2-set-status-ui"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/features/F3-status/architecture.md",
+    ".consort/features/F3-status/stories/S2-set-status-ui/acs/AC1-change-status-on-meeting-page.json",
+    ".consort/features/F3-status/stories/S2-set-status-ui/acs/AC2-keyboard-only.json",
+    ".consort/features/F3-status/stories/S2-set-status-ui/acs/AC3-text-status-labels.json",
+    ".consort/features/F3-status/stories/S2-set-status-ui/acs/AC4-save-failure-feedback.json",
+    ".consort/features/F3-status/stories/S2-set-status-ui/ia-coverage.json",
+    ".consort/turn-in-flight.json"
+  ],
+  "deleted": [],
+  "snapshotted": false,
+  "transcript": {
+    "role": "architect-reviewer",
+    "model": "opus",
+    "toolCount": 5,
+    "finalTextChars": 476
+  }
+}

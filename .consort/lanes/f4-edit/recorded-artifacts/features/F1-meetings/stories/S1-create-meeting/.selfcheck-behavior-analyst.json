@@ -1,0 +1,4 @@
+[
+  {"id":"bhv-1","description":"POST /api/meetings with a valid title and date when the commit fails returns a 5xx status whose JSON body has a non-empty clear 'error' message","ac_id":"AC4-save-failure-shows-error-nothing-saved","status":"pending","kind":"behavior"},
+  {"id":"bhv-2","description":"POST /api/meetings with a valid title and date when the commit fails returns no created-meeting object (no id) in the response body","ac_id":"AC4-save-failure-shows-error-nothing-saved","status":"pending","kind":"behavior"}
+]

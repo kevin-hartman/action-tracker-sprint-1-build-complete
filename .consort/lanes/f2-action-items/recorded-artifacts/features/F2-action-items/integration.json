@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "feature_id": "F2-action-items",
+  "parent": "staging",
+  "parent_sha": "720c3608a50ed93257f66f151072f4868e329585",
+  "status": "integrated",
+  "head": "dab4c989258e007d2dcd88ff8c27adeef695ec49",
+  "resolved": [],
+  "backup_ref": "refs/consort/pre-integrate/feature-f2-action-items",
+  "migrations_rectified": [],
+  "lakebase_branch_uid": "br-round-sunset-d2bphpfz",
+  "at": "2026-12-27T07:41:52.159Z"
+}

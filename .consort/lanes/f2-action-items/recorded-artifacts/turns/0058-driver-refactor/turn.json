@@ -1,0 +1,34 @@
+{
+  "ordinal": 58,
+  "step": 0,
+  "label": "driver-refactor",
+  "kind": "invoke-role",
+  "role": "driver",
+  "mode": "refactor",
+  "story": "S1-create-action-item",
+  "action": {
+    "kind": "invoke-role",
+    "role": "driver",
+    "story": "S1-create-action-item",
+    "buildMode": "refactor"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/cycles/F2-action-items/S1-create-action-item/review.json",
+    ".consort/table-snapshots.jsonl",
+    ".consort/test-interactions.jsonl",
+    ".consort/test-run.jsonl",
+    ".consort/turn-in-flight.json",
+    "app/services/action_service.py",
+    "app/services/common.py",
+    "app/services/meeting_service.py"
+  ],
+  "deleted": [],
+  "snapshotted": false,
+  "transcript": {
+    "role": "driver",
+    "model": "opus",
+    "toolCount": 6,
+    "finalTextChars": 232
+  }
+}

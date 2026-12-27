@@ -1,0 +1,9 @@
+[
+{"id":"bhv-1","description":"GET /api/meetings/{id} for a meeting seeded with an owned, dated action returns 200 with the meeting id, title and date and an actions entry carrying that action's title, owner_name, due_date and status","ac_id":"AC1-open-meeting-shows-actions","status":"pending","kind":"behavior"},
+{"id":"bhv-2","description":"GET /api/meetings/{id} for a meeting with several actions returns every one of its actions and none belonging to another meeting","ac_id":"AC1-open-meeting-shows-actions","status":"pending","kind":"behavior"},
+{"id":"bhv-3","description":"GET /api/meetings/{unknown id} returns 404 with an {error} body","ac_id":"AC1-open-meeting-shows-actions","status":"pending","kind":"behavior"},
+{"id":"bhv-4","description":"GET /api/meetings/{id} for a meeting with an action whose owner_id is null returns 200 with that action's owner_name null","ac_id":"AC2-unowned-action-shows-unassigned","status":"pending","kind":"behavior"},
+{"id":"bhv-5","description":"GET /api/meetings/{id} for a meeting with an action that has no due date returns 200 with that action's due_date null","ac_id":"AC3-no-due-date-shown-as-text","status":"pending","kind":"behavior"},
+{"id":"bhv-6","description":"GET /api/meetings/{id} for a meeting with an action whose owner_id matches no people row returns 200 with owner_name null and the rest of the meeting intact","ac_id":"AC4-departed-owner-shows-unassigned","status":"pending","kind":"behavior"},
+{"id":"bhv-7","description":"GET /api/meetings/{id} when the database cannot be reached returns 503 with a clear {error} message and no partial meeting body","ac_id":"AC6-open-meeting-unavailable-shows-error","status":"pending","kind":"behavior"}
+]

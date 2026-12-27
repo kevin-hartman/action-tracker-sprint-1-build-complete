@@ -1,0 +1,38 @@
+{
+  "ordinal": 66,
+  "step": 0,
+  "label": "navigator-review",
+  "kind": "invoke-role",
+  "role": "navigator",
+  "mode": "review",
+  "story": "S2-reassign-owner",
+  "action": {
+    "kind": "invoke-role",
+    "role": "navigator",
+    "story": "S2-reassign-owner",
+    "buildMode": "review"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/cycles/F4-edit/S2-reassign-owner/AC3-assign-owner-to-unowned-imported-item/cycle-001.json",
+    ".consort/cycles/F4-edit/S2-reassign-owner/review-verdict.json",
+    ".consort/deploy/serve-registry.json",
+    ".consort/experiments/F4-edit/S2-reassign-owner/exp1/outcomes.json",
+    ".consort/features/F4-edit/stories/S2-reassign-owner/acs/AC3-assign-owner-to-unowned-imported-item.json",
+    ".consort/features/F4-edit/stories/S2-reassign-owner/test-list-per-story.json",
+    ".consort/features/F4-edit/test-list.json",
+    ".consort/features/F4-edit/test-list.md",
+    ".consort/table-snapshots.jsonl",
+    ".consort/test-interactions.jsonl",
+    ".consort/test-run.jsonl",
+    ".consort/turn-in-flight.json"
+  ],
+  "deleted": [],
+  "snapshotted": false,
+  "transcript": {
+    "role": "navigator",
+    "model": "sonnet",
+    "toolCount": 2,
+    "finalTextChars": 231
+  }
+}

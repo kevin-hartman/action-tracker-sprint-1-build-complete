@@ -1,0 +1,20 @@
+{
+  "id": "AC4-departed-owner-shows-unassigned",
+  "given": "a meeting has an imported action whose owner has since left",
+  "when": "a team lead opens that meeting",
+  "then": "that action's owner is shown as Unassigned (recommended reading; PO confirms at the spec gate) and the page still renders",
+  "status": "passing",
+  "independence": {
+    "distinct_from_prior": true,
+    "rationale": "Owner present but departed is a distinct data state from a null owner."
+  },
+  "layer": "E2E",
+  "architectural_notes": "E2E: OD1 resolved — the meeting service maps an owner_id with no matching people row (departed) to owner_name null, identical to an unowned action, so the client shows 'Unassigned' and the page renders. Resolution is business logic in app/services, not the boundary or client; no FK on owner_id keeps the departed id valid (NFR3).",
+  "ui_seams": [
+    "action-row",
+    "action-owner",
+    "action-table"
+  ],
+  "api_contract_id": "EP3-get-meeting",
+  "e2e_exempt_reason": "no create path for action_items in this feature; covered by component tests on supplied rows + API test of EP3 against migrated history"
+}

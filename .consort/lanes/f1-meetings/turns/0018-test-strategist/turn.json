@@ -1,0 +1,31 @@
+{
+  "ordinal": 18,
+  "step": 0,
+  "label": "test-strategist",
+  "kind": "invoke-role",
+  "role": "test-strategist",
+  "story": "S2-list-meetings",
+  "action": {
+    "kind": "invoke-role",
+    "role": "test-strategist",
+    "story": "S2-list-meetings"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/features/F1-meetings/stories/S2-list-meetings/.selfcheck-client-analyst.json",
+    ".consort/features/F1-meetings/stories/S2-list-meetings/.selfcheck-component-analyst.json",
+    ".consort/features/F1-meetings/stories/S2-list-meetings/.selfcheck-fitness-analyst.json",
+    ".consort/features/F1-meetings/stories/S2-list-meetings/analyst-ordered.json",
+    ".consort/features/F1-meetings/stories/S2-list-meetings/fan-out.log",
+    ".consort/features/F1-meetings/test-list.json",
+    ".consort/turn-in-flight.json"
+  ],
+  "deleted": [],
+  "snapshotted": false,
+  "transcript": {
+    "role": "test-strategist",
+    "model": "sonnet",
+    "toolCount": 6,
+    "finalTextChars": 847
+  }
+}

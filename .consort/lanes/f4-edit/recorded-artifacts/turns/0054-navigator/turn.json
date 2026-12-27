@@ -1,0 +1,37 @@
+{
+  "ordinal": 54,
+  "step": 0,
+  "label": "navigator",
+  "kind": "invoke-role",
+  "role": "navigator",
+  "story": "S1-edit-item-details",
+  "action": {
+    "kind": "invoke-role",
+    "role": "navigator",
+    "story": "S1-edit-item-details"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/cycles/F4-edit/S1-edit-item-details/AC2-saved-edit-persists-after-reload/cycle-001.json",
+    ".consort/deploy/serve-registry.json",
+    ".consort/experiments/F4-edit/S1-edit-item-details/exp1/outcomes.json",
+    ".consort/features/F4-edit/stories/S1-edit-item-details/acs/AC1-edit-form-prefilled.json",
+    ".consort/features/F4-edit/stories/S1-edit-item-details/acs/AC2-saved-edit-persists-after-reload.json",
+    ".consort/features/F4-edit/stories/S1-edit-item-details/test-list-per-story.json",
+    ".consort/features/F4-edit/test-list.json",
+    ".consort/features/F4-edit/test-list.md",
+    ".consort/table-snapshots.jsonl",
+    ".consort/test-interactions.jsonl",
+    ".consort/test-run.jsonl",
+    "client/playwright-report/index.html",
+    "tests/test_edit_imported_action.py"
+  ],
+  "deleted": [],
+  "snapshotted": false,
+  "transcript": {
+    "role": "navigator",
+    "model": "sonnet",
+    "toolCount": 4,
+    "finalTextChars": 335
+  }
+}

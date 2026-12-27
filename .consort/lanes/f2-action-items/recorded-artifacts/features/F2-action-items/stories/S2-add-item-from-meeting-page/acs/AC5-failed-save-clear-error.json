@@ -1,0 +1,22 @@
+{
+  "id": "AC5-failed-save-clear-error",
+  "given": "the organizer is on a meeting's page with a fully valid add-action-item form, and the save fails on the server (e.g. the database is unreachable)",
+  "when": "they submit the form",
+  "then": "a clear error message is shown on the page, no item is added to the meeting's list, and nothing is half-saved (no item, owned or unowned, exists for the attempt once the backend is back)",
+  "status": "passing",
+  "independence": {
+    "distinct_from_prior": true,
+    "rationale": "Server/save-failure path distinct from field validation: errors not tied to a field still surface clearly and leave nothing saved."
+  },
+  "layer": "E2E",
+  "ui_seams": [
+    "add-action-form",
+    "form-error",
+    "toast-error",
+    "action-table",
+    "add-action-submit"
+  ],
+  "api_contract_id": "EP1-create-action-item",
+  "e2e_exempt_reason": "no satisfiable full-journey e2e: a server save failure (DB unreachable/commit failure) cannot be induced against the single shared deployed app without endpoint mocking, which is forbidden",
+  "architectural_notes": "UI presentation of a non-field server failure: the client maps a 409/500/503 {error} from EP1 to form-error (role=alert) + toast-error, adds no row, and retains inputs; covered by component tests feeding the error envelope. The no-half-save guarantee is the service-layer transaction in app/services/action_service.py, defended by S1 AC6's API-layer real-branch test (rollback leaves no action, owned or unowned)."
+}

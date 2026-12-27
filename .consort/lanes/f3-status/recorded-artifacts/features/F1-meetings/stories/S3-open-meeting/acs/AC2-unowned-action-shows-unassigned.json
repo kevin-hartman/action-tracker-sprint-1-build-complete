@@ -1,0 +1,19 @@
+{
+  "id": "AC2-unowned-action-shows-unassigned",
+  "given": "a meeting has an action with no owner",
+  "when": "a team lead opens that meeting",
+  "then": "that action's owner is shown as the text Unassigned",
+  "status": "passing",
+  "independence": {
+    "distinct_from_prior": true,
+    "rationale": "Null-owner rendering; can fail while owned actions render correctly."
+  },
+  "layer": "E2E",
+  "architectural_notes": "E2E presentation of a server-decided null: the service returns owner_name null for a null owner_id; ActionTable renders null owner_name as 'Unassigned' in action-owner. owner_id is nullable with no FK/index (NFR3); API test asserts owner_name null for the imported unowned row.",
+  "ui_seams": [
+    "action-row",
+    "action-owner"
+  ],
+  "api_contract_id": "EP3-get-meeting",
+  "e2e_exempt_reason": "no create path for action_items in this feature; covered by component tests on supplied rows + API test of EP3 against migrated history"
+}

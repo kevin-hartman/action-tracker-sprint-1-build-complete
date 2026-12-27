@@ -1,0 +1,31 @@
+{
+  "ordinal": 0,
+  "step": 0,
+  "label": "spec-author-breakdown",
+  "kind": "invoke-role",
+  "role": "spec-author",
+  "mode": "breakdown",
+  "action": {
+    "kind": "invoke-role",
+    "role": "spec-author",
+    "mode": "breakdown"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/features/F3-status/feature-spec.json",
+    ".consort/features/F3-status/feature-spec.md",
+    ".consort/features/F3-status/stories/S1-set-status-api/story.json",
+    ".consort/features/F3-status/stories/S1-set-status-api/story.md",
+    ".consort/features/F3-status/stories/S2-set-status-ui/story.json",
+    ".consort/features/F3-status/stories/S2-set-status-ui/story.md",
+    ".consort/turn-in-flight.json"
+  ],
+  "deleted": [],
+  "snapshotted": false,
+  "transcript": {
+    "role": "spec-author",
+    "model": "sonnet",
+    "toolCount": 2,
+    "finalTextChars": 168
+  }
+}

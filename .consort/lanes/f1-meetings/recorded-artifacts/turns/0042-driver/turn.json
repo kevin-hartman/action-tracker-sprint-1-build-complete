@@ -1,0 +1,32 @@
+{
+  "ordinal": 42,
+  "step": 0,
+  "label": "driver",
+  "kind": "invoke-role",
+  "role": "driver",
+  "story": "S2-list-meetings",
+  "action": {
+    "kind": "invoke-role",
+    "role": "driver",
+    "story": "S2-list-meetings"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/cycles/F1-meetings/S2-list-meetings/AC1-list-shows-imported-meetings/cycle-001.json",
+    ".consort/table-snapshots.jsonl",
+    ".consort/test-interactions.jsonl",
+    ".consort/test-run.jsonl",
+    "alembic/versions/20261227052045_load_meetings_history.py",
+    "app/routes/meetings.py",
+    "app/services/meeting_service.py",
+    "client/src/components/MeetingList.tsx"
+  ],
+  "deleted": [],
+  "snapshotted": false,
+  "transcript": {
+    "role": "driver",
+    "model": "opus",
+    "toolCount": 16,
+    "finalTextChars": 899
+  }
+}

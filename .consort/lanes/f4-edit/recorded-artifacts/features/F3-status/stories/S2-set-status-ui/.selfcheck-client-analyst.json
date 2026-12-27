@@ -1,0 +1,5 @@
+[
+{"id":"cli-1","description":"E2E journey on /meetings/:id in a real browser: seed an action via the add-action form (per-run crypto.randomUUID()-suffixed title), set its status-select to done then to open, see toast-success, reload, and the action-status still reads open","ac_id":"AC1-change-status-on-meeting-page","status":"pending","kind":"client","scenario_file":"client/tests/e2e/set-status.spec.ts"},
+{"id":"cli-2","description":"E2E journey on /meetings/:id using only the keyboard (Tab to the 'Status for <title>' status-select, ArrowDown to in progress, no pointer) on a seeded unique-titled item, the action-status reads in progress and persists after reload","ac_id":"AC2-keyboard-only","status":"pending","kind":"client","scenario_file":"client/tests/e2e/set-status-keyboard.spec.ts"},
+{"id":"cli-3","description":"E2E journey on /meetings/:id with seeded unique-titled items set via the UI to open, in progress and done, each row's action-status badge shows the visible text open, in progress or done","ac_id":"AC3-text-status-labels","status":"pending","kind":"client","scenario_file":"client/tests/e2e/set-status-labels.spec.ts"}
+]

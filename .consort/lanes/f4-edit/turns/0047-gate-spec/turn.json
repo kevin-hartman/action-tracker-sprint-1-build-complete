@@ -1,0 +1,16 @@
+{
+  "ordinal": 47,
+  "step": 0,
+  "label": "gate-spec",
+  "kind": "approve-gate",
+  "story": "S1-edit-item-details",
+  "action": {
+    "kind": "approve-gate",
+    "story": "S1-edit-item-details"
+  },
+  "produced": [
+    ".consort/features/F4-edit/pipeline.json"
+  ],
+  "deleted": [],
+  "snapshotted": false
+}

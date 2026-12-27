@@ -1,0 +1,11 @@
+{
+  "id": "AC5-reject-non-open-status",
+  "given": "a meeting exists and a person is on record",
+  "when": "a create request is sent directly to the API with any status other than 'open' \u2014 including the otherwise valid statuses 'in progress' and 'done', and an unknown value such as 'closed'",
+  "then": "the request is rejected with a validation error naming the status field and no item is saved; only 'open' (or an omitted status, which defaults to open) is accepted on create",
+  "status": "draft",
+  "independence": {
+    "distinct_from_prior": true,
+    "rationale": "Status-on-create check (only 'open' allowed, per OD2) is a separate field rule not exercised by owner or due-date rejection."
+  }
+}

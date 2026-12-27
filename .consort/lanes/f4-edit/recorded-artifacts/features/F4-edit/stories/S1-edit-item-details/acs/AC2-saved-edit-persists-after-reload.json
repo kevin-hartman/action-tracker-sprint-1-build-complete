@@ -1,0 +1,28 @@
+{
+  "id": "AC2-saved-edit-persists-after-reload",
+  "given": "an action item open in the edit form on the meeting page",
+  "when": "the participant changes its details, saves, and then reloads the page",
+  "then": "the meeting page shows the item with the changed details, both immediately after saving and after the reload",
+  "status": "passing",
+  "independence": {
+    "distinct_from_prior": true,
+    "rationale": "Covers the save round-trip and persistence; AC1 only opens a pre-filled form and stays green without any save."
+  },
+  "layer": "E2E",
+  "ui_seams": [
+    "edit-action-form",
+    "edit-title-input",
+    "edit-owner-select",
+    "edit-due-input",
+    "edit-status-select",
+    "edit-action-save",
+    "toast-success",
+    "action-row",
+    "action-title",
+    "action-owner",
+    "action-due",
+    "action-status"
+  ],
+  "api_contract_id": "EP1-edit-action",
+  "architectural_notes": "E2E client<->server round-trip: edit-action-save calls PUT /api/actions/{id} via client/src/api; app/routes delegates to ActionService.edit (app/services, single validation reusing F2/F3 validators, owns the transaction) -> action repository single UPDATE (PI1-edit-update-atomic). The row updates from the server response then re-reads after reload, so a Playwright e2e against the paired branch verifies the real wire contract; failure path (form-error/toast-error, inputs retained) is owned by the same service transaction (NFR11)."
+}

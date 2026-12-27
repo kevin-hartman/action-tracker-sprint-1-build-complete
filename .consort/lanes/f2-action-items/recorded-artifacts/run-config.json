@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "started_at": "2026-12-27T07:41:51.673Z",
+  "bound": "deploy",
+  "gates": "proxy",
+  "ui_track": true,
+  "build_session_scope": "story",
+  "review_effort": "low",
+  "loop_granularity": "story",
+  "deploy_target": "local",
+  "models": {
+    "spec-author": "opus",
+    "architect-reviewer": "opus",
+    "dba": "opus",
+    "test-strategist": "sonnet",
+    "ux-designer": "sonnet",
+    "navigator": "sonnet",
+    "driver": "sonnet",
+    "product-owner": "opus"
+  },
+  "batch_cap": 3
+}

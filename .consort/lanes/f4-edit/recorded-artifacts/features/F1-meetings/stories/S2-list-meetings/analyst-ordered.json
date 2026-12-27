@@ -1,0 +1,107 @@
+{
+  "items": [
+    {
+      "id": "T27",
+      "description": "After alembic upgrade head on the paired branch, the imported history meetings exist in the meetings table with their original titles and dates unchanged",
+      "ac_id": "AC1-list-shows-imported-meetings",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR2-history-loaded-by-migration"
+    },
+    {
+      "id": "T28",
+      "description": "After alembic upgrade head on the paired branch, GET /api/meetings returns every imported history meeting",
+      "ac_id": "AC1-list-shows-imported-meetings",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR2-history-loaded-by-migration"
+    },
+    {
+      "id": "T29",
+      "description": "GET /api/meetings against the paired branch responds in under 500 ms",
+      "ac_id": "AC1-list-shows-imported-meetings",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR6-performance"
+    },
+    {
+      "id": "T30",
+      "description": "With the imported history loaded, GET /api/meetings returns all meetings unpaginated in under 500 ms",
+      "ac_id": "AC1-list-shows-imported-meetings",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR7-scalability"
+    },
+    {
+      "id": "T32",
+      "description": "No database connection string or credential is hard-coded in any module under app/",
+      "ac_id": "AC1-list-shows-imported-meetings",
+      "status": "pending",
+      "kind": "fitness"
+    },
+    {
+      "id": "T37",
+      "description": "When the database cannot be reached, GET /api/meetings returns a 5xx with a clear {error} message and no list body",
+      "ac_id": "AC2-list-unavailable-shows-error",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR12-list-failure-clear-error"
+    },
+    {
+      "id": "T38",
+      "description": "When the meetings list read fails, the error is logged to the console by the server",
+      "ac_id": "AC2-list-unavailable-shows-error",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR9-observability"
+    },
+    {
+      "id": "T33",
+      "description": "MeetingsPage rendered alone against the real API shows a meeting-row with a meeting-link containing the title text for a meeting created with a per-run-unique title (client/tests/components/MeetingsPage.test.tsx)",
+      "ac_id": "AC1-list-shows-imported-meetings",
+      "status": "pending",
+      "kind": "component",
+      "scenario_file": "client/tests/components/MeetingsPage.test.tsx"
+    },
+    {
+      "id": "T34",
+      "description": "MeetingsPage rendered alone against the real API shows the date text on the meeting-row of a meeting created with a per-run-unique title (client/tests/components/MeetingsPage.test.tsx)",
+      "ac_id": "AC1-list-shows-imported-meetings",
+      "status": "pending",
+      "kind": "component",
+      "scenario_file": "client/tests/components/MeetingsPage.test.tsx"
+    },
+    {
+      "id": "T39",
+      "description": "MeetingsPage pointed at an unreachable real API origin renders the error-banner with role=alert (client/tests/components/MeetingsPage.test.tsx)",
+      "ac_id": "AC2-list-unavailable-shows-error",
+      "status": "pending",
+      "kind": "component",
+      "scenario_file": "client/tests/components/MeetingsPage.test.tsx"
+    },
+    {
+      "id": "T40",
+      "description": "MeetingsPage pointed at an unreachable real API origin renders no meeting-list and no meeting-row (client/tests/components/MeetingsPage.test.tsx)",
+      "ac_id": "AC2-list-unavailable-shows-error",
+      "status": "pending",
+      "kind": "component",
+      "scenario_file": "client/tests/components/MeetingsPage.test.tsx"
+    },
+    {
+      "id": "T35",
+      "description": "Playwright e2e at client/tests/e2e/list-meetings.spec.ts seeds a meeting through the served app POST /api/meetings with a crypto.randomUUID()-suffixed title, then navigates route `/` and sees a meeting-row inside meeting-list showing that exact title and a date as text",
+      "ac_id": "AC1-list-shows-imported-meetings",
+      "status": "pending",
+      "kind": "client",
+      "scenario_file": "client/tests/e2e/list-meetings.spec.ts"
+    },
+    {
+      "id": "T36",
+      "description": "Playwright e2e at client/tests/e2e/list-meetings.spec.ts creates a meeting through the create-meeting-form at route `/` with a crypto.randomUUID()-suffixed title (same key in fill and locator) and then sees a meeting-row with that title and its date as text in meeting-list after reload",
+      "ac_id": "AC1-list-shows-imported-meetings",
+      "status": "pending",
+      "kind": "client",
+      "scenario_file": "client/tests/e2e/list-meetings.spec.ts"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "AC5-meeting-without-actions-shows-empty-state",
+  "given": "a meeting exists with no actions, such as one just created",
+  "when": "a team lead opens that meeting",
+  "then": "the meeting page shows its title and date and a message saying it has no actions yet",
+  "status": "passing",
+  "independence": {
+    "distinct_from_prior": true,
+    "rationale": "Empty-state rendering for meetings with zero actions."
+  },
+  "layer": "E2E",
+  "architectural_notes": "E2E owning its state: create a meeting via EP1, open it via meeting-link; EP3 returns actions: [] and the client renders heading, date and actions-empty instead of action-table. Repository returns an empty action list (no error); verified by Playwright against the live API on the paired branch.",
+  "ui_seams": [
+    "meeting-heading",
+    "meeting-date",
+    "actions-empty"
+  ],
+  "api_contract_id": "EP3-get-meeting"
+}

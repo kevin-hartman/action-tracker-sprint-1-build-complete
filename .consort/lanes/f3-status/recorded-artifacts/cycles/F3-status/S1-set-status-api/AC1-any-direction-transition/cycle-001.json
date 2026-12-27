@@ -1,0 +1,29 @@
+{
+  "cycle_id": "cycle-001",
+  "feature_id": "F3-status",
+  "story_id": "S1-set-status-api",
+  "ac_id": "AC1-any-direction-transition",
+  "test_id": "T1",
+  "test_description": "PATCH /api/actions/{id} with status open on a done action item (seeded with a per-run uuid4 title) returns 200 with status open",
+  "experiment_slug": "exp1",
+  "branch_id": "experiment-s1-set-status-api-exp1",
+  "red_at": "2026-12-27T07:57:42.465Z",
+  "layer": "API",
+  "test_ids": [
+    "T1",
+    "T3",
+    "T4",
+    "T9",
+    "T10",
+    "T11",
+    "T16",
+    "T17",
+    "T22",
+    "T23",
+    "T24",
+    "T25"
+  ],
+  "chunk": "API-1",
+  "green_at": "2026-12-27T08:01:01.899Z",
+  "navigator_verdict": "passed"
+}

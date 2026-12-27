@@ -1,0 +1,28 @@
+{
+  "id": "AC2-submit-shows-open-item-in-list",
+  "given": "the organizer is on a meeting's page with the add-action-item form",
+  "when": "they enter a title, pick an owner from the dropdown, enter a due date (a past date is allowed) and submit",
+  "then": "the new item appears in that meeting's action item list showing its title, the chosen owner's name, the entered due date and status open, and it is still listed after the page is reloaded",
+  "status": "passing",
+  "independence": {
+    "distinct_from_prior": true,
+    "rationale": "Covers the successful browser submit round-trip and list display; AC1 only covers what the form offers before any submit."
+  },
+  "layer": "E2E",
+  "ui_seams": [
+    "add-action-form",
+    "action-title-input",
+    "action-owner-select",
+    "action-due-input",
+    "add-action-submit",
+    "toast-success",
+    "action-table",
+    "action-row",
+    "action-title",
+    "action-owner",
+    "action-due",
+    "action-status"
+  ],
+  "api_contract_id": "EP1-create-action-item",
+  "architectural_notes": "E2E round-trip: the client POSTs {title, owner_id, due_date} (never status, per OD2) to EP1 via client/src/api, then refreshes the meeting's action list and renders the new action-row (title, owner name, due, status open), surviving reload. Validation/default-open/transaction live in app/services/action_service.py behind app/routes; persistence via app/repositories only. The e2e creates its meeting through the app's POST /api/meetings and picks an owner from the options GET /api/people actually returns (no out-of-band seeding); it fails clearly if no current person exists rather than inserting one."
+}

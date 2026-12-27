@@ -1,0 +1,14 @@
+{
+  "id": "AC2-rejects-invalid-status",
+  "given": "an existing action item with saved status open",
+  "when": "a status update with a value other than open, in progress or done is submitted via the API",
+  "then": "the request is rejected with a clear validation message naming the allowed values, and the item's saved status remains open",
+  "status": "passing",
+  "independence": {
+    "distinct_from_prior": true,
+    "rationale": "Covers the rejection path for invalid values; AC1 only covers valid transitions succeeding."
+  },
+  "layer": "API",
+  "architectural_notes": "API: validation is owned once by ActionService using the shared allowed-status set; any other value raises a ValidationError the boundary maps to 422 errors.status naming open, in progress, done, before any repository write. The inherited ck_action_items_status CHECK is the DB backstop and the transaction rolls back, so the saved status stays open (NFR1, PI1).",
+  "api_contract_id": "EP1-set-action-status"
+}

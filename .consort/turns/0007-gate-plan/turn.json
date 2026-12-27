@@ -1,0 +1,15 @@
+{
+  "ordinal": 7,
+  "step": 0,
+  "label": "gate-plan",
+  "kind": "approve-plan-gate",
+  "action": {
+    "kind": "approve-plan-gate"
+  },
+  "produced": [
+    ".consort/sprints/sprint-1/backlog.json",
+    ".consort/sprints/sprint-1/gates.json"
+  ],
+  "deleted": [],
+  "snapshotted": false
+}

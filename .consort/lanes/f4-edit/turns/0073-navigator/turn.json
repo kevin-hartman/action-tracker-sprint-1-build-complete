@@ -1,0 +1,37 @@
+{
+  "ordinal": 73,
+  "step": 0,
+  "label": "navigator",
+  "kind": "invoke-role",
+  "role": "navigator",
+  "story": "S3-reject-invalid-edit",
+  "action": {
+    "kind": "invoke-role",
+    "role": "navigator",
+    "story": "S3-reject-invalid-edit"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/cycles/F4-edit/S3-reject-invalid-edit/AC1-invalid-due-date-field-message/cycle-001.json",
+    ".consort/deploy/serve-registry.json",
+    ".consort/experiments/F4-edit/S3-reject-invalid-edit/exp1/outcomes.json",
+    ".consort/features/F4-edit/stories/S3-reject-invalid-edit/acs/AC1-invalid-due-date-field-message.json",
+    ".consort/features/F4-edit/stories/S3-reject-invalid-edit/acs/AC3-failed-save-shows-error-nothing-half-saved.json",
+    ".consort/features/F4-edit/stories/S3-reject-invalid-edit/test-list-per-story.json",
+    ".consort/features/F4-edit/test-list.json",
+    ".consort/features/F4-edit/test-list.md",
+    ".consort/table-snapshots.jsonl",
+    ".consort/test-interactions.jsonl",
+    ".consort/test-run.jsonl"
+  ],
+  "deleted": [
+    ".consort/deploy/local.pid"
+  ],
+  "snapshotted": false,
+  "transcript": {
+    "role": "navigator",
+    "model": "sonnet",
+    "toolCount": 2,
+    "finalTextChars": 583
+  }
+}

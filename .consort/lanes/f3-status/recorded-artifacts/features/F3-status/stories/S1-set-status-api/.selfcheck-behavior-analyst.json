@@ -1,0 +1,15 @@
+[
+{"id":"bhv-1","description":"PATCH /api/actions/{id} with status open on a done action item (seeded with a per-run uuid4 title) returns 200 with status open","ac_id":"AC1-any-direction-transition","status":"pending","kind":"behavior"},
+{"id":"bhv-2","description":"After PATCHing a done action item to open, GET /api/meetings/{id} lists that action with status open","ac_id":"AC1-any-direction-transition","status":"pending","kind":"behavior"},
+{"id":"bhv-3","description":"PATCH with status in progress on an open action item returns 200 with status in progress","ac_id":"AC1-any-direction-transition","status":"pending","kind":"behavior"},
+{"id":"bhv-4","description":"PATCH with status done on an in progress action item returns 200 with status done and read-back via GET /api/meetings/{id} shows done","ac_id":"AC1-any-direction-transition","status":"pending","kind":"behavior"},
+{"id":"bhv-5","description":"PATCH with status done on a done action item (same status) returns 200 with status done","ac_id":"AC1-any-direction-transition","status":"pending","kind":"behavior"},
+{"id":"bhv-6","description":"PATCH with an invalid status value (e.g. blocked) on an open action item returns 422 with errors.status naming open, in progress and done","ac_id":"AC2-rejects-invalid-status","status":"pending","kind":"behavior"},
+{"id":"bhv-7","description":"After a rejected invalid-status PATCH, reading the item back via GET /api/meetings/{id} still shows status open","ac_id":"AC2-rejects-invalid-status","status":"pending","kind":"behavior"},
+{"id":"bhv-8","description":"PATCH with the status field omitted returns 422 with errors.status naming the allowed values","ac_id":"AC2-rejects-invalid-status","status":"pending","kind":"behavior"},
+{"id":"bhv-9","description":"PATCH with an empty-string status returns 422 with errors.status and the saved status is unchanged","ac_id":"AC2-rejects-invalid-status","status":"pending","kind":"behavior"},
+{"id":"bhv-10","description":"PATCH status on an imported action item with no owner and no due date returns 200 with the new status","ac_id":"AC3-preserves-owner-and-due","status":"pending","kind":"behavior"},
+{"id":"bhv-11","description":"After a status change on an imported unowned undated item, the response and GET /api/meetings/{id} show owner_id, owner_name and due_date still null","ac_id":"AC3-preserves-owner-and-due","status":"pending","kind":"behavior"},
+{"id":"bhv-12","description":"After a status change, the item's title and meeting_id are unchanged on read-back","ac_id":"AC3-preserves-owner-and-due","status":"pending","kind":"behavior"},
+{"id":"bhv-13","description":"PATCH carrying extra fields (owner_id, due_date) alongside status changes only status and leaves owner and due date null","ac_id":"AC3-preserves-owner-and-due","status":"pending","kind":"behavior"}
+]

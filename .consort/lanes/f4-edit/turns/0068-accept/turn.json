@@ -1,0 +1,16 @@
+{
+  "ordinal": 68,
+  "step": 0,
+  "label": "accept",
+  "kind": "accept",
+  "story": "S2-reassign-owner",
+  "action": {
+    "kind": "accept",
+    "story": "S2-reassign-owner"
+  },
+  "produced": [
+    ".consort/features/F4-edit/pipeline.json"
+  ],
+  "deleted": [],
+  "snapshotted": false
+}

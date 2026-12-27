@@ -1,0 +1,43 @@
+{
+  "ordinal": 79,
+  "step": 0,
+  "label": "navigator-review",
+  "kind": "invoke-role",
+  "role": "navigator",
+  "mode": "review",
+  "story": "S3-reject-invalid-edit",
+  "action": {
+    "kind": "invoke-role",
+    "role": "navigator",
+    "story": "S3-reject-invalid-edit",
+    "buildMode": "review"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/cycles/F4-edit/S3-reject-invalid-edit/AC2-invalid-owner-field-message/cycle-001.json",
+    ".consort/cycles/F4-edit/S3-reject-invalid-edit/AC2-invalid-owner-field-message/superseded-tests.json",
+    ".consort/cycles/F4-edit/S3-reject-invalid-edit/review-verdict.json",
+    ".consort/deploy/serve-registry.json",
+    ".consort/experiments/F4-edit/S3-reject-invalid-edit/exp1/outcomes.json",
+    ".consort/features/F4-edit/stories/S3-reject-invalid-edit/acs/AC2-invalid-owner-field-message.json",
+    ".consort/features/F4-edit/stories/S3-reject-invalid-edit/test-list-per-story.json",
+    ".consort/features/F4-edit/test-list.json",
+    ".consort/features/F4-edit/test-list.md",
+    ".consort/table-snapshots.jsonl",
+    ".consort/test-interactions.jsonl",
+    ".consort/test-run.jsonl",
+    ".consort/turn-in-flight.json",
+    "client/playwright-report/index.html",
+    "client/test-results/.last-run.json"
+  ],
+  "deleted": [
+    ".consort/cycles/F4-edit/S3-reject-invalid-edit/AC2-invalid-owner-field-message/green-failure.json"
+  ],
+  "snapshotted": false,
+  "transcript": {
+    "role": "navigator",
+    "model": "sonnet",
+    "toolCount": 1,
+    "finalTextChars": 145
+  }
+}

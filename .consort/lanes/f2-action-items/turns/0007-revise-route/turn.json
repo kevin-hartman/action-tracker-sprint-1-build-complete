@@ -1,0 +1,29 @@
+{
+  "ordinal": 7,
+  "step": 0,
+  "label": "revise-route",
+  "kind": "revise-route",
+  "role": "test-strategist",
+  "story": "S1-create-action-item",
+  "action": {
+    "kind": "revise-route",
+    "story": "S1-create-action-item",
+    "role": "test-strategist",
+    "gate": "test_list",
+    "reason": "blocking smell \"reflect-testlist-defect\": reflection gate: Product-tier NFR3-history-untouched has no nfr_id-tagged fitness test in the list (imported action_items rows incl. null-owner/null-due-date/departed-owner unchanged after upgrade head; F2 adds no rewriting migration). Add one, anchored to AC1.; Product-tier NFR4-owner-column-unconstrained has no nfr_id-tagged fitness test (action_items.owner_id still has no FK and no index after F2, inspected via sa.inspect on the migrated branch). Add one, anchored to AC3 (owner validation lives in the service, not the DB).",
+    "source": "smell:reflect-testlist-defect"
+  },
+  "produced": [
+    ".consort/features/F2-action-items/.handback/test-strategist.S1-create-action-item.md",
+    ".consort/features/F2-action-items/pipeline.json",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/test-list-patch.json",
+    ".consort/features/F2-action-items/test-list.json",
+    ".consort/smells.json"
+  ],
+  "deleted": [
+    ".consort/features/F2-action-items/stories/S1-create-action-item/reflect-verdict.json",
+    ".consort/features/F2-action-items/stories/S1-create-action-item/test-list-per-story.json",
+    ".consort/turn-in-flight.json"
+  ],
+  "snapshotted": false
+}

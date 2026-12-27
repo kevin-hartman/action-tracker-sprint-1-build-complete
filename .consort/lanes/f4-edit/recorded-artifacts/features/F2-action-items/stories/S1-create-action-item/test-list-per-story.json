@@ -1,0 +1,263 @@
+{
+  "feature_id": "F2-action-items",
+  "story_id": "S1-create-action-item",
+  "ordered_for": "design-momentum",
+  "items": [
+    {
+      "id": "T27",
+      "description": "POST /api/meetings/{id}/actions with a non-blank title, a current person as owner, a valid due date and no status returns 201 with that title, owner_id, owner_name, due_date and status 'open'",
+      "ac_id": "AC1-create-open-item",
+      "status": "green",
+      "kind": "behavior",
+      "scenario_file": "tests/features/S1-create-action-item.feature"
+    },
+    {
+      "id": "T28",
+      "description": "After a valid create, the meeting's actions contain exactly one item for that request, owned by the given person",
+      "ac_id": "AC1-create-open-item",
+      "status": "green",
+      "kind": "behavior",
+      "scenario_file": "tests/features/S1-create-action-item.feature"
+    },
+    {
+      "id": "T29",
+      "description": "POST with status explicitly 'open' returns 201 with status 'open'",
+      "ac_id": "AC1-create-open-item",
+      "status": "green",
+      "kind": "behavior",
+      "scenario_file": "tests/features/S1-create-action-item.feature"
+    },
+    {
+      "id": "T30",
+      "description": "A valid POST /api/meetings/{id}/actions persists exactly one action_items row on the paired branch whose owner_id is the given person and status is 'open'",
+      "ac_id": "AC1-create-open-item",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR1-action-write-validation"
+    },
+    {
+      "id": "T31",
+      "description": "After upgrade head on the paired branch, the imported action_items rows including null-owner, null-due-date and departed-owner rows are still present with unchanged values",
+      "ac_id": "AC1-create-open-item",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR3-history-untouched"
+    },
+    {
+      "id": "T32",
+      "description": "F2 adds no alembic migration that updates or deletes existing action_items rows",
+      "ac_id": "AC1-create-open-item",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR3-history-untouched"
+    },
+    {
+      "id": "T33",
+      "description": "On the migrated branch, action_items.owner_id has no foreign key constraint after F2",
+      "ac_id": "AC1-create-open-item",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR4-owner-column-unconstrained"
+    },
+    {
+      "id": "T34",
+      "description": "On the migrated branch, action_items.owner_id has no index after F2",
+      "ac_id": "AC1-create-open-item",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR4-owner-column-unconstrained"
+    },
+    {
+      "id": "T36",
+      "description": "POST /api/meetings/{id}/actions against the paired branch responds in under 500 ms",
+      "ac_id": "AC1-create-open-item",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR7-performance"
+    },
+    {
+      "id": "T37",
+      "description": "POST with a due date earlier than today returns 201 and the item is returned and retrievable with that past due date unchanged",
+      "ac_id": "AC2-past-due-date-accepted",
+      "status": "green",
+      "kind": "behavior",
+      "scenario_file": "tests/features/S1-create-action-item.feature"
+    },
+    {
+      "id": "T38",
+      "description": "A POST with a past due_date returns 201 and the action_items row on the paired branch holds that past date",
+      "ac_id": "AC2-past-due-date-accepted",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR1-action-write-validation"
+    },
+    {
+      "id": "T39",
+      "description": "POST with owner_id missing returns 422 with errors.owner_id and no action item is saved",
+      "ac_id": "AC3-reject-bad-owner",
+      "status": "green",
+      "kind": "behavior",
+      "scenario_file": "tests/features/S1-create-action-item.feature"
+    },
+    {
+      "id": "T40",
+      "description": "POST with an owner_id that matches no person returns 422 with errors.owner_id and no action item is saved",
+      "ac_id": "AC3-reject-bad-owner",
+      "status": "green",
+      "kind": "behavior",
+      "scenario_file": "tests/features/S1-create-action-item.feature"
+    },
+    {
+      "id": "T41",
+      "description": "POST with a departed person (left_at set) as owner returns 422 with errors.owner_id and no action item is saved",
+      "ac_id": "AC3-reject-bad-owner",
+      "status": "green",
+      "kind": "behavior",
+      "scenario_file": "tests/features/S1-create-action-item.feature"
+    },
+    {
+      "id": "T42",
+      "description": "A POST with missing owner_id or an owner_id with no current people row returns 422 with errors.owner_id, the repository write is never reached, and no action_items row is inserted",
+      "ac_id": "AC3-reject-bad-owner",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR1-action-write-validation"
+    },
+    {
+      "id": "T43",
+      "description": "POST with due_date missing returns 422 with errors.due_date and no action item is saved",
+      "ac_id": "AC4-reject-bad-due-date",
+      "status": "green",
+      "kind": "behavior",
+      "scenario_file": "tests/features/S1-create-action-item.feature"
+    },
+    {
+      "id": "T44",
+      "description": "POST with a due_date not in YYYY-MM-DD form returns 422 with errors.due_date and no action item is saved",
+      "ac_id": "AC4-reject-bad-due-date",
+      "status": "green",
+      "kind": "behavior",
+      "scenario_file": "tests/features/S1-create-action-item.feature"
+    },
+    {
+      "id": "T45",
+      "description": "POST with an impossible calendar date 2026-02-30 returns 422 with errors.due_date and no action item is saved",
+      "ac_id": "AC4-reject-bad-due-date",
+      "status": "green",
+      "kind": "behavior",
+      "scenario_file": "tests/features/S1-create-action-item.feature"
+    },
+    {
+      "id": "T46",
+      "description": "A POST with missing, non-ISO or impossible due_date returns 422 with errors.due_date, the repository write is never reached, and no action_items row is inserted",
+      "ac_id": "AC4-reject-bad-due-date",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR1-action-write-validation"
+    },
+    {
+      "id": "T47",
+      "description": "POST with a status other than 'open' returns 422 with errors.status and no action item is saved",
+      "ac_id": "AC5-reject-invalid-status",
+      "status": "green",
+      "kind": "behavior",
+      "scenario_file": "tests/features/S1-create-action-item.feature"
+    },
+    {
+      "id": "T48",
+      "description": "A POST with a status other than 'open' returns 422 with errors.status, the repository write is never reached, and no action_items row is inserted",
+      "ac_id": "AC5-reject-invalid-status",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR1-action-write-validation"
+    },
+    {
+      "id": "T49",
+      "description": "When the save fails after validation, POST returns a clear error response and no action item exists for the request",
+      "ac_id": "AC6-failed-save-atomic",
+      "status": "green",
+      "kind": "behavior",
+      "scenario_file": "tests/features/S1-create-action-item.feature"
+    },
+    {
+      "id": "T50",
+      "description": "When the owner is removed before the save completes, POST returns an error and no action item exists for the request, none without an owner",
+      "ac_id": "AC6-failed-save-atomic",
+      "status": "green",
+      "kind": "behavior",
+      "scenario_file": "tests/features/S1-create-action-item.feature"
+    },
+    {
+      "id": "T51",
+      "description": "When the owner's people row is removed before the save completes, POST returns a clear {error} and no action_items row exists for the request, none with a NULL owner_id",
+      "ac_id": "AC6-failed-save-atomic",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR2-atomic-action-save"
+    },
+    {
+      "id": "T52",
+      "description": "When the INSERT or commit raises during the create transaction, POST returns a clear {error} and no action_items row exists for the request",
+      "ac_id": "AC6-failed-save-atomic",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR2-atomic-action-save"
+    },
+    {
+      "id": "T53",
+      "description": "When the owner's people row is deleted after validation but before the locked owner re-check, the create transaction rolls back and the real branch holds no action_items row for that request",
+      "ac_id": "AC6-failed-save-atomic",
+      "status": "green",
+      "kind": "fitness",
+      "invariant_id": "PI1-action-create-atomic"
+    },
+    {
+      "id": "T54",
+      "description": "A failed POST /api/meetings/{id}/actions logs the error to the console via plain logging",
+      "ac_id": "AC6-failed-save-atomic",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR10-observability"
+    },
+    {
+      "id": "T55",
+      "description": "GET /api/health still returns 200 after a failed POST /api/meetings/{id}/actions",
+      "ac_id": "AC6-failed-save-atomic",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR10-observability"
+    },
+    {
+      "id": "T56",
+      "description": "POST with title missing returns 422 with errors.title and no action item is saved",
+      "ac_id": "AC7-reject-missing-title",
+      "status": "green",
+      "kind": "behavior",
+      "scenario_file": "tests/features/S1-create-action-item.feature"
+    },
+    {
+      "id": "T57",
+      "description": "POST with an empty title returns 422 with errors.title and no action item is saved",
+      "ac_id": "AC7-reject-missing-title",
+      "status": "green",
+      "kind": "behavior",
+      "scenario_file": "tests/features/S1-create-action-item.feature"
+    },
+    {
+      "id": "T58",
+      "description": "POST with a whitespace-only title returns 422 with errors.title and no action item is saved",
+      "ac_id": "AC7-reject-missing-title",
+      "status": "green",
+      "kind": "behavior",
+      "scenario_file": "tests/features/S1-create-action-item.feature"
+    },
+    {
+      "id": "T59",
+      "description": "A POST with a missing, empty or whitespace-only title returns 422 with errors.title, the repository write is never reached, and no action_items row is inserted",
+      "ac_id": "AC7-reject-missing-title",
+      "status": "green",
+      "kind": "fitness",
+      "nfr_id": "NFR1-action-write-validation"
+    }
+  ]
+}

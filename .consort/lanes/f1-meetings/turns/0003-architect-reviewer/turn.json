@@ -1,0 +1,32 @@
+{
+  "ordinal": 3,
+  "step": 0,
+  "label": "architect-reviewer",
+  "kind": "invoke-role",
+  "role": "architect-reviewer",
+  "story": "S1-create-meeting",
+  "action": {
+    "kind": "invoke-role",
+    "role": "architect-reviewer",
+    "story": "S1-create-meeting"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/features/F1-meetings/architecture.json",
+    ".consort/features/F1-meetings/architecture.md",
+    ".consort/features/F1-meetings/stories/S1-create-meeting/acs/AC1-create-meeting-succeeds.json",
+    ".consort/features/F1-meetings/stories/S1-create-meeting/acs/AC2-missing-title-rejected.json",
+    ".consort/features/F1-meetings/stories/S1-create-meeting/acs/AC3-missing-or-invalid-date-rejected.json",
+    ".consort/features/F1-meetings/stories/S1-create-meeting/acs/AC4-save-failure-shows-error-nothing-saved.json",
+    ".consort/features/F1-meetings/stories/S1-create-meeting/ia-coverage.json",
+    ".consort/turn-in-flight.json"
+  ],
+  "deleted": [],
+  "snapshotted": false,
+  "transcript": {
+    "role": "architect-reviewer",
+    "model": "opus",
+    "toolCount": 7,
+    "finalTextChars": 1830
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "established_by": "F1-meetings",
+  "established_at": "2026-12-27T05:01:57.812Z",
+  "ac_layers": [
+    "E2E",
+    "API"
+  ],
+  "nfr_posture": [
+    {
+      "category": "data-integrity",
+      "requirement": "The API validates every meeting write in ONE validation module in the service layer (not ad hoc in routes); a missing/blank title or missing/invalid date is rejected with a field-named message and nothing is saved. (Action-item clauses of R1 belong to F2+.)"
+    },
+    {
+      "category": "data-integrity",
+      "requirement": "The fictional history (meetings, people, action items incl. imperfect rows) is loaded by an Alembic data migration so it reaches prod, staging and every forked branch; no migration rewrites or drops those rows. Owned by the story that first reads history (S2); S1 only creates the meetings schema."
+    },
+    {
+      "category": "data-integrity",
+      "requirement": "The action_items.owner column has no index and no foreign key until F7, so departed-owner ids stay valid. N/A to S1 (no action_items table touched)."
+    },
+    {
+      "category": "testing",
+      "requirement": "All acceptance/integration tests run against the paired Lakebase branch with migrations applied; no mocked/stubbed/in-memory database."
+    },
+    {
+      "category": "layering",
+      "requirement": "Boundary -> service -> repository -> models per layers[].may_import; only repositories touch the session; client talks to the backend only via the JSON API."
+    },
+    {
+      "category": "performance",
+      "requirement": "Create/list/open meeting API calls complete in under ~500 ms for a single local user with a few hundred items."
+    },
+    {
+      "category": "scalability",
+      "requirement": "Sized for a few dozen meetings, a few hundred items, one local user; no pagination, caching or concurrency work (out of bounds)."
+    },
+    {
+      "category": "config-in-env",
+      "requirement": "DB credentials and config only in .env via the scaffold; nothing secret committed; connection defaults unchanged."
+    },
+    {
+      "category": "observability",
+      "requirement": "Server logs each request and any error to the console (plain logging; no metrics/tracing/structured logging) and exposes the health-check endpoint."
+    },
+    {
+      "category": "operability",
+      "requirement": "Runs with ./scripts/run-dev.sh; config only in .env; migrations (incl. history load) run automatically; README explains running."
+    },
+    {
+      "category": "resilience",
+      "requirement": "A meeting save is one transaction in the service layer; on commit failure or DB unreachable it rolls back, returns a clear error envelope, and the UI shows it with inputs retained. No retries (out of bounds). Action-item owner clause belongs to F2."
+    }
+  ],
+  "invariant_patterns": [
+    {
+      "type": "not_null",
+      "brief": "meetings.title is NOT NULL: inserting a meeting row with a NULL title is rejected by the database."
+    },
+    {
+      "type": "check",
+      "brief": "A CHECK constraint (length(trim(title)) > 0) rejects an empty or whitespace-only meetings.title at the database, mirroring the API rule."
+    },
+    {
+      "type": "transactional",
+      "brief": "Creating a meeting is a single transaction on meetings: if the INSERT/commit fails, the transaction rolls back and no meetings row (partial or complete) is persisted."
+    },
+    {
+      "type": "migration_reversible",
+      "brief": "Initial create_table: after downgrade to this migration's down_revision then upgrade head, the meetings table with its columns, NOT NULL and CHECK constraints is present again (schema recreated; no data-survival claim)."
+    }
+  ]
+}

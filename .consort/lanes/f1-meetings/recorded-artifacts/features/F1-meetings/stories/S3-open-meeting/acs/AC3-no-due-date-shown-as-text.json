@@ -1,0 +1,19 @@
+{
+  "id": "AC3-no-due-date-shown-as-text",
+  "given": "a meeting has an action with no due date",
+  "when": "a team lead opens that meeting",
+  "then": "that action's due date shows the text No due date rather than a blank cell",
+  "status": "passing",
+  "independence": {
+    "distinct_from_prior": true,
+    "rationale": "Null-due-date rendering, independent of owner handling."
+  },
+  "layer": "E2E",
+  "architectural_notes": "E2E presentation: action_items.due_date is nullable; EP3 returns due_date null and ActionTable renders 'No due date' in action-due instead of a blank. API test asserts due_date null for the imported undated row on the paired branch.",
+  "ui_seams": [
+    "action-row",
+    "action-due"
+  ],
+  "api_contract_id": "EP3-get-meeting",
+  "e2e_exempt_reason": "no create path for action_items in this feature; covered by component tests on supplied rows + API test of EP3 against migrated history"
+}

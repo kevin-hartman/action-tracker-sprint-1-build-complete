@@ -1,0 +1,47 @@
+{
+  "ordinal": 54,
+  "step": 0,
+  "label": "navigator-review",
+  "kind": "invoke-role",
+  "role": "navigator",
+  "mode": "review",
+  "story": "S3-open-meeting",
+  "action": {
+    "kind": "invoke-role",
+    "role": "navigator",
+    "story": "S3-open-meeting",
+    "buildMode": "review"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/cycles/F1-meetings/S3-open-meeting/AC1-open-meeting-shows-actions/cycle-001.json",
+    ".consort/cycles/F1-meetings/S3-open-meeting/AC1-open-meeting-shows-actions/superseded-tests.json",
+    ".consort/cycles/F1-meetings/S3-open-meeting/review-verdict.json",
+    ".consort/deploy/serve-registry.json",
+    ".consort/experiments/F1-meetings/S3-open-meeting/exp1/outcomes.json",
+    ".consort/features/F1-meetings/stories/S3-open-meeting/acs/AC1-open-meeting-shows-actions.json",
+    ".consort/features/F1-meetings/stories/S3-open-meeting/acs/AC2-unowned-action-shows-unassigned.json",
+    ".consort/features/F1-meetings/stories/S3-open-meeting/acs/AC3-no-due-date-shown-as-text.json",
+    ".consort/features/F1-meetings/stories/S3-open-meeting/acs/AC4-departed-owner-shows-unassigned.json",
+    ".consort/features/F1-meetings/stories/S3-open-meeting/acs/AC5-meeting-without-actions-shows-empty-state.json",
+    ".consort/features/F1-meetings/stories/S3-open-meeting/acs/AC6-open-meeting-unavailable-shows-error.json",
+    ".consort/features/F1-meetings/stories/S3-open-meeting/test-list-per-story.json",
+    ".consort/features/F1-meetings/test-list.json",
+    ".consort/features/F1-meetings/test-list.md",
+    ".consort/table-snapshots.jsonl",
+    ".consort/test-interactions.jsonl",
+    ".consort/test-run.jsonl",
+    ".consort/turn-in-flight.json",
+    "client/playwright-report/index.html"
+  ],
+  "deleted": [
+    ".consort/cycles/F1-meetings/S3-open-meeting/AC1-open-meeting-shows-actions/green-failure.json"
+  ],
+  "snapshotted": false,
+  "transcript": {
+    "role": "navigator",
+    "model": "sonnet",
+    "toolCount": 2,
+    "finalTextChars": 323
+  }
+}

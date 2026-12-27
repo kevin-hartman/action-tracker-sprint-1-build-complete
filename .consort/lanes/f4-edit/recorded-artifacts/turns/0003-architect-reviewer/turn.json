@@ -1,0 +1,31 @@
+{
+  "ordinal": 3,
+  "step": 0,
+  "label": "architect-reviewer",
+  "kind": "invoke-role",
+  "role": "architect-reviewer",
+  "story": "S1-edit-item-details",
+  "action": {
+    "kind": "invoke-role",
+    "role": "architect-reviewer",
+    "story": "S1-edit-item-details"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/features/F4-edit/architecture.json",
+    ".consort/features/F4-edit/architecture.md",
+    ".consort/features/F4-edit/stories/S1-edit-item-details/acs/AC1-edit-form-prefilled.json",
+    ".consort/features/F4-edit/stories/S1-edit-item-details/acs/AC2-saved-edit-persists-after-reload.json",
+    ".consort/features/F4-edit/stories/S1-edit-item-details/acs/AC3-imported-item-edit-without-owner-or-due-date.json",
+    ".consort/features/F4-edit/stories/S1-edit-item-details/ia-coverage.json",
+    ".consort/turn-in-flight.json"
+  ],
+  "deleted": [],
+  "snapshotted": false,
+  "transcript": {
+    "role": "architect-reviewer",
+    "model": "opus",
+    "toolCount": 4,
+    "finalTextChars": 1354
+  }
+}

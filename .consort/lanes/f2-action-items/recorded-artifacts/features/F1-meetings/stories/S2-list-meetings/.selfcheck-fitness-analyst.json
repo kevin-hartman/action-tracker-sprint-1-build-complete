@@ -1,0 +1,10 @@
+[
+{"id":"fit-1","description":"After alembic upgrade head on the paired branch, the imported history meetings exist in the meetings table with their original titles and dates unchanged","ac_id":"AC1-list-shows-imported-meetings","status":"pending","kind":"fitness","nfr_id":"NFR2-history-loaded-by-migration"},
+{"id":"fit-2","description":"After alembic upgrade head on the paired branch, GET /api/meetings returns every imported history meeting","ac_id":"AC1-list-shows-imported-meetings","status":"pending","kind":"fitness","nfr_id":"NFR2-history-loaded-by-migration"},
+{"id":"fit-3","description":"GET /api/meetings against the paired branch responds in under 500 ms","ac_id":"AC1-list-shows-imported-meetings","status":"pending","kind":"fitness","nfr_id":"NFR6-performance"},
+{"id":"fit-4","description":"With the imported history loaded, GET /api/meetings returns all meetings unpaginated in under 500 ms","ac_id":"AC1-list-shows-imported-meetings","status":"pending","kind":"fitness","nfr_id":"NFR7-scalability"},
+{"id":"fit-5","description":"The test session's engine URL resolves to the paired Lakebase postgres branch, never sqlite or in-memory, when listing meetings","ac_id":"AC1-list-shows-imported-meetings","status":"pending","kind":"fitness","nfr_id":"NFR4-real-branch-tests"},
+{"id":"fit-6","description":"No database connection string or credential is hard-coded in any module under app/","ac_id":"AC1-list-shows-imported-meetings","status":"pending","kind":"fitness"},
+{"id":"fit-7","description":"When the database cannot be reached, GET /api/meetings returns a 5xx with a clear {error} message and no list body","ac_id":"AC2-list-unavailable-shows-error","status":"pending","kind":"fitness","nfr_id":"NFR12-list-failure-clear-error"},
+{"id":"fit-8","description":"When the meetings list read fails, the error is logged to the console by the server","ac_id":"AC2-list-unavailable-shows-error","status":"pending","kind":"fitness","nfr_id":"NFR9-observability"}
+]

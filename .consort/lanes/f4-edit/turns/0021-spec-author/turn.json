@@ -1,0 +1,30 @@
+{
+  "ordinal": 21,
+  "step": 0,
+  "label": "spec-author",
+  "kind": "invoke-role",
+  "role": "spec-author",
+  "story": "S2-reassign-owner",
+  "action": {
+    "kind": "invoke-role",
+    "role": "spec-author",
+    "story": "S2-reassign-owner"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/features/F4-edit/stories/S2-reassign-owner/acs/AC3-assign-owner-to-unowned-imported-item.json",
+    ".consort/features/F4-edit/stories/S2-reassign-owner/acs/AC3-assign-owner-to-unowned-imported-item.md",
+    ".consort/turn-in-flight.json"
+  ],
+  "deleted": [
+    ".consort/features/F4-edit/.handback/spec-author.S2-reassign-owner.md",
+    ".consort/features/F4-edit/stories/S2-reassign-owner/spec-revise-scope.json"
+  ],
+  "snapshotted": false,
+  "transcript": {
+    "role": "spec-author",
+    "model": "opus",
+    "toolCount": 3,
+    "finalTextChars": 741
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "feature_id": "F1-meetings",
+  "parent": "staging",
+  "parent_sha": "d7289fb59262aa21747839421e8f8b5464de6286",
+  "status": "up-to-date",
+  "head": "b2e7e2fbdd1b084e0ba3052fa85d9174ec9c70e4",
+  "at": "2026-12-27T05:37:55.587Z"
+}

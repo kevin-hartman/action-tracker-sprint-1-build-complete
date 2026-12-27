@@ -1,0 +1,31 @@
+{
+  "cycle_id": "cycle-001",
+  "feature_id": "F4-edit",
+  "story_id": "S2-reassign-owner",
+  "ac_id": "AC3-assign-owner-to-unowned-imported-item",
+  "test_id": "T40",
+  "test_description": "PUT /api/actions/{id} on an imported action with no owner, sending a current person's id as owner_id, returns 200 with that owner_id and the person's owner_name",
+  "experiment_slug": "exp1",
+  "branch_id": "experiment-s2-reassign-owner-exp1",
+  "red_at": "2026-12-27T09:15:49.642Z",
+  "layer": "API",
+  "test_ids": [
+    "T40",
+    "T41",
+    "T42",
+    "T43",
+    "T44",
+    "T45",
+    "T46",
+    "T47",
+    "T48",
+    "T49",
+    "T50",
+    "T51",
+    "T52",
+    "T53"
+  ],
+  "chunk": "API-1",
+  "green_at": "2026-12-27T09:18:28.025Z",
+  "navigator_verdict": "passed"
+}

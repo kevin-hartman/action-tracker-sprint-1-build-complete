@@ -1,0 +1,16 @@
+{
+  "id": "AC3-text-status-labels",
+  "given": "a meeting page listing items with statuses open, in progress and done",
+  "when": "the page is displayed",
+  "then": "each item's status is shown as visible text reading open, in progress or done, not distinguished by color alone",
+  "status": "passing",
+  "independence": {
+    "distinct_from_prior": true,
+    "rationale": "Asserts the display uses readable text labels; a color-only badge could still save changes (AC1/AC2) yet fail this."
+  },
+  "layer": "E2E",
+  "architectural_notes": "E2E presentation of server data: the action-status .badge renders the status string from inherited GET /api/meetings/{id} actions[] as visible text (open / in progress / done), color secondary. Owned by the client action-table row component; component tests cover all three labels and the e2e seeds items and sets statuses via the UI before asserting text.",
+  "ui_seams": [
+    "action-status"
+  ]
+}

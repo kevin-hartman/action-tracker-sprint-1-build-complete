@@ -1,0 +1,29 @@
+{
+  "ordinal": 6,
+  "step": 0,
+  "label": "navigator-reflect",
+  "kind": "invoke-role",
+  "role": "navigator",
+  "mode": "reflect",
+  "story": "S1-set-status-api",
+  "action": {
+    "kind": "invoke-role",
+    "role": "navigator",
+    "story": "S1-set-status-api",
+    "buildMode": "reflect"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/features/F3-status/stories/S1-set-status-api/reflect-verdict.json",
+    ".consort/features/F3-status/stories/S1-set-status-api/test-list-per-story.json",
+    ".consort/turn-in-flight.json"
+  ],
+  "deleted": [],
+  "snapshotted": false,
+  "transcript": {
+    "role": "navigator",
+    "model": "sonnet",
+    "toolCount": 2,
+    "finalTextChars": 634
+  }
+}

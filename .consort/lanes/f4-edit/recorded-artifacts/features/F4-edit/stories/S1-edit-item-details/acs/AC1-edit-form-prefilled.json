@@ -1,0 +1,17 @@
+{
+  "id": "AC1-edit-form-prefilled",
+  "given": "a meeting page listing an action item",
+  "when": "the participant chooses to edit that item",
+  "then": "an edit form opens on the meeting page pre-filled with the item's current details",
+  "status": "passing",
+  "layer": "E2E",
+  "ui_seams": [
+    "edit-action-button",
+    "edit-action-form",
+    "edit-title-input",
+    "edit-owner-select",
+    "edit-due-input",
+    "edit-status-select"
+  ],
+  "architectural_notes": "E2E (client-only presentation over existing server data): clicking edit-action-button on an action-row opens the inline edit-action-form in client/src/components (MeetingPage), pre-filled from the action row already returned by the inherited GET meeting/actions API and the people API (current people + empty Unassigned option); no new endpoint or server write. Verified by a Playwright e2e against the live app on the paired branch plus component tests; no cross-cutting concern beyond client->JSON-API layering."
+}

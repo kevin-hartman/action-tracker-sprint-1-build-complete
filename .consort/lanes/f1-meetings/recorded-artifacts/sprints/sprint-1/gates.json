@@ -1,0 +1,24 @@
+{
+  "sprint": "sprint-1",
+  "schema_version": 1,
+  "gates": {
+    "plan": {
+      "status": "approved",
+      "approver": "human-proxy",
+      "approved_at": "2026-12-27T04:58:46.840Z",
+      "artifact_hashes": {
+        "feature-proposals.md": "b2cbfc7fb0579004ff3bdb4bd1389c35561959012d3a7a0fddd15f70668fe710"
+      },
+      "history": [
+        {
+          "action": "approved",
+          "at": "2026-12-27T04:58:46.840Z",
+          "approver": "human-proxy",
+          "artifact_hashes": {
+            "feature-proposals.md": "b2cbfc7fb0579004ff3bdb4bd1389c35561959012d3a7a0fddd15f70668fe710"
+          }
+        }
+      ]
+    }
+  }
+}

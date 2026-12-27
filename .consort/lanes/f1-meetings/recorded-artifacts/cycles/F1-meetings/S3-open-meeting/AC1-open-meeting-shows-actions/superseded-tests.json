@@ -1,0 +1,7 @@
+{
+  "tests": [
+    "tests/test_open_meeting_fitness.py"
+  ],
+  "reason": "Test-authoring fix (the app is correct; edit ONLY these test files, per the repair directive): In tests/test_open_meeting_fitness.py _present(): replace 'due_date IS NOT DISTINCT FROM CAST(:d AS date)' with 'due_date IS NOT DISTINCT FROM :d' and type the bind instead, i.e. build the statement as sa.text(...).bindparams(sa.bindparam('d', type_=sa.Date)) (keep the same params dict; also leave 'owner_id IS NOT DISTINCT FROM :o' as is). Change ONLY this test helper; no app code changes, no assertion changes.",
+  "refactored": true
+}

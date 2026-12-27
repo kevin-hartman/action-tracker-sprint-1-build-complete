@@ -1,0 +1,11 @@
+{
+  "id": "S3-reject-invalid-edit",
+  "asA": "meeting participant",
+  "iWantTo": "reject an invalid owner/due date with a field message, and show a clear error with nothing half-saved on a failed save",
+  "soThat": "the tracker reflects changed plans",
+  "requires_e2e": true,
+  "independence": {
+    "distinct_from_prior": true,
+    "rationale": "Adds validation rejection and failed-save atomicity, absent from the successful edit and reassign paths."
+  }
+}

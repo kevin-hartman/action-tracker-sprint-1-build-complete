@@ -1,0 +1,30 @@
+{
+  "ordinal": 14,
+  "step": 0,
+  "label": "spec-author",
+  "kind": "invoke-role",
+  "role": "spec-author",
+  "story": "S2-list-meetings",
+  "action": {
+    "kind": "invoke-role",
+    "role": "spec-author",
+    "story": "S2-list-meetings"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/features/F1-meetings/feature-spec.md",
+    ".consort/features/F1-meetings/stories/S2-list-meetings/acs/AC1-list-shows-imported-meetings.json",
+    ".consort/features/F1-meetings/stories/S2-list-meetings/acs/AC1-list-shows-imported-meetings.md",
+    ".consort/features/F1-meetings/stories/S2-list-meetings/acs/AC2-list-unavailable-shows-error.json",
+    ".consort/features/F1-meetings/stories/S2-list-meetings/acs/AC2-list-unavailable-shows-error.md",
+    ".consort/turn-in-flight.json"
+  ],
+  "deleted": [],
+  "snapshotted": false,
+  "transcript": {
+    "role": "spec-author",
+    "model": "opus",
+    "toolCount": 1,
+    "finalTextChars": 549
+  }
+}

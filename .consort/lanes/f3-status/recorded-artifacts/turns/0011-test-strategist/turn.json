@@ -1,0 +1,32 @@
+{
+  "ordinal": 11,
+  "step": 0,
+  "label": "test-strategist",
+  "kind": "invoke-role",
+  "role": "test-strategist",
+  "story": "S2-set-status-ui",
+  "action": {
+    "kind": "invoke-role",
+    "role": "test-strategist",
+    "story": "S2-set-status-ui"
+  },
+  "produced": [
+    ".consort/agent-live.log",
+    ".consort/features/F3-status/stories/S2-set-status-ui/.selfcheck-behavior-analyst.json",
+    ".consort/features/F3-status/stories/S2-set-status-ui/.selfcheck-client-analyst.json",
+    ".consort/features/F3-status/stories/S2-set-status-ui/.selfcheck-component-analyst.json",
+    ".consort/features/F3-status/stories/S2-set-status-ui/.selfcheck-fitness-analyst.json",
+    ".consort/features/F3-status/stories/S2-set-status-ui/analyst-ordered.json",
+    ".consort/features/F3-status/stories/S2-set-status-ui/fan-out.log",
+    ".consort/features/F3-status/test-list.json",
+    ".consort/turn-in-flight.json"
+  ],
+  "deleted": [],
+  "snapshotted": false,
+  "transcript": {
+    "role": "test-strategist",
+    "model": "sonnet",
+    "toolCount": 4,
+    "finalTextChars": 345
+  }
+}

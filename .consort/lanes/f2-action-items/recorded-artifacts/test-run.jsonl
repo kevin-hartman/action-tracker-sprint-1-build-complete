@@ -1,0 +1,1171 @@
+{"ts": "2026-12-27T06:54:24.518699+00:00", "test_id": "T27", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:26.705452+00:00", "test_id": "T27", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:26.971971+00:00", "test_id": "T28", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:28.154036+00:00", "test_id": "T28", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:28.352467+00:00", "test_id": "T29", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:29.305812+00:00", "test_id": "T29", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:29.505991+00:00", "test_id": "T37", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:30.726886+00:00", "test_id": "T37", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:30.925548+00:00", "test_id": "T39", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:31.364833+00:00", "test_id": "T39", "status": "red", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:31.563885+00:00", "test_id": "T40", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:31.979360+00:00", "test_id": "T40", "status": "red", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:32.181501+00:00", "test_id": "T41", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:33.045900+00:00", "test_id": "T41", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:33.249874+00:00", "test_id": "T43", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:34.117000+00:00", "test_id": "T43", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:34.316144+00:00", "test_id": "T44", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:35.174636+00:00", "test_id": "T44", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:35.377041+00:00", "test_id": "T45", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:36.230040+00:00", "test_id": "T45", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:36.431074+00:00", "test_id": "T47", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:37.293867+00:00", "test_id": "T47", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:37.496134+00:00", "test_id": "T49", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:38.463962+00:00", "test_id": "T49", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:38.664787+00:00", "test_id": "T50", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:40.083867+00:00", "test_id": "T50", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:40.284921+00:00", "test_id": "T56", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:41.115485+00:00", "test_id": "T56", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:41.309818+00:00", "test_id": "T57", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:42.143965+00:00", "test_id": "T57", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:42.363705+00:00", "test_id": "T58", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:43.193937+00:00", "test_id": "T58", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:43.383313+00:00", "test_id": "T30", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:44.519052+00:00", "test_id": "T30", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:44.710949+00:00", "test_id": "T31", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:45.119013+00:00", "test_id": "T31", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:45.312617+00:00", "test_id": "T32", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:45.314856+00:00", "test_id": "T32", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:45.517460+00:00", "test_id": "T33", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:45.784373+00:00", "test_id": "T33", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:45.975231+00:00", "test_id": "T34", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:46.452839+00:00", "test_id": "T34", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:46.658600+00:00", "test_id": "T36", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:48.160887+00:00", "test_id": "T36", "status": "red", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:48.352620+00:00", "test_id": "T38", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:49.507276+00:00", "test_id": "T38", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:49.698887+00:00", "test_id": "T42", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:50.101325+00:00", "test_id": "T42", "status": "red", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:50.334918+00:00", "test_id": "T46", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:52.840876+00:00", "test_id": "T46", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:53.032395+00:00", "test_id": "T48", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:53.895463+00:00", "test_id": "T48", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:54.102165+00:00", "test_id": "T59", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:56.587213+00:00", "test_id": "T59", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:56.832786+00:00", "test_id": "T51", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:57.979275+00:00", "test_id": "T51", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:58.227432+00:00", "test_id": "T52", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:59.147912+00:00", "test_id": "T52", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:54:59.386360+00:00", "test_id": "T53", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:00.774349+00:00", "test_id": "T53", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:01.029143+00:00", "test_id": "T54", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:01.754808+00:00", "test_id": "T54", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:02.004507+00:00", "test_id": "T55", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:02.729612+00:00", "test_id": "T55", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:06.680724+00:00", "test_id": "T39", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:08.178068+00:00", "test_id": "T39", "status": "red", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:08.476762+00:00", "test_id": "T36", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:09.964176+00:00", "test_id": "T36", "status": "red", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:10.157886+00:00", "test_id": "T42", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:10.545074+00:00", "test_id": "T42", "status": "red", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:46.510847+00:00", "test_id": "T27", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:48.386215+00:00", "test_id": "T27", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:48.694360+00:00", "test_id": "T28", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:49.549516+00:00", "test_id": "T28", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:49.754627+00:00", "test_id": "T29", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:50.421767+00:00", "test_id": "T29", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:50.626269+00:00", "test_id": "T37", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:51.549843+00:00", "test_id": "T37", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:51.753430+00:00", "test_id": "T39", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:52.214052+00:00", "test_id": "T39", "status": "red", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:52.414711+00:00", "test_id": "T40", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:52.829424+00:00", "test_id": "T40", "status": "red", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:53.030645+00:00", "test_id": "T41", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:53.825037+00:00", "test_id": "T41", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:54.022037+00:00", "test_id": "T43", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:54.815842+00:00", "test_id": "T43", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:55.015506+00:00", "test_id": "T44", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:55.817711+00:00", "test_id": "T44", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:56.018500+00:00", "test_id": "T45", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:56.818550+00:00", "test_id": "T45", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:57.024987+00:00", "test_id": "T47", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:57.836937+00:00", "test_id": "T47", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:58.038806+00:00", "test_id": "T49", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:58.894743+00:00", "test_id": "T49", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:55:59.096488+00:00", "test_id": "T50", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:00.352836+00:00", "test_id": "T50", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:00.562362+00:00", "test_id": "T56", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:01.356372+00:00", "test_id": "T56", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:01.601431+00:00", "test_id": "T57", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:02.386808+00:00", "test_id": "T57", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:02.632893+00:00", "test_id": "T58", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:03.425446+00:00", "test_id": "T58", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:03.661380+00:00", "test_id": "T30", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:04.525559+00:00", "test_id": "T30", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:04.771966+00:00", "test_id": "T31", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:05.154812+00:00", "test_id": "T31", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:05.401632+00:00", "test_id": "T32", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:05.406995+00:00", "test_id": "T32", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:05.668547+00:00", "test_id": "T33", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:05.917055+00:00", "test_id": "T33", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:06.160495+00:00", "test_id": "T34", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:06.558403+00:00", "test_id": "T34", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:06.796285+00:00", "test_id": "T36", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:07.690662+00:00", "test_id": "T36", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:07.944528+00:00", "test_id": "T38", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:08.779937+00:00", "test_id": "T38", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:09.017748+00:00", "test_id": "T42", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:09.409594+00:00", "test_id": "T42", "status": "red", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:09.652556+00:00", "test_id": "T46", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:12.027450+00:00", "test_id": "T46", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:12.265251+00:00", "test_id": "T48", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:13.050403+00:00", "test_id": "T48", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:13.298046+00:00", "test_id": "T59", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:15.702305+00:00", "test_id": "T59", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:15.938309+00:00", "test_id": "T51", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:16.953741+00:00", "test_id": "T51", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:17.199205+00:00", "test_id": "T52", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:18.030151+00:00", "test_id": "T52", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:18.283347+00:00", "test_id": "T53", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:19.301620+00:00", "test_id": "T53", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:19.554943+00:00", "test_id": "T54", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:20.285429+00:00", "test_id": "T54", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:20.531640+00:00", "test_id": "T55", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:21.170464+00:00", "test_id": "T55", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:27.456957+00:00", "test_id": "T41", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:29.089285+00:00", "test_id": "T41", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:29.373299+00:00", "test_id": "T42", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:30.043972+00:00", "test_id": "T42", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:30.238026+00:00", "test_id": "T43", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:30.427218+00:00", "test_id": "T43", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:30.619204+00:00", "test_id": "T56", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:31.092563+00:00", "test_id": "T56", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:31.280400+00:00", "test_id": "T60", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:31.757060+00:00", "test_id": "T60", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:31.944997+00:00", "test_id": "T63", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:32.442602+00:00", "test_id": "T63", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:32.635760+00:00", "test_id": "T72", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:32.965167+00:00", "test_id": "T72", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:33.153230+00:00", "test_id": "T22", "status": "running", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:33.347902+00:00", "test_id": "T22", "status": "green", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:33.538165+00:00", "test_id": "T23", "status": "running", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:33.736090+00:00", "test_id": "T23", "status": "green", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:33.926747+00:00", "test_id": "T44", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:34.113368+00:00", "test_id": "T44", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:34.302573+00:00", "test_id": "T45", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:34.541101+00:00", "test_id": "T45", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:34.730806+00:00", "test_id": "T46", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:34.964177+00:00", "test_id": "T46", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:35.151494+00:00", "test_id": "T47", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:39.407754+00:00", "test_id": "T47", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:40.604907+00:00", "test_id": "T48", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:43.900829+00:00", "test_id": "T48", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:45.046367+00:00", "test_id": "T50", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:45.729138+00:00", "test_id": "T50", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:45.922900+00:00", "test_id": "T51", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:46.565744+00:00", "test_id": "T51", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:46.754976+00:00", "test_id": "T52", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:48.114499+00:00", "test_id": "T52", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:48.303165+00:00", "test_id": "T57", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:48.645970+00:00", "test_id": "T57", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:48.835617+00:00", "test_id": "T58", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:49.075962+00:00", "test_id": "T58", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:49.273958+00:00", "test_id": "T61", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:49.509477+00:00", "test_id": "T61", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:49.697726+00:00", "test_id": "T64", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:49.883895+00:00", "test_id": "T64", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:50.075598+00:00", "test_id": "T65", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:50.549740+00:00", "test_id": "T65", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:50.742135+00:00", "test_id": "T66", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:51.165084+00:00", "test_id": "T66", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:51.352140+00:00", "test_id": "T73", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:51.354682+00:00", "test_id": "T73", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:51.543737+00:00", "test_id": "T4", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:55.813736+00:00", "test_id": "T4", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:56.957396+00:00", "test_id": "T1", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:57.726101+00:00", "test_id": "T1", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:57.920135+00:00", "test_id": "T3", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:57.925320+00:00", "test_id": "T3", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:58.110261+00:00", "test_id": "T10", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:58.297277+00:00", "test_id": "T10", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:58.492090+00:00", "test_id": "T11", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:58.682416+00:00", "test_id": "T11", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:58.870871+00:00", "test_id": "T11", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:59.059202+00:00", "test_id": "T11", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:59.246688+00:00", "test_id": "T11", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:59.435605+00:00", "test_id": "T11", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:59.624265+00:00", "test_id": "T17", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:56:59.820232+00:00", "test_id": "T17", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:00.010819+00:00", "test_id": "T9", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:00.011601+00:00", "test_id": "T9", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:00.212220+00:00", "test_id": "T9", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:00.212908+00:00", "test_id": "T9", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:00.400177+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:00.401524+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:00.592624+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:00.593254+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:00.780809+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:00.781845+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:00.969085+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:00.969996+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:01.164900+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:01.165954+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:01.355451+00:00", "test_id": "T25", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:01.745995+00:00", "test_id": "T25", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:01.935484+00:00", "test_id": "T24", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:02.310060+00:00", "test_id": "T24", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:24.864179+00:00", "test_id": "T27", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:26.188261+00:00", "test_id": "T27", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:26.437478+00:00", "test_id": "T28", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:27.272701+00:00", "test_id": "T28", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:27.466124+00:00", "test_id": "T29", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:28.104163+00:00", "test_id": "T29", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:28.303117+00:00", "test_id": "T37", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:29.196201+00:00", "test_id": "T37", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:29.391523+00:00", "test_id": "T39", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:29.822240+00:00", "test_id": "T39", "status": "red", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:30.016366+00:00", "test_id": "T40", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:30.418438+00:00", "test_id": "T40", "status": "red", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:30.613541+00:00", "test_id": "T41", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:31.394197+00:00", "test_id": "T41", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:31.592517+00:00", "test_id": "T43", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:32.551021+00:00", "test_id": "T43", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:32.742088+00:00", "test_id": "T44", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:33.532395+00:00", "test_id": "T44", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:33.732124+00:00", "test_id": "T45", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:34.502838+00:00", "test_id": "T45", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:34.699708+00:00", "test_id": "T47", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:35.475097+00:00", "test_id": "T47", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:35.672518+00:00", "test_id": "T49", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:36.517735+00:00", "test_id": "T49", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:36.714063+00:00", "test_id": "T50", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:37.986501+00:00", "test_id": "T50", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:38.179944+00:00", "test_id": "T56", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:38.968727+00:00", "test_id": "T56", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:39.174815+00:00", "test_id": "T57", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:39.960189+00:00", "test_id": "T57", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:40.164951+00:00", "test_id": "T58", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:40.952311+00:00", "test_id": "T58", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:41.154076+00:00", "test_id": "T41", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:41.750176+00:00", "test_id": "T41", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:41.943982+00:00", "test_id": "T42", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:42.646644+00:00", "test_id": "T42", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:42.853361+00:00", "test_id": "T43", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:43.049169+00:00", "test_id": "T43", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:43.254266+00:00", "test_id": "T56", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:43.751866+00:00", "test_id": "T56", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:43.949476+00:00", "test_id": "T30", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:44.786301+00:00", "test_id": "T30", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:44.997223+00:00", "test_id": "T31", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:45.387897+00:00", "test_id": "T31", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:45.594805+00:00", "test_id": "T32", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:45.602442+00:00", "test_id": "T32", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:45.808298+00:00", "test_id": "T33", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:46.066475+00:00", "test_id": "T33", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:46.270504+00:00", "test_id": "T34", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:46.674501+00:00", "test_id": "T34", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:46.868044+00:00", "test_id": "T36", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:47.773187+00:00", "test_id": "T36", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:47.977197+00:00", "test_id": "T38", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:48.807983+00:00", "test_id": "T38", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:49.049325+00:00", "test_id": "T42", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:49.447005+00:00", "test_id": "T42", "status": "red", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:49.692481+00:00", "test_id": "T46", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:52.081629+00:00", "test_id": "T46", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:52.323363+00:00", "test_id": "T48", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:53.116548+00:00", "test_id": "T48", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:53.362987+00:00", "test_id": "T59", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:55.759516+00:00", "test_id": "T59", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:55.996846+00:00", "test_id": "T51", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:57.039836+00:00", "test_id": "T51", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:57.288838+00:00", "test_id": "T52", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:58.120794+00:00", "test_id": "T52", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:58.372421+00:00", "test_id": "T53", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:59.434090+00:00", "test_id": "T53", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:57:59.683396+00:00", "test_id": "T54", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:00.330469+00:00", "test_id": "T54", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:00.577457+00:00", "test_id": "T55", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:01.246384+00:00", "test_id": "T55", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:01.496267+00:00", "test_id": "T27", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:01.692152+00:00", "test_id": "T27", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:01.898006+00:00", "test_id": "T28", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:02.095159+00:00", "test_id": "T28", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:02.295807+00:00", "test_id": "T29", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:02.691063+00:00", "test_id": "T29", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:02.929164+00:00", "test_id": "T30", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:03.328760+00:00", "test_id": "T30", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:03.530577+00:00", "test_id": "T32", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:03.535602+00:00", "test_id": "T32", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:03.772876+00:00", "test_id": "T37", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:03.775176+00:00", "test_id": "T37", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:03.976964+00:00", "test_id": "T38", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:03.979366+00:00", "test_id": "T38", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:04.173824+00:00", "test_id": "T44", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:04.374293+00:00", "test_id": "T44", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:04.569956+00:00", "test_id": "T45", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:04.820326+00:00", "test_id": "T45", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:05.015767+00:00", "test_id": "T46", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:05.266371+00:00", "test_id": "T46", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:05.462969+00:00", "test_id": "T50", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:06.160425+00:00", "test_id": "T50", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:06.360571+00:00", "test_id": "T51", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:07.015840+00:00", "test_id": "T51", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:07.254887+00:00", "test_id": "T52", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:08.650422+00:00", "test_id": "T52", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:08.891270+00:00", "test_id": "T57", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:09.237508+00:00", "test_id": "T57", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:09.486858+00:00", "test_id": "T58", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:09.730823+00:00", "test_id": "T58", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:19.468778+00:00", "test_id": "T39", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:20.894911+00:00", "test_id": "T39", "status": "red", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:21.141222+00:00", "test_id": "T40", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:21.543510+00:00", "test_id": "T40", "status": "red", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:21.734681+00:00", "test_id": "T49", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:22.586725+00:00", "test_id": "T49", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:26.578774+00:00", "test_id": "T39", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:28.367264+00:00", "test_id": "T39", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:28.618019+00:00", "test_id": "T40", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:29.416522+00:00", "test_id": "T40", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:29.614165+00:00", "test_id": "T49", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:30.455696+00:00", "test_id": "T49", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:49.358487+00:00", "test_id": "T27", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:51.024240+00:00", "test_id": "T27", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:51.267782+00:00", "test_id": "T28", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:52.093011+00:00", "test_id": "T28", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:52.289703+00:00", "test_id": "T29", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:52.923326+00:00", "test_id": "T29", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:53.114852+00:00", "test_id": "T37", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:53.992190+00:00", "test_id": "T37", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:54.189777+00:00", "test_id": "T39", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:54.959715+00:00", "test_id": "T39", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:55.151167+00:00", "test_id": "T40", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:55.924815+00:00", "test_id": "T40", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:56.122608+00:00", "test_id": "T41", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:56.890833+00:00", "test_id": "T41", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:57.100364+00:00", "test_id": "T43", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:57.872265+00:00", "test_id": "T43", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:58.064841+00:00", "test_id": "T44", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:58.844347+00:00", "test_id": "T44", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:59.037408+00:00", "test_id": "T45", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:58:59.805449+00:00", "test_id": "T45", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:00.014893+00:00", "test_id": "T47", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:00.811340+00:00", "test_id": "T47", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:01.004379+00:00", "test_id": "T49", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:01.832354+00:00", "test_id": "T49", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:02.027449+00:00", "test_id": "T50", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:03.285271+00:00", "test_id": "T50", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:03.482299+00:00", "test_id": "T56", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:04.249377+00:00", "test_id": "T56", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:04.443198+00:00", "test_id": "T57", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:05.223386+00:00", "test_id": "T57", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:05.416372+00:00", "test_id": "T58", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:06.188083+00:00", "test_id": "T58", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:06.381713+00:00", "test_id": "T30", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:07.207478+00:00", "test_id": "T30", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:07.408155+00:00", "test_id": "T31", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:07.795494+00:00", "test_id": "T31", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:07.990922+00:00", "test_id": "T32", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:07.992733+00:00", "test_id": "T32", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:08.186278+00:00", "test_id": "T33", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:08.429789+00:00", "test_id": "T33", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:08.623538+00:00", "test_id": "T34", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:09.017071+00:00", "test_id": "T34", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:09.210344+00:00", "test_id": "T36", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:10.083625+00:00", "test_id": "T36", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:10.278510+00:00", "test_id": "T38", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:11.096004+00:00", "test_id": "T38", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:11.331811+00:00", "test_id": "T42", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:11.744790+00:00", "test_id": "T42", "status": "red", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:11.984269+00:00", "test_id": "T46", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:14.310734+00:00", "test_id": "T46", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:14.548034+00:00", "test_id": "T48", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:15.320203+00:00", "test_id": "T48", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:15.556177+00:00", "test_id": "T59", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:17.882898+00:00", "test_id": "T59", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:18.122199+00:00", "test_id": "T51", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:19.130920+00:00", "test_id": "T51", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:19.369272+00:00", "test_id": "T52", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:20.205495+00:00", "test_id": "T52", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:20.443193+00:00", "test_id": "T53", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:21.516763+00:00", "test_id": "T53", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:21.765043+00:00", "test_id": "T54", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:22.391454+00:00", "test_id": "T54", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:22.628225+00:00", "test_id": "T55", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:23.250318+00:00", "test_id": "T55", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:50.873830+00:00", "test_id": "T39", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:52.309270+00:00", "test_id": "T39", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:52.554407+00:00", "test_id": "T40", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:53.314341+00:00", "test_id": "T40", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:53.504834+00:00", "test_id": "T41", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:54.267041+00:00", "test_id": "T41", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:54.458259+00:00", "test_id": "T49", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:55.280286+00:00", "test_id": "T49", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:55.492653+00:00", "test_id": "T41", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:56.088180+00:00", "test_id": "T41", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:56.279892+00:00", "test_id": "T42", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:56.971485+00:00", "test_id": "T42", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:57.165575+00:00", "test_id": "T42", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T06:59:57.567387+00:00", "test_id": "T42", "status": "red", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:00:43.499842+00:00", "test_id": "T39", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:00:44.981560+00:00", "test_id": "T39", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:00:45.234435+00:00", "test_id": "T40", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:00:46.055039+00:00", "test_id": "T40", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:00:46.260371+00:00", "test_id": "T41", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:00:47.066595+00:00", "test_id": "T41", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:00:47.266060+00:00", "test_id": "T49", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:00:48.116882+00:00", "test_id": "T49", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:00:48.331817+00:00", "test_id": "T41", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:00:48.930438+00:00", "test_id": "T41", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:00:49.127801+00:00", "test_id": "T42", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:00:49.849351+00:00", "test_id": "T42", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:00:50.314594+00:00", "test_id": "T42", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:00:51.937035+00:00", "test_id": "T42", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:02:09.843415+00:00", "test_id": "T39", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:02:11.521242+00:00", "test_id": "T39", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:02:11.786959+00:00", "test_id": "T40", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:02:12.617086+00:00", "test_id": "T40", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:02:12.807462+00:00", "test_id": "T41", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:02:13.574810+00:00", "test_id": "T41", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:02:13.769102+00:00", "test_id": "T49", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:02:14.590040+00:00", "test_id": "T49", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:02:14.785287+00:00", "test_id": "T41", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:02:15.400078+00:00", "test_id": "T41", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:02:15.591980+00:00", "test_id": "T42", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:02:16.275350+00:00", "test_id": "T42", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:02:16.471935+00:00", "test_id": "T42", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:02:18.040270+00:00", "test_id": "T42", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:03:07.388145+00:00", "test_id": "T39", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:03:08.865958+00:00", "test_id": "T39", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:03:09.120413+00:00", "test_id": "T40", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:03:09.900854+00:00", "test_id": "T40", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:03:10.105689+00:00", "test_id": "T41", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:03:10.900455+00:00", "test_id": "T41", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:03:11.094572+00:00", "test_id": "T49", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:03:11.949818+00:00", "test_id": "T49", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:03:12.154129+00:00", "test_id": "T41", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:03:12.759511+00:00", "test_id": "T41", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:03:12.954252+00:00", "test_id": "T42", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:03:13.671771+00:00", "test_id": "T42", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:03:14.127742+00:00", "test_id": "T42", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:03:15.692912+00:00", "test_id": "T42", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:26.783255+00:00", "test_id": "T30", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:28.649003+00:00", "test_id": "T30", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:28.967165+00:00", "test_id": "T31", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:29.384157+00:00", "test_id": "T31", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:29.597529+00:00", "test_id": "T32", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:29.601490+00:00", "test_id": "T32", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:29.808184+00:00", "test_id": "T33", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:30.096265+00:00", "test_id": "T33", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:30.478763+00:00", "test_id": "T34", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:30.903243+00:00", "test_id": "T34", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:31.111661+00:00", "test_id": "T36", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:32.086180+00:00", "test_id": "T36", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:32.295567+00:00", "test_id": "T38", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:33.211878+00:00", "test_id": "T38", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:33.418439+00:00", "test_id": "T42", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:35.112534+00:00", "test_id": "T42", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:35.333697+00:00", "test_id": "T46", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:37.830991+00:00", "test_id": "T46", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:38.056859+00:00", "test_id": "T48", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:39.091973+00:00", "test_id": "T48", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:39.302383+00:00", "test_id": "T59", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:42.158273+00:00", "test_id": "T59", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:42.368405+00:00", "test_id": "T51", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:44.021412+00:00", "test_id": "T51", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:44.348066+00:00", "test_id": "T52", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:45.304267+00:00", "test_id": "T52", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:45.543594+00:00", "test_id": "T53", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:46.772753+00:00", "test_id": "T53", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:47.086920+00:00", "test_id": "T54", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:47.870886+00:00", "test_id": "T54", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:48.134155+00:00", "test_id": "T55", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:48.874450+00:00", "test_id": "T55", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:49.131392+00:00", "test_id": "T27", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:49.850465+00:00", "test_id": "T27", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:50.183932+00:00", "test_id": "T28", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:51.172150+00:00", "test_id": "T28", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:51.418339+00:00", "test_id": "T29", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:52.238988+00:00", "test_id": "T29", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:52.540633+00:00", "test_id": "T37", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:53.588845+00:00", "test_id": "T37", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:53.847405+00:00", "test_id": "T39", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:54.784916+00:00", "test_id": "T39", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:55.028044+00:00", "test_id": "T40", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:55.940330+00:00", "test_id": "T40", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:56.263542+00:00", "test_id": "T41", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:57.134952+00:00", "test_id": "T41", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:57.424906+00:00", "test_id": "T43", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:58.307587+00:00", "test_id": "T43", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:58.563566+00:00", "test_id": "T44", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:59.449287+00:00", "test_id": "T44", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:26:59.687813+00:00", "test_id": "T45", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:27:00.495432+00:00", "test_id": "T45", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:27:00.755830+00:00", "test_id": "T47", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:27:01.564196+00:00", "test_id": "T47", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:27:01.815374+00:00", "test_id": "T49", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:27:02.662367+00:00", "test_id": "T49", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:27:02.918922+00:00", "test_id": "T50", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:27:03.987989+00:00", "test_id": "T50", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:27:04.265602+00:00", "test_id": "T56", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:27:05.064463+00:00", "test_id": "T56", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:27:05.324849+00:00", "test_id": "T57", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:27:06.128226+00:00", "test_id": "T57", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:27:06.379617+00:00", "test_id": "T58", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:27:07.189817+00:00", "test_id": "T58", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:27:07.457060+00:00", "test_id": "T42", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:27:08.179733+00:00", "test_id": "T42", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:27:25.956392+00:00", "test_id": "T39", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:27:27.508143+00:00", "test_id": "T39", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:27:27.772275+00:00", "test_id": "T40", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:27:28.604598+00:00", "test_id": "T40", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:27:28.809141+00:00", "test_id": "T41", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:27:29.669644+00:00", "test_id": "T41", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:27:29.929692+00:00", "test_id": "T49", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:27:30.807660+00:00", "test_id": "T49", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:27:31.012539+00:00", "test_id": "T41", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:27:31.639532+00:00", "test_id": "T41", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:27:31.843458+00:00", "test_id": "T42", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:27:32.588193+00:00", "test_id": "T42", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:27:32.794965+00:00", "test_id": "T42", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:27:34.449319+00:00", "test_id": "T42", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:19.739733+00:00", "test_id": "T30", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:21.872383+00:00", "test_id": "T30", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:22.185857+00:00", "test_id": "T31", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:22.593734+00:00", "test_id": "T31", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:22.800800+00:00", "test_id": "T32", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:22.803535+00:00", "test_id": "T32", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:23.006896+00:00", "test_id": "T33", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:23.263532+00:00", "test_id": "T33", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:23.465980+00:00", "test_id": "T34", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:23.878279+00:00", "test_id": "T34", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:24.084085+00:00", "test_id": "T36", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:25.014588+00:00", "test_id": "T36", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:25.273843+00:00", "test_id": "T38", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:26.287614+00:00", "test_id": "T38", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:26.507713+00:00", "test_id": "T42", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:28.456892+00:00", "test_id": "T42", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:28.731746+00:00", "test_id": "T46", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:31.517499+00:00", "test_id": "T46", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:31.812146+00:00", "test_id": "T48", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:32.767968+00:00", "test_id": "T48", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:33.011829+00:00", "test_id": "T59", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:36.170378+00:00", "test_id": "T59", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:36.420377+00:00", "test_id": "T51", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:38.000671+00:00", "test_id": "T51", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:38.312270+00:00", "test_id": "T52", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:39.272859+00:00", "test_id": "T52", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:39.553240+00:00", "test_id": "T53", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:40.645973+00:00", "test_id": "T53", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:40.954897+00:00", "test_id": "T54", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:41.682778+00:00", "test_id": "T54", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:42.062731+00:00", "test_id": "T55", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:42.841826+00:00", "test_id": "T55", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:43.262666+00:00", "test_id": "T27", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:43.978979+00:00", "test_id": "T27", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:44.363151+00:00", "test_id": "T28", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:45.397666+00:00", "test_id": "T28", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:45.754109+00:00", "test_id": "T29", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:46.451164+00:00", "test_id": "T29", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:46.740833+00:00", "test_id": "T37", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:47.720622+00:00", "test_id": "T37", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:47.994226+00:00", "test_id": "T39", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:48.828298+00:00", "test_id": "T39", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:49.108591+00:00", "test_id": "T40", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:49.988384+00:00", "test_id": "T40", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:50.245922+00:00", "test_id": "T41", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:51.291784+00:00", "test_id": "T41", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:51.551994+00:00", "test_id": "T43", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:52.591892+00:00", "test_id": "T43", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:52.867058+00:00", "test_id": "T44", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:53.797833+00:00", "test_id": "T44", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:54.043867+00:00", "test_id": "T45", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:54.998356+00:00", "test_id": "T45", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:55.272245+00:00", "test_id": "T47", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:56.391422+00:00", "test_id": "T47", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:56.741404+00:00", "test_id": "T49", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:57.776463+00:00", "test_id": "T49", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:58.119811+00:00", "test_id": "T50", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:59.450673+00:00", "test_id": "T50", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:28:59.728867+00:00", "test_id": "T56", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:00.730955+00:00", "test_id": "T56", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:01.002859+00:00", "test_id": "T57", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:01.894497+00:00", "test_id": "T57", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:02.163159+00:00", "test_id": "T58", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:03.041335+00:00", "test_id": "T58", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:03.329604+00:00", "test_id": "T42", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:04.198267+00:00", "test_id": "T42", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:32.060951+00:00", "test_id": "T27", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:33.800833+00:00", "test_id": "T27", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:34.153431+00:00", "test_id": "T28", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:35.181186+00:00", "test_id": "T28", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:35.459523+00:00", "test_id": "T29", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:36.366577+00:00", "test_id": "T29", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:36.578429+00:00", "test_id": "T37", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:37.698265+00:00", "test_id": "T37", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:37.993888+00:00", "test_id": "T39", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:39.036252+00:00", "test_id": "T39", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:39.296531+00:00", "test_id": "T40", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:40.169509+00:00", "test_id": "T40", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:40.380007+00:00", "test_id": "T41", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:41.214850+00:00", "test_id": "T41", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:41.421929+00:00", "test_id": "T43", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:42.245238+00:00", "test_id": "T43", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:42.454557+00:00", "test_id": "T44", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:43.338526+00:00", "test_id": "T44", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:43.546181+00:00", "test_id": "T45", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:44.368269+00:00", "test_id": "T45", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:44.610138+00:00", "test_id": "T47", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:45.441942+00:00", "test_id": "T47", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:45.649602+00:00", "test_id": "T49", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:46.529539+00:00", "test_id": "T49", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:46.769968+00:00", "test_id": "T50", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:48.087624+00:00", "test_id": "T50", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:48.297652+00:00", "test_id": "T56", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:49.123924+00:00", "test_id": "T56", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:49.326622+00:00", "test_id": "T57", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:50.156268+00:00", "test_id": "T57", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:50.363743+00:00", "test_id": "T58", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:51.176683+00:00", "test_id": "T58", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:51.377507+00:00", "test_id": "T22", "status": "running", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:51.588129+00:00", "test_id": "T22", "status": "green", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:51.786072+00:00", "test_id": "T23", "status": "running", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:51.997030+00:00", "test_id": "T23", "status": "green", "file": "tests/step_defs/test_create_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:52.201587+00:00", "test_id": "T41", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:52.814631+00:00", "test_id": "T41", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:53.019080+00:00", "test_id": "T42", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:53.733582+00:00", "test_id": "T42", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:53.933657+00:00", "test_id": "T43", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:54.140970+00:00", "test_id": "T43", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:54.348999+00:00", "test_id": "T56", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:54.857080+00:00", "test_id": "T56", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:55.071773+00:00", "test_id": "T60", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:55.598728+00:00", "test_id": "T60", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:55.799056+00:00", "test_id": "T63", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:56.302093+00:00", "test_id": "T63", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:56.509068+00:00", "test_id": "T72", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:56.874778+00:00", "test_id": "T72", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:57.081615+00:00", "test_id": "T30", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:57.960833+00:00", "test_id": "T30", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:58.207339+00:00", "test_id": "T31", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:58.673763+00:00", "test_id": "T31", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:58.951310+00:00", "test_id": "T32", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:58.953969+00:00", "test_id": "T32", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:59.207648+00:00", "test_id": "T33", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:59.467652+00:00", "test_id": "T33", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:29:59.716469+00:00", "test_id": "T34", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:00.132407+00:00", "test_id": "T34", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:00.382355+00:00", "test_id": "T36", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:01.317950+00:00", "test_id": "T36", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:01.581378+00:00", "test_id": "T38", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:02.437580+00:00", "test_id": "T38", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:02.687645+00:00", "test_id": "T42", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:04.330340+00:00", "test_id": "T42", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:04.575558+00:00", "test_id": "T46", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:07.017011+00:00", "test_id": "T46", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:07.273610+00:00", "test_id": "T48", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:08.112563+00:00", "test_id": "T48", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:08.362807+00:00", "test_id": "T59", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:11.090607+00:00", "test_id": "T59", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:11.352021+00:00", "test_id": "T51", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:12.416306+00:00", "test_id": "T51", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:12.675221+00:00", "test_id": "T52", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:13.542099+00:00", "test_id": "T52", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:13.796964+00:00", "test_id": "T53", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:14.898092+00:00", "test_id": "T53", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:15.154200+00:00", "test_id": "T54", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:15.816042+00:00", "test_id": "T54", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:16.072172+00:00", "test_id": "T55", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:16.730531+00:00", "test_id": "T55", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:16.981181+00:00", "test_id": "T27", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:17.188188+00:00", "test_id": "T27", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:17.438625+00:00", "test_id": "T28", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:17.643564+00:00", "test_id": "T28", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:17.850992+00:00", "test_id": "T29", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:18.265957+00:00", "test_id": "T29", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:18.512165+00:00", "test_id": "T30", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:18.920277+00:00", "test_id": "T30", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:19.129914+00:00", "test_id": "T32", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:19.134909+00:00", "test_id": "T32", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:19.381505+00:00", "test_id": "T37", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:19.383883+00:00", "test_id": "T37", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:19.595875+00:00", "test_id": "T38", "status": "running", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:19.598069+00:00", "test_id": "T38", "status": "green", "file": "tests/test_list_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:19.845210+00:00", "test_id": "T1", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:20.654971+00:00", "test_id": "T1", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:20.905139+00:00", "test_id": "T3", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:20.909233+00:00", "test_id": "T3", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:21.155503+00:00", "test_id": "T10", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:21.356889+00:00", "test_id": "T10", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:21.557436+00:00", "test_id": "T11", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:21.758906+00:00", "test_id": "T11", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:21.959498+00:00", "test_id": "T11", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:22.160574+00:00", "test_id": "T11", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:22.360821+00:00", "test_id": "T11", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:22.562875+00:00", "test_id": "T11", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:22.780753+00:00", "test_id": "T17", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:22.980113+00:00", "test_id": "T17", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:23.183035+00:00", "test_id": "T9", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:23.183746+00:00", "test_id": "T9", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:23.434220+00:00", "test_id": "T9", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:23.435282+00:00", "test_id": "T9", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:23.638985+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:23.639641+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:23.841725+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:23.842292+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:24.041453+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:24.042507+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:24.248138+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:24.250880+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:24.454659+00:00", "test_id": "T16", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:24.455210+00:00", "test_id": "T16", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:24.660707+00:00", "test_id": "T25", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:25.064152+00:00", "test_id": "T25", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:25.268061+00:00", "test_id": "T24", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:25.667924+00:00", "test_id": "T24", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:25.871834+00:00", "test_id": "T44", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:26.099835+00:00", "test_id": "T44", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:26.312916+00:00", "test_id": "T45", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:26.561787+00:00", "test_id": "T45", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:26.765522+00:00", "test_id": "T46", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:27.012523+00:00", "test_id": "T46", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:27.225223+00:00", "test_id": "T50", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:28.054832+00:00", "test_id": "T50", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:28.320342+00:00", "test_id": "T51", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:29.082082+00:00", "test_id": "T51", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:29.334687+00:00", "test_id": "T52", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:30.990710+00:00", "test_id": "T52", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:31.306520+00:00", "test_id": "T57", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:31.740062+00:00", "test_id": "T57", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:31.988860+00:00", "test_id": "T58", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:32.314341+00:00", "test_id": "T58", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:32.560168+00:00", "test_id": "T61", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:32.883358+00:00", "test_id": "T61", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:33.129319+00:00", "test_id": "T64", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:33.364640+00:00", "test_id": "T64", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:33.611227+00:00", "test_id": "T65", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:34.185724+00:00", "test_id": "T65", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:34.564362+00:00", "test_id": "T66", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:35.089065+00:00", "test_id": "T66", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:35.404170+00:00", "test_id": "T73", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:30:35.408986+00:00", "test_id": "T73", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:31:42.950843+00:00", "test_id": "T4", "status": "running", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:31:48.568532+00:00", "test_id": "T4", "status": "green", "file": "tests/test_meetings_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:31:49.861759+00:00", "test_id": "T47", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:31:54.475197+00:00", "test_id": "T47", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:31:55.837182+00:00", "test_id": "T48", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:31:59.510195+00:00", "test_id": "T48", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts":"2026-12-27T07:32:34.719Z","test_id":"T54","status":"green","file":"client/tests/components/ActionTable.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:32:34.721Z","test_id":"T59","status":"green","file":"client/tests/components/ActionTable.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:32:34.721Z","test_id":"T62","status":"green","file":"client/tests/components/ActionTable.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:32:34.721Z","test_id":"T67","status":"green","file":"client/tests/components/ActionTable.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:32:34.721Z","test_id":"T5","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:32:34.722Z","test_id":"T6","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:32:34.722Z","test_id":"T12","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:32:34.722Z","test_id":"T13","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:32:34.722Z","test_id":"T18","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:32:34.722Z","test_id":"T19","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:32:34.722Z","test_id":"T26","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:32:34.723Z","test_id":"T53","status":"green","file":"client/tests/components/MeetingDetailPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:32:34.723Z","test_id":"T68","status":"green","file":"client/tests/components/MeetingDetailPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:32:34.723Z","test_id":"T74","status":"green","file":"client/tests/components/MeetingDetailPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:32:34.723Z","test_id":"T33","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:32:34.723Z","test_id":"T34","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:32:34.723Z","test_id":"T39","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:32:34.723Z","test_id":"T40","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:32:51.056Z","test_id":"T14","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:32:51.247Z","test_id":"T14","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:32:51.252Z","test_id":"T15","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:32:51.434Z","test_id":"T15","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:32:51.436Z","test_id":"T20","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:32:51.608Z","test_id":"T20","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:32:51.609Z","test_id":"T21","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:32:51.785Z","test_id":"T21","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:32:51.790Z","test_id":"T7","status":"running","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:32:53.186Z","test_id":"T7","status":"green","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:32:53.187Z","test_id":"T8","status":"running","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:32:54.523Z","test_id":"T8","status":"green","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:32:54.628Z","test_id":"T35","status":"running","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:32:55.868Z","test_id":"T35","status":"green","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:32:55.870Z","test_id":"T36","status":"running","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:32:57.165Z","test_id":"T36","status":"green","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:32:57.173Z","test_id":"T55","status":"running","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:32:58.520Z","test_id":"T55","status":"green","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:32:58.521Z","test_id":"T69","status":"running","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:32:59.832Z","test_id":"T69","status":"green","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:32:59.833Z","test_id":"T70","status":"running","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:33:01.153Z","test_id":"T70","status":"green","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:33:01.154Z","test_id":"T71","status":"running","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:33:02.519Z","test_id":"T71","status":"green","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts": "2026-12-27T07:33:29.536757+00:00", "test_id": "T27", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:30.899491+00:00", "test_id": "T27", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:31.158897+00:00", "test_id": "T28", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:32.021566+00:00", "test_id": "T28", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:32.222989+00:00", "test_id": "T29", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:32.911239+00:00", "test_id": "T29", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:33.121419+00:00", "test_id": "T37", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:34.271937+00:00", "test_id": "T37", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:34.476301+00:00", "test_id": "T39", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:35.279646+00:00", "test_id": "T39", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:35.479982+00:00", "test_id": "T40", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:36.319379+00:00", "test_id": "T40", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:36.519969+00:00", "test_id": "T41", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:37.327034+00:00", "test_id": "T41", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:37.525048+00:00", "test_id": "T43", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:38.328087+00:00", "test_id": "T43", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:38.528102+00:00", "test_id": "T44", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:39.348752+00:00", "test_id": "T44", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:39.549029+00:00", "test_id": "T45", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:40.398520+00:00", "test_id": "T45", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:40.598395+00:00", "test_id": "T47", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:41.425734+00:00", "test_id": "T47", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:41.644966+00:00", "test_id": "T49", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:42.512498+00:00", "test_id": "T49", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:42.716010+00:00", "test_id": "T50", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:44.044737+00:00", "test_id": "T50", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:44.246171+00:00", "test_id": "T56", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:45.026803+00:00", "test_id": "T56", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:45.220832+00:00", "test_id": "T57", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:46.005279+00:00", "test_id": "T57", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:46.212103+00:00", "test_id": "T58", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:47.019278+00:00", "test_id": "T58", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:47.216368+00:00", "test_id": "T30", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:48.084038+00:00", "test_id": "T30", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:48.288029+00:00", "test_id": "T31", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:48.671033+00:00", "test_id": "T31", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:48.876418+00:00", "test_id": "T32", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:48.878589+00:00", "test_id": "T32", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:49.074126+00:00", "test_id": "T33", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:49.584230+00:00", "test_id": "T33", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:49.788126+00:00", "test_id": "T34", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:50.222000+00:00", "test_id": "T34", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:50.417339+00:00", "test_id": "T36", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:51.312238+00:00", "test_id": "T36", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:51.515854+00:00", "test_id": "T38", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:52.355504+00:00", "test_id": "T38", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:52.548529+00:00", "test_id": "T42", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:54.193263+00:00", "test_id": "T42", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:54.418208+00:00", "test_id": "T46", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:56.860038+00:00", "test_id": "T46", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:57.075338+00:00", "test_id": "T48", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:57.858723+00:00", "test_id": "T48", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:33:58.060283+00:00", "test_id": "T59", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:34:00.472668+00:00", "test_id": "T59", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:34:00.710920+00:00", "test_id": "T51", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:34:01.785940+00:00", "test_id": "T51", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:34:02.039177+00:00", "test_id": "T52", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:34:02.889002+00:00", "test_id": "T52", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:34:03.155008+00:00", "test_id": "T53", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:34:04.182996+00:00", "test_id": "T53", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:34:04.437585+00:00", "test_id": "T54", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:34:05.080919+00:00", "test_id": "T54", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:34:05.331955+00:00", "test_id": "T55", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:34:05.972670+00:00", "test_id": "T55", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:36:39.071723+00:00", "test_id": "T60", "status": "running", "file": "tests/test_add_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:36:41.203502+00:00", "test_id": "T60", "status": "green", "file": "tests/test_add_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:36:41.483116+00:00", "test_id": "T65", "status": "running", "file": "tests/test_add_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:36:42.591126+00:00", "test_id": "T65", "status": "green", "file": "tests/test_add_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:36:42.779294+00:00", "test_id": "T69", "status": "running", "file": "tests/test_add_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:36:43.348522+00:00", "test_id": "T69", "status": "green", "file": "tests/test_add_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:36:43.539998+00:00", "test_id": "T73", "status": "running", "file": "tests/test_add_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:36:44.291388+00:00", "test_id": "T73", "status": "green", "file": "tests/test_add_action_fitness.py", "kind": "behavior"}
+{"ts":"2026-12-27T07:36:57.006Z","test_id":"T61","status":"green","file":"client/tests/components/AddActionForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:36:57.007Z","test_id":"T62","status":"green","file":"client/tests/components/AddActionForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:36:57.007Z","test_id":"T66","status":"green","file":"client/tests/components/AddActionForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:36:57.007Z","test_id":"T70","status":"green","file":"client/tests/components/AddActionForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:36:57.007Z","test_id":"T74","status":"green","file":"client/tests/components/AddActionForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:36:57.008Z","test_id":"T77","status":"green","file":"client/tests/components/AddActionForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:36:57.008Z","test_id":"T53","status":"green","file":"client/tests/components/MeetingDetailPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:36:57.008Z","test_id":"T68","status":"green","file":"client/tests/components/MeetingDetailPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:36:57.009Z","test_id":"T74","status":"green","file":"client/tests/components/MeetingDetailPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:37:14.141Z","test_id":"T75","status":"running","file":"client/tests/e2e/add-action-bad-due.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:37:17.413Z","test_id":"T75","status":"green","file":"client/tests/e2e/add-action-bad-due.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:37:17.417Z","test_id":"T76","status":"running","file":"client/tests/e2e/add-action-bad-due.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:37:20.069Z","test_id":"T76","status":"green","file":"client/tests/e2e/add-action-bad-due.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:37:20.073Z","test_id":"T71","status":"running","file":"client/tests/e2e/add-action-missing-owner.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:37:21.605Z","test_id":"T71","status":"green","file":"client/tests/e2e/add-action-missing-owner.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:37:21.606Z","test_id":"T72","status":"running","file":"client/tests/e2e/add-action-missing-owner.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:37:23.908Z","test_id":"T72","status":"green","file":"client/tests/e2e/add-action-missing-owner.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:37:23.912Z","test_id":"T63","status":"running","file":"client/tests/e2e/add-action-owner-dropdown.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:37:25.410Z","test_id":"T63","status":"green","file":"client/tests/e2e/add-action-owner-dropdown.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:37:25.411Z","test_id":"T64","status":"running","file":"client/tests/e2e/add-action-owner-dropdown.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:37:26.904Z","test_id":"T64","status":"green","file":"client/tests/e2e/add-action-owner-dropdown.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:37:26.909Z","test_id":"T67","status":"running","file":"client/tests/e2e/add-action-submit.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:37:29.202Z","test_id":"T67","status":"green","file":"client/tests/e2e/add-action-submit.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:37:29.203Z","test_id":"T68","status":"running","file":"client/tests/e2e/add-action-submit.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:37:31.761Z","test_id":"T68","status":"green","file":"client/tests/e2e/add-action-submit.spec.ts","kind":"client"}
+{"ts": "2026-12-27T07:37:59.109407+00:00", "test_id": "T60", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:38:00.293473+00:00", "test_id": "T60", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:38:00.540343+00:00", "test_id": "T63", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:38:01.029515+00:00", "test_id": "T63", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:38:01.230782+00:00", "test_id": "T72", "status": "running", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:38:01.650157+00:00", "test_id": "T72", "status": "green", "file": "tests/step_defs/test_open_meeting.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:38:01.841755+00:00", "test_id": "T60", "status": "running", "file": "tests/test_add_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:38:02.639515+00:00", "test_id": "T60", "status": "green", "file": "tests/test_add_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:38:02.833603+00:00", "test_id": "T65", "status": "running", "file": "tests/test_add_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:38:03.969017+00:00", "test_id": "T65", "status": "green", "file": "tests/test_add_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:38:04.170539+00:00", "test_id": "T69", "status": "running", "file": "tests/test_add_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:38:04.749911+00:00", "test_id": "T69", "status": "green", "file": "tests/test_add_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:38:04.964928+00:00", "test_id": "T73", "status": "running", "file": "tests/test_add_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:38:05.746253+00:00", "test_id": "T73", "status": "green", "file": "tests/test_add_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:38:05.942024+00:00", "test_id": "T61", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:38:06.187076+00:00", "test_id": "T61", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:38:06.380080+00:00", "test_id": "T64", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:38:06.570254+00:00", "test_id": "T64", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:38:06.762798+00:00", "test_id": "T65", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:38:07.257426+00:00", "test_id": "T65", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:38:07.455934+00:00", "test_id": "T66", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:38:07.893747+00:00", "test_id": "T66", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:38:08.087797+00:00", "test_id": "T73", "status": "running", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:38:08.090297+00:00", "test_id": "T73", "status": "green", "file": "tests/test_open_meeting_fitness.py", "kind": "behavior"}
+{"ts":"2026-12-27T07:38:34.556Z","test_id":"T54","status":"green","file":"client/tests/components/ActionTable.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:38:34.557Z","test_id":"T59","status":"green","file":"client/tests/components/ActionTable.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:38:34.558Z","test_id":"T62","status":"green","file":"client/tests/components/ActionTable.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:38:34.558Z","test_id":"T67","status":"green","file":"client/tests/components/ActionTable.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:38:34.558Z","test_id":"T61","status":"green","file":"client/tests/components/AddActionForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:38:34.558Z","test_id":"T62","status":"green","file":"client/tests/components/AddActionForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:38:34.558Z","test_id":"T66","status":"green","file":"client/tests/components/AddActionForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:38:34.559Z","test_id":"T70","status":"green","file":"client/tests/components/AddActionForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:38:34.559Z","test_id":"T74","status":"green","file":"client/tests/components/AddActionForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:38:34.559Z","test_id":"T77","status":"green","file":"client/tests/components/AddActionForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:38:34.560Z","test_id":"T5","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:38:34.560Z","test_id":"T6","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:38:34.560Z","test_id":"T12","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:38:34.560Z","test_id":"T13","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:38:34.560Z","test_id":"T18","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:38:34.560Z","test_id":"T19","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:38:34.561Z","test_id":"T26","status":"green","file":"client/tests/components/CreateMeetingForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:38:34.561Z","test_id":"T53","status":"green","file":"client/tests/components/MeetingDetailPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:38:34.561Z","test_id":"T68","status":"green","file":"client/tests/components/MeetingDetailPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:38:34.561Z","test_id":"T74","status":"green","file":"client/tests/components/MeetingDetailPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:38:34.561Z","test_id":"T33","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:38:34.561Z","test_id":"T34","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:38:34.561Z","test_id":"T39","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:38:34.562Z","test_id":"T40","status":"green","file":"client/tests/components/MeetingsPage.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:38:46.718Z","test_id":"T75","status":"running","file":"client/tests/e2e/add-action-bad-due.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:38:49.485Z","test_id":"T75","status":"green","file":"client/tests/e2e/add-action-bad-due.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:38:49.490Z","test_id":"T76","status":"running","file":"client/tests/e2e/add-action-bad-due.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:38:52.284Z","test_id":"T76","status":"green","file":"client/tests/e2e/add-action-bad-due.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:38:52.288Z","test_id":"T71","status":"running","file":"client/tests/e2e/add-action-missing-owner.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:38:53.807Z","test_id":"T71","status":"green","file":"client/tests/e2e/add-action-missing-owner.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:38:53.808Z","test_id":"T72","status":"running","file":"client/tests/e2e/add-action-missing-owner.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:38:56.121Z","test_id":"T72","status":"green","file":"client/tests/e2e/add-action-missing-owner.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:38:56.126Z","test_id":"T63","status":"running","file":"client/tests/e2e/add-action-owner-dropdown.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:38:57.623Z","test_id":"T63","status":"green","file":"client/tests/e2e/add-action-owner-dropdown.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:38:57.624Z","test_id":"T64","status":"running","file":"client/tests/e2e/add-action-owner-dropdown.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:38:59.127Z","test_id":"T64","status":"green","file":"client/tests/e2e/add-action-owner-dropdown.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:38:59.131Z","test_id":"T67","status":"running","file":"client/tests/e2e/add-action-submit.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:39:01.204Z","test_id":"T67","status":"green","file":"client/tests/e2e/add-action-submit.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:39:01.205Z","test_id":"T68","status":"running","file":"client/tests/e2e/add-action-submit.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:39:03.831Z","test_id":"T68","status":"green","file":"client/tests/e2e/add-action-submit.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:39:03.836Z","test_id":"T14","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:39:04.054Z","test_id":"T14","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:39:04.055Z","test_id":"T15","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:39:04.258Z","test_id":"T15","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:39:04.259Z","test_id":"T20","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:39:04.471Z","test_id":"T20","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:39:04.475Z","test_id":"T21","status":"running","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:39:04.686Z","test_id":"T21","status":"green","file":"client/tests/e2e/create-meeting-validation.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:39:04.691Z","test_id":"T7","status":"running","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:39:05.228Z","test_id":"T7","status":"green","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:39:05.230Z","test_id":"T8","status":"running","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:39:06.534Z","test_id":"T8","status":"green","file":"client/tests/e2e/create-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:39:06.644Z","test_id":"T35","status":"running","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:39:07.888Z","test_id":"T35","status":"green","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:39:07.889Z","test_id":"T36","status":"running","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:39:09.182Z","test_id":"T36","status":"green","file":"client/tests/e2e/list-meetings.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:39:09.185Z","test_id":"T55","status":"running","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:39:10.507Z","test_id":"T55","status":"green","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:39:10.508Z","test_id":"T69","status":"running","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:39:11.839Z","test_id":"T69","status":"green","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:39:11.839Z","test_id":"T70","status":"running","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:39:13.156Z","test_id":"T70","status":"green","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:39:13.157Z","test_id":"T71","status":"running","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:39:14.499Z","test_id":"T71","status":"green","file":"client/tests/e2e/open-meeting.spec.ts","kind":"client"}
+{"ts": "2026-12-27T07:39:55.211399+00:00", "test_id": "T27", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:39:57.221209+00:00", "test_id": "T27", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:39:57.586836+00:00", "test_id": "T28", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:39:58.754756+00:00", "test_id": "T28", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:39:59.108300+00:00", "test_id": "T29", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:39:59.924239+00:00", "test_id": "T29", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:00.191528+00:00", "test_id": "T37", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:01.322508+00:00", "test_id": "T37", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:01.588023+00:00", "test_id": "T39", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:02.516750+00:00", "test_id": "T39", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:02.753054+00:00", "test_id": "T40", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:03.620398+00:00", "test_id": "T40", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:03.900263+00:00", "test_id": "T41", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:05.014844+00:00", "test_id": "T41", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:05.345340+00:00", "test_id": "T43", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:06.251798+00:00", "test_id": "T43", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:06.499054+00:00", "test_id": "T44", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:07.408746+00:00", "test_id": "T44", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:07.626808+00:00", "test_id": "T45", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:08.695058+00:00", "test_id": "T45", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:08.916717+00:00", "test_id": "T47", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:09.864552+00:00", "test_id": "T47", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:10.161974+00:00", "test_id": "T49", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:11.322311+00:00", "test_id": "T49", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:11.583861+00:00", "test_id": "T50", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:13.117794+00:00", "test_id": "T50", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:13.504947+00:00", "test_id": "T56", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:14.473874+00:00", "test_id": "T56", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:14.692925+00:00", "test_id": "T57", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:15.731142+00:00", "test_id": "T57", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:16.020490+00:00", "test_id": "T58", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:17.027477+00:00", "test_id": "T58", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:17.347237+00:00", "test_id": "T60", "status": "running", "file": "tests/test_add_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:18.389797+00:00", "test_id": "T60", "status": "green", "file": "tests/test_add_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:18.660135+00:00", "test_id": "T65", "status": "running", "file": "tests/test_add_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:20.116915+00:00", "test_id": "T65", "status": "green", "file": "tests/test_add_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:20.457335+00:00", "test_id": "T69", "status": "running", "file": "tests/test_add_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:21.302621+00:00", "test_id": "T69", "status": "green", "file": "tests/test_add_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:21.517645+00:00", "test_id": "T73", "status": "running", "file": "tests/test_add_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:22.473534+00:00", "test_id": "T73", "status": "green", "file": "tests/test_add_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:22.753651+00:00", "test_id": "T30", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:23.866955+00:00", "test_id": "T30", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:24.103150+00:00", "test_id": "T31", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:24.729390+00:00", "test_id": "T31", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:24.977391+00:00", "test_id": "T32", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:24.982107+00:00", "test_id": "T32", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:25.250503+00:00", "test_id": "T33", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:25.518107+00:00", "test_id": "T33", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:25.807451+00:00", "test_id": "T34", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:26.356378+00:00", "test_id": "T34", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:26.574859+00:00", "test_id": "T36", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:27.863062+00:00", "test_id": "T36", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:28.143361+00:00", "test_id": "T38", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:29.215067+00:00", "test_id": "T38", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:29.423632+00:00", "test_id": "T42", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:31.442716+00:00", "test_id": "T42", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:31.761966+00:00", "test_id": "T46", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:34.676673+00:00", "test_id": "T46", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:35.064798+00:00", "test_id": "T48", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:35.996103+00:00", "test_id": "T48", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:36.318332+00:00", "test_id": "T59", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:39.600106+00:00", "test_id": "T59", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:39.980435+00:00", "test_id": "T51", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:41.207889+00:00", "test_id": "T51", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:41.458862+00:00", "test_id": "T52", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:42.323006+00:00", "test_id": "T52", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:42.571757+00:00", "test_id": "T53", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:43.627252+00:00", "test_id": "T53", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:43.877237+00:00", "test_id": "T54", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:44.547417+00:00", "test_id": "T54", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:44.812146+00:00", "test_id": "T55", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:40:45.481725+00:00", "test_id": "T55", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts":"2026-12-27T07:41:00.702Z","test_id":"T61","status":"green","file":"client/tests/components/AddActionForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:41:00.704Z","test_id":"T62","status":"green","file":"client/tests/components/AddActionForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:41:00.704Z","test_id":"T66","status":"green","file":"client/tests/components/AddActionForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:41:00.704Z","test_id":"T70","status":"green","file":"client/tests/components/AddActionForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:41:00.705Z","test_id":"T74","status":"green","file":"client/tests/components/AddActionForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:41:00.705Z","test_id":"T77","status":"green","file":"client/tests/components/AddActionForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:41:12.294Z","test_id":"T75","status":"running","file":"client/tests/e2e/add-action-bad-due.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:41:15.880Z","test_id":"T75","status":"green","file":"client/tests/e2e/add-action-bad-due.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:41:15.884Z","test_id":"T76","status":"running","file":"client/tests/e2e/add-action-bad-due.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:41:18.536Z","test_id":"T76","status":"green","file":"client/tests/e2e/add-action-bad-due.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:41:18.540Z","test_id":"T71","status":"running","file":"client/tests/e2e/add-action-missing-owner.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:41:20.019Z","test_id":"T71","status":"green","file":"client/tests/e2e/add-action-missing-owner.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:41:20.021Z","test_id":"T72","status":"running","file":"client/tests/e2e/add-action-missing-owner.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:41:22.316Z","test_id":"T72","status":"green","file":"client/tests/e2e/add-action-missing-owner.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:41:22.321Z","test_id":"T63","status":"running","file":"client/tests/e2e/add-action-owner-dropdown.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:41:23.791Z","test_id":"T63","status":"green","file":"client/tests/e2e/add-action-owner-dropdown.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:41:23.793Z","test_id":"T64","status":"running","file":"client/tests/e2e/add-action-owner-dropdown.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:41:25.249Z","test_id":"T64","status":"green","file":"client/tests/e2e/add-action-owner-dropdown.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:41:25.253Z","test_id":"T67","status":"running","file":"client/tests/e2e/add-action-submit.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:41:27.302Z","test_id":"T67","status":"green","file":"client/tests/e2e/add-action-submit.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:41:27.303Z","test_id":"T68","status":"running","file":"client/tests/e2e/add-action-submit.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:41:29.853Z","test_id":"T68","status":"green","file":"client/tests/e2e/add-action-submit.spec.ts","kind":"client"}
+{"ts": "2026-12-27T07:42:29.783787+00:00", "test_id": "T27", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:31.194198+00:00", "test_id": "T27", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:31.461283+00:00", "test_id": "T28", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:32.352791+00:00", "test_id": "T28", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:32.563737+00:00", "test_id": "T29", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:33.234993+00:00", "test_id": "T29", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:33.442610+00:00", "test_id": "T37", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:34.380793+00:00", "test_id": "T37", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:34.599082+00:00", "test_id": "T39", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:35.474837+00:00", "test_id": "T39", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:35.687765+00:00", "test_id": "T40", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:36.743923+00:00", "test_id": "T40", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:36.948825+00:00", "test_id": "T41", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:37.972388+00:00", "test_id": "T41", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:38.180755+00:00", "test_id": "T43", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:39.237727+00:00", "test_id": "T43", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:39.496217+00:00", "test_id": "T44", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:40.535893+00:00", "test_id": "T44", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:40.790037+00:00", "test_id": "T45", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:41.728911+00:00", "test_id": "T45", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:41.953976+00:00", "test_id": "T47", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:42.923379+00:00", "test_id": "T47", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:43.220736+00:00", "test_id": "T49", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:44.288201+00:00", "test_id": "T49", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:44.520724+00:00", "test_id": "T50", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:46.095578+00:00", "test_id": "T50", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:46.327716+00:00", "test_id": "T56", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:47.271432+00:00", "test_id": "T56", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:47.519457+00:00", "test_id": "T57", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:48.625892+00:00", "test_id": "T57", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:48.985847+00:00", "test_id": "T58", "status": "running", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:50.116300+00:00", "test_id": "T58", "status": "green", "file": "tests/step_defs/test_create_action_item.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:50.339482+00:00", "test_id": "T60", "status": "running", "file": "tests/test_add_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:51.262819+00:00", "test_id": "T60", "status": "green", "file": "tests/test_add_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:51.490159+00:00", "test_id": "T65", "status": "running", "file": "tests/test_add_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:52.723723+00:00", "test_id": "T65", "status": "green", "file": "tests/test_add_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:53.019097+00:00", "test_id": "T69", "status": "running", "file": "tests/test_add_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:53.718264+00:00", "test_id": "T69", "status": "green", "file": "tests/test_add_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:54.017135+00:00", "test_id": "T73", "status": "running", "file": "tests/test_add_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:54.870194+00:00", "test_id": "T73", "status": "green", "file": "tests/test_add_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:55.129999+00:00", "test_id": "T30", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:56.079759+00:00", "test_id": "T30", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:56.415649+00:00", "test_id": "T31", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:56.940751+00:00", "test_id": "T31", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:57.159185+00:00", "test_id": "T32", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:57.168951+00:00", "test_id": "T32", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:57.384779+00:00", "test_id": "T33", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:57.718390+00:00", "test_id": "T33", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:57.925970+00:00", "test_id": "T34", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:58.427657+00:00", "test_id": "T34", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:58.629791+00:00", "test_id": "T36", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:59.765856+00:00", "test_id": "T36", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:42:59.985309+00:00", "test_id": "T38", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:43:00.872675+00:00", "test_id": "T38", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:43:01.069278+00:00", "test_id": "T42", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:43:02.906980+00:00", "test_id": "T42", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:43:03.311248+00:00", "test_id": "T46", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:43:06.075284+00:00", "test_id": "T46", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:43:06.392297+00:00", "test_id": "T48", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:43:07.404886+00:00", "test_id": "T48", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:43:07.714469+00:00", "test_id": "T59", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:43:10.662381+00:00", "test_id": "T59", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:43:11.021678+00:00", "test_id": "T51", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:43:12.255923+00:00", "test_id": "T51", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:43:12.513812+00:00", "test_id": "T52", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:43:13.605268+00:00", "test_id": "T52", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:43:13.895192+00:00", "test_id": "T53", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:43:15.140670+00:00", "test_id": "T53", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:43:15.432014+00:00", "test_id": "T54", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:43:16.209827+00:00", "test_id": "T54", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:43:16.490518+00:00", "test_id": "T55", "status": "running", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts": "2026-12-27T07:43:17.231910+00:00", "test_id": "T55", "status": "green", "file": "tests/test_create_action_fitness.py", "kind": "behavior"}
+{"ts":"2026-12-27T07:43:37.403Z","test_id":"T61","status":"green","file":"client/tests/components/AddActionForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:43:37.406Z","test_id":"T62","status":"green","file":"client/tests/components/AddActionForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:43:37.407Z","test_id":"T66","status":"green","file":"client/tests/components/AddActionForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:43:37.407Z","test_id":"T70","status":"green","file":"client/tests/components/AddActionForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:43:37.408Z","test_id":"T74","status":"green","file":"client/tests/components/AddActionForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:43:37.408Z","test_id":"T77","status":"green","file":"client/tests/components/AddActionForm.test.tsx","kind":"client"}
+{"ts":"2026-12-27T07:43:51.725Z","test_id":"T75","status":"running","file":"client/tests/e2e/add-action-bad-due.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:43:58.804Z","test_id":"T75","status":"green","file":"client/tests/e2e/add-action-bad-due.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:43:58.809Z","test_id":"T76","status":"running","file":"client/tests/e2e/add-action-bad-due.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:44:01.455Z","test_id":"T76","status":"green","file":"client/tests/e2e/add-action-bad-due.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:44:01.462Z","test_id":"T71","status":"running","file":"client/tests/e2e/add-action-missing-owner.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:44:03.038Z","test_id":"T71","status":"green","file":"client/tests/e2e/add-action-missing-owner.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:44:03.039Z","test_id":"T72","status":"running","file":"client/tests/e2e/add-action-missing-owner.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:44:05.351Z","test_id":"T72","status":"green","file":"client/tests/e2e/add-action-missing-owner.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:44:05.355Z","test_id":"T63","status":"running","file":"client/tests/e2e/add-action-owner-dropdown.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:44:06.809Z","test_id":"T63","status":"green","file":"client/tests/e2e/add-action-owner-dropdown.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:44:06.810Z","test_id":"T64","status":"running","file":"client/tests/e2e/add-action-owner-dropdown.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:44:08.337Z","test_id":"T64","status":"green","file":"client/tests/e2e/add-action-owner-dropdown.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:44:08.341Z","test_id":"T67","status":"running","file":"client/tests/e2e/add-action-submit.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:44:10.626Z","test_id":"T67","status":"green","file":"client/tests/e2e/add-action-submit.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:44:10.628Z","test_id":"T68","status":"running","file":"client/tests/e2e/add-action-submit.spec.ts","kind":"client"}
+{"ts":"2026-12-27T07:44:13.176Z","test_id":"T68","status":"green","file":"client/tests/e2e/add-action-submit.spec.ts","kind":"client"}

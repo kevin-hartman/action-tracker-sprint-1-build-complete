@@ -1,0 +1,15 @@
+{
+  "ordinal": 89,
+  "step": 0,
+  "label": "gate-promote",
+  "kind": "approve-promote-gate",
+  "action": {
+    "kind": "approve-promote-gate"
+  },
+  "produced": [
+    ".consort/features/F4-edit/gates.json",
+    ".consort/selection-log.md"
+  ],
+  "deleted": [],
+  "snapshotted": false
+}
