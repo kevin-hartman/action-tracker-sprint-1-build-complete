@@ -1,4 +1,4 @@
-import { getJson, postJson } from "./client";
+import { getJson, patchJson, postJson } from "./client";
 
 export interface Meeting {
   id: string;
@@ -48,4 +48,10 @@ export interface CreatedAction extends ActionItem {
 
 export function createAction(meetingId: string, input: NewAction): Promise<CreatedAction> {
   return postJson<CreatedAction>(`/api/meetings/${encodeURIComponent(meetingId)}/actions`, input);
+}
+
+export const ACTION_STATUSES = ["open", "in progress", "done"] as const;
+
+export function setActionStatus(actionId: string, status: string): Promise<CreatedAction> {
+  return patchJson<CreatedAction>(`/api/actions/${encodeURIComponent(actionId)}`, { status });
 }

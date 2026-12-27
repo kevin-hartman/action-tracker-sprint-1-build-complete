@@ -11,3 +11,8 @@ Append-only record of HITL gate decisions, experiment plans, and promote/synthes
 - **Approved by:** human-proxy
 - **Artifact hashes:**
   - `deploy-evidence.json`: `sha256:3ce7fb51dfba464c981d8623a36500cc7974c5ddc72ba6c79ef51132ae28e7a5`
+
+## 2026-12-27T08:27:39.429Z – Approve deploy for F3-status
+- **Approved by:** human-proxy
+- **Artifact hashes:**
+  - `deploy-evidence.json`: `sha256:3c1d44a70944cf65c63dea174e718e8b89daa26f3db39c161102d9701cdbbcdd`

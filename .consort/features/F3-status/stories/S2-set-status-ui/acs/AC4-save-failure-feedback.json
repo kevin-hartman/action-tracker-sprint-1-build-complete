@@ -1,0 +1,20 @@
+{
+  "id": "AC4-save-failure-feedback",
+  "given": "a meeting page listing an action item with saved status open, and the status save will fail",
+  "when": "the user changes the item's status to done",
+  "then": "a clear error message is shown and the item's displayed status remains open, matching what is actually saved",
+  "status": "passing",
+  "independence": {
+    "distinct_from_prior": true,
+    "rationale": "Covers the failed-save path: error feedback and reverting to the saved status; the prior ACs only cover successful saves."
+  },
+  "layer": "E2E",
+  "architectural_notes": "E2E-layer UI outcome realized client-side: on a non-2xx EP1 response the status hook keeps the last saved value, reverts status-select + action-status, and shows toast-error (role=alert). Covered by component tests rendering an error response plus S1's real-branch API test that a failed commit returns {error} and leaves the row unchanged (PI1, NFR11).",
+  "ui_seams": [
+    "status-select",
+    "action-status",
+    "toast-error"
+  ],
+  "api_contract_id": "EP1-set-action-status",
+  "e2e_exempt_reason": "a server save failure cannot be induced against the shared live deployment without mocking the PATCH endpoint (forbidden)"
+}

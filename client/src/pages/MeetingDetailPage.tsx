@@ -1,3 +1,4 @@
+import { useCallback, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { ActionTable } from "../components/ActionTable";
 import { AddActionForm } from "../components/AddActionForm";
@@ -6,6 +7,8 @@ import { useMeeting } from "../hooks/useMeeting";
 export function MeetingDetailPage() {
   const { id = "" } = useParams();
   const state = useMeeting(id);
+  const [statusSaves, setStatusSaves] = useState(0);
+  const onStatusSaved = useCallback(() => setStatusSaves((n) => n + 1), []);
 
   return (
     <main className="page">
@@ -34,13 +37,13 @@ export function MeetingDetailPage() {
               {state.meeting.date}
             </span>
           </header>
-          <AddActionForm meetingId={state.meeting.id} onAdded={state.reload} />
+          <AddActionForm meetingId={state.meeting.id} onAdded={state.reload} dismissSignal={statusSaves} />
           {state.meeting.actions.length === 0 ? (
             <div className="empty-state" data-testid="actions-empty">
               <p className="empty-state__title">No actions in this meeting yet</p>
             </div>
           ) : (
-            <ActionTable actions={state.meeting.actions} />
+            <ActionTable actions={state.meeting.actions} onStatusSaved={onStatusSaved} />
           )}
         </>
       )}

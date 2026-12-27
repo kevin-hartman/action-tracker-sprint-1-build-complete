@@ -1,14 +1,12 @@
 import type { ActionItem } from "../api/meetings";
+import { ActionRow } from "./ActionRow";
 
-function statusClass(status: string): string {
-  return `badge badge--${status.replace(/[\s_]+/g, "-")}`;
+export interface ActionTableProps {
+  actions: ActionItem[];
+  onStatusSaved?: () => void;
 }
 
-function Muted({ children }: { children: string }) {
-  return <span className="muted-value">{children}</span>;
-}
-
-export function ActionTable({ actions }: { actions: ActionItem[] }) {
+export function ActionTable({ actions, onStatusSaved }: ActionTableProps) {
   return (
     <table className="action-table" data-testid="action-table">
       <thead>
@@ -21,16 +19,7 @@ export function ActionTable({ actions }: { actions: ActionItem[] }) {
       </thead>
       <tbody>
         {actions.map((a) => (
-          <tr key={a.id} data-testid="action-row">
-            <td data-testid="action-title">{a.title}</td>
-            <td data-testid="action-owner">{a.owner_name ?? <Muted>Unassigned</Muted>}</td>
-            <td className="action-table__date" data-testid="action-due">
-              {a.due_date ?? <Muted>No due date</Muted>}
-            </td>
-            <td data-testid="action-status">
-              <span className={statusClass(a.status)}>{a.status}</span>
-            </td>
-          </tr>
+          <ActionRow key={a.id} action={a} onStatusSaved={onStatusSaved} />
         ))}
       </tbody>
     </table>

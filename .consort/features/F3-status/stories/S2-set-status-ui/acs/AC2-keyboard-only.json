@@ -1,0 +1,19 @@
+{
+  "id": "AC2-keyboard-only",
+  "given": "a meeting page listing an action item with status open",
+  "when": "the user, using only the keyboard (no pointer), moves focus to the item's status control and selects in progress",
+  "then": "the item's status is saved as in progress",
+  "status": "passing",
+  "independence": {
+    "distinct_from_prior": true,
+    "rationale": "Requires the control to be reachable and operable by keyboard alone; a pointer-only control passes AC1 but fails this."
+  },
+  "layer": "E2E",
+  "architectural_notes": "E2E: keyboard operability is realized by using a native <select> (accessible name 'Status for <title>') in the meeting-page action table, so Tab focus + Arrow/typeahead selection fires change and the same EP1 PATCH path. Playwright drives it with keyboard only and asserts the saved value after reload; accessibility is a client presentation concern with no server changes.",
+  "ui_seams": [
+    "status-select",
+    "action-status",
+    "toast-success"
+  ],
+  "api_contract_id": "EP1-set-action-status"
+}

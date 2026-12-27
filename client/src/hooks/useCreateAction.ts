@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useCallback, useState } from "react";
 import { ApiError } from "../api/client";
 import { createAction, type CreatedAction, type NewAction } from "../api/meetings";
 
@@ -11,6 +11,7 @@ export interface CreateActionState {
   saveError: string | null;
   created: CreatedAction | null;
   submit: (input: NewAction) => Promise<CreatedAction | null>;
+  dismiss: () => void;
 }
 
 const SAVE_FAILED = "Could not add the action item. Please try again.";
@@ -48,5 +49,7 @@ export function useCreateAction(meetingId: string): CreateActionState {
     }
   }
 
-  return { saving, fieldErrors, saveError, created, submit };
+  const dismiss = useCallback(() => setCreated(null), []);
+
+  return { saving, fieldErrors, saveError, created, submit, dismiss };
 }

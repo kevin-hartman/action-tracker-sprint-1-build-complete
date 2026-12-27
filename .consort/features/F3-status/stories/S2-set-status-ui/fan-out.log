@@ -1,0 +1,10 @@
+[fan-out] multi mode: behavior, fitness, client, component + assembler (story S2-set-status-ui); ACs: AC1-change-status-on-meeting-page, AC2-keyboard-only, AC3-text-status-labels, AC4-save-failure-feedback
+[fan-out] full derive (all 4 AC(s))
+[fan-out] behavior ok in 22.6s (sonnet, attempt 1, 0 item(s))
+[fan-out] component ok in 32.6s (sonnet, attempt 1, 8 item(s))
+[fan-out] fitness ok in 32.7s (sonnet, attempt 1, 1 item(s))
+[fan-out] client ok in 37.4s (sonnet, attempt 1, 3 item(s))
+[fan-out] analyst phase (parallel, 4) 37.4s — slices: behavior=0, fitness=1, client=3, component=8
+[fan-out] deterministic assembler: 12 slice item(s) → 12 ordered item(s) (T26+)
+[fan-out] wrote 12 ordered items (fitness=1, component=8, client=3) → /Users/kevin.hartman/.consort/lanes/action-tracker-p6-claude-ecfd3f74/consort-lane-f3-status/.consort/features/F3-status/stories/S2-set-status-ui/analyst-ordered.json
+[fan-out] TOTAL 37.4s across 1 coverage pass(es) (4 parallel analyst(s) + assembler per pass)

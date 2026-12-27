@@ -6,12 +6,14 @@ from fastapi import FastAPI, HTTPException
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 
+from app.routes.actions import router as actions_router
 from app.routes.meetings import router as meetings_router
 from app.routes.people import router as people_router
 
 app = FastAPI(title="action-tracker-p6-claude", version="0.1.0")
 app.include_router(meetings_router)
 app.include_router(people_router)
+app.include_router(actions_router)
 
 
 @app.get("/health")

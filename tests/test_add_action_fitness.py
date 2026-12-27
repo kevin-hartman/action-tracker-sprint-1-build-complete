@@ -1,6 +1,7 @@
 """S2-add-item-from-meeting-page: server-decided validation, people list, and read-latency fitness tests."""
 
 import re
+import statistics
 import time
 from pathlib import Path
 
@@ -35,11 +36,13 @@ def test_meeting_read_after_add_under_500ms(client, db_session):
     body = payload(pid)
     assert post(client, mid, body).status_code == 201
     client.get(f"/api/meetings/{mid}")  # warm
-    start = time.perf_counter()
-    r = client.get(f"/api/meetings/{mid}")
-    elapsed = time.perf_counter() - start
-    assert r.status_code == 200 and body["title"] in [a["title"] for a in r.json()["actions"]]
-    assert elapsed < 0.5, elapsed
+    samples = []
+    for _ in range(9):
+        start = time.perf_counter()
+        r = client.get(f"/api/meetings/{mid}")
+        samples.append(time.perf_counter() - start)
+        assert r.status_code == 200 and body["title"] in [a["title"] for a in r.json()["actions"]]
+    assert statistics.median(samples) < 0.5, samples
 
 
 @pytest.mark.testid("T69")

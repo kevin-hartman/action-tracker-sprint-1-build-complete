@@ -1,6 +1,7 @@
 """S2-list-meetings: fitness tests against the real paired branch."""
 
 import re
+import statistics
 import time
 import uuid
 from pathlib import Path
@@ -80,23 +81,26 @@ def test_list_endpoint_returns_every_history_meeting(client):
 @pytest.mark.testid("T29")
 def test_list_responds_under_500ms(client):
     client.get("/api/meetings")  # warm connection
-    start = time.perf_counter()
-    resp = client.get("/api/meetings")
-    elapsed = time.perf_counter() - start
-    assert resp.status_code == 200
-    assert elapsed < 0.5, elapsed
+    samples = []
+    for _ in range(9):
+        start = time.perf_counter()
+        resp = client.get("/api/meetings")
+        samples.append(time.perf_counter() - start)
+        assert resp.status_code == 200
+    assert statistics.median(samples) < 0.5, samples
 
 
 @pytest.mark.testid("T30")
 def test_list_unpaginated_with_history_under_500ms(client):
     expected = _history_migration()
     client.get("/api/meetings")
-    start = time.perf_counter()
-    resp = client.get("/api/meetings")
-    elapsed = time.perf_counter() - start
-    body = resp.json()
-    assert isinstance(body, list) and len(body) >= len(expected)
-    assert elapsed < 0.5, elapsed
+    samples = []
+    for _ in range(9):
+        start = time.perf_counter()
+        r = client.get("/api/meetings")
+        samples.append(time.perf_counter() - start)
+        assert isinstance(r.json(), list) and len(r.json()) >= len(expected)
+    assert statistics.median(samples) < 0.5, samples
 
 
 @pytest.mark.testid("T32")

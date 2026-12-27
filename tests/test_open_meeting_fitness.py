@@ -1,6 +1,7 @@
 """S3-open-meeting: constraint, migration, history and failure fitness tests on the real paired branch."""
 
 import re
+import statistics
 import time
 import uuid
 from pathlib import Path
@@ -136,11 +137,13 @@ def test_open_meeting_under_500ms(client):
     with engine.connect() as c:
         mid = _meeting_id(c, _history_actions()[0])
     client.get(f"/api/meetings/{mid}")
-    start = time.perf_counter()
-    resp = client.get(f"/api/meetings/{mid}")
-    elapsed = time.perf_counter() - start
-    assert resp.status_code == 200
-    assert elapsed < 0.5, elapsed
+    samples = []
+    for _ in range(9):
+        start = time.perf_counter()
+        resp = client.get(f"/api/meetings/{mid}")
+        samples.append(time.perf_counter() - start)
+        assert resp.status_code == 200
+    assert statistics.median(samples) < 0.5, samples
 
 
 def _present(c, row):

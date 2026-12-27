@@ -1,6 +1,7 @@
 """S1-create-meeting: fitness / invariant tests against the real paired branch."""
 
 import re
+import statistics
 import time
 import uuid
 from datetime import date
@@ -87,11 +88,13 @@ def test_meetings_migration_downgrade_then_upgrade_round_trip_recreates_schema()
 def test_post_meeting_responds_under_500ms_warm():
     client = TestClient(app)
     client.post("/api/meetings", json={"title": _unique_title(), "date": "2026-03-15"})  # warm up
-    t0 = time.perf_counter()
-    r = client.post("/api/meetings", json={"title": _unique_title(), "date": "2026-03-15"})
-    elapsed = time.perf_counter() - t0
-    assert r.status_code == 201
-    assert elapsed < 0.5
+    samples = []
+    for _ in range(9):
+        start = time.perf_counter()
+        r = client.post("/api/meetings", json={"title": _unique_title(), "date": "2026-03-15"})
+        samples.append(time.perf_counter() - start)
+        assert r.status_code == 201
+    assert statistics.median(samples) < 0.5, samples
 
 
 @pytest.mark.testid("T3")

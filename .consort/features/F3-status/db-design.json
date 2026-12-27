@@ -1,0 +1,12 @@
+{"feature_id":"F3-status","tables":[{"name":"action_items","columns":[
+{"name":"id","type":"uuid","nullable":false,"default":"gen_random_uuid()"},
+{"name":"meeting_id","type":"uuid","nullable":false},
+{"name":"title","type":"text","nullable":false},
+{"name":"owner_id","type":"uuid","nullable":true},
+{"name":"due_date","type":"date","nullable":true},
+{"name":"status","type":"text","nullable":false,"default":"'open'","description":"Inherited; the only column F3 writes."}],
+"primary_key":["id"],
+"foreign_keys":[{"columns":["meeting_id"],"references_table":"meetings","references_columns":["id"],"on_delete":"cascade"}],
+"checks":[{"name":"ck_action_items_status","expression":"status IN ('open', 'in progress', 'done')"}],
+"indexes":[{"name":"ix_action_items_meeting_id","columns":["meeting_id"],"description":"Inherited from F2."}]}],
+"schema_changes":[],"realizes_invariants":["PI1-status-update-atomic"],"addresses_access_patterns":[]}

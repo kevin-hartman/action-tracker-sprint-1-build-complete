@@ -1,0 +1,16 @@
+{
+  "id": "AC1-change-status-on-meeting-page",
+  "given": "a meeting page listing an action item whose saved status is done",
+  "when": "the user sets that item's status to open using the page's status control",
+  "then": "the change is saved, and after reloading the meeting page the item is still in open status",
+  "status": "passing",
+  "layer": "E2E",
+  "architectural_notes": "E2E client<->server round-trip: the per-row native status-select in client/src/components (via a hooks/api setStatus call) PATCHes EP1 /api/actions/{id}, handled by app/routes/actions.py -> ActionService.set_status -> ActionRepository.update_status (PI1). Persistence is verified by a Playwright reload of /meetings/:id re-reading inherited GET /api/meetings/{id}; the test seeds its own action via the add-action form so it owns its state.",
+  "ui_seams": [
+    "action-row",
+    "status-select",
+    "action-status",
+    "toast-success"
+  ],
+  "api_contract_id": "EP1-set-action-status"
+}

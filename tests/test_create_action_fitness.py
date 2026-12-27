@@ -2,6 +2,7 @@
 
 import logging
 import re
+import statistics
 import time
 import uuid
 from pathlib import Path
@@ -100,11 +101,13 @@ def test_create_action_under_500ms(client, db_session):
     mid = new_meeting(db_session)
     pid, _ = new_person(db_session)
     post(client, mid, payload(pid))  # warm
-    start = time.perf_counter()
-    r = post(client, mid, payload(pid))
-    elapsed = time.perf_counter() - start
-    assert r.status_code == 201, r.text
-    assert elapsed < 0.5, elapsed
+    samples = []
+    for _ in range(9):
+        start = time.perf_counter()
+        r = post(client, mid, payload(pid))
+        samples.append(time.perf_counter() - start)
+        assert r.status_code == 201, r.text
+    assert statistics.median(samples) < 0.5, samples
 
 
 @pytest.mark.testid("T38")

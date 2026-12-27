@@ -1,0 +1,1 @@
+{"id":"S1-set-status-api","asA":"team member","iWantTo":"set an action item's status to open, in progress or done in any direction via the API, with invalid values rejected","soThat":"the saved status is always valid and imported items keep their owner and due date"}

@@ -1,4 +1,4 @@
-import { useState, type FormEvent } from "react";
+import { useEffect, useState, type FormEvent } from "react";
 import type { CreatedAction } from "../api/meetings";
 import { useCreateAction } from "../hooks/useCreateAction";
 import { usePeople } from "../hooks/usePeople";
@@ -6,6 +6,8 @@ import { usePeople } from "../hooks/usePeople";
 export interface AddActionFormProps {
   meetingId: string;
   onAdded: (action: CreatedAction) => void;
+  /** Bumped when another action on the page gives feedback, so this form's toast steps aside. */
+  dismissSignal?: number;
 }
 
 function FieldError({ id, message }: { id: string; message?: string }) {
@@ -20,12 +22,16 @@ function FieldError({ id, message }: { id: string; message?: string }) {
 const describedBy = (id: string, message?: string) => (message ? id : undefined);
 const invalid = (message?: string) => (message ? "true" : undefined);
 
-export function AddActionForm({ meetingId, onAdded }: AddActionFormProps) {
+export function AddActionForm({ meetingId, onAdded, dismissSignal = 0 }: AddActionFormProps) {
   const [title, setTitle] = useState("");
   const [ownerId, setOwnerId] = useState("");
   const [dueDate, setDueDate] = useState("");
   const { people, error: peopleError } = usePeople();
   const create = useCreateAction(meetingId);
+  const { dismiss } = create;
+  useEffect(() => {
+    if (dismissSignal) dismiss();
+  }, [dismissSignal, dismiss]);
   const { title: titleError, owner_id: ownerError, due_date: dueError } = create.fieldErrors;
 
   async function onSubmit(e: FormEvent) {
