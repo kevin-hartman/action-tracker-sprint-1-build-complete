@@ -9,6 +9,7 @@ from sqlalchemy.orm import Session
 from app.repositories.meeting_repository import MeetingRepository
 from app.repositories.session import get_session
 from app.services.common import (
+    ActionView,
     ListFailedError,
     MeetingNotFoundError,
     OpenFailedError,
@@ -43,20 +44,6 @@ class MeetingView:
     @classmethod
     def of(cls, meeting) -> "MeetingView":
         return cls(id=str(meeting.id), title=meeting.title, date=meeting.meeting_date.isoformat())
-
-
-@dataclass(frozen=True)
-class ActionView:
-    id: str
-    title: str
-    owner_name: str | None
-    due_date: str | None
-    status: str
-
-    @classmethod
-    def of(cls, action, owner_name: str | None) -> "ActionView":
-        due = action.due_date.isoformat() if action.due_date else None
-        return cls(id=str(action.id), title=action.title, owner_name=owner_name, due_date=due, status=action.status)
 
 
 @dataclass(frozen=True)

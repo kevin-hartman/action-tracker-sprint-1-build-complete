@@ -1,0 +1,13 @@
+[
+{"id":"bhv-1","description":"PUT /api/actions/{id} on an imported action with no owner, sending a current person's id as owner_id, returns 200 with that owner_id and the person's owner_name","ac_id":"AC3-assign-owner-to-unowned-imported-item","status":"pending","kind":"behavior"},
+{"id":"bhv-2","description":"After assigning a current person to an unowned imported action, a fresh GET of the meeting's actions shows that owner on the item","ac_id":"AC3-assign-owner-to-unowned-imported-item","status":"pending","kind":"behavior"},
+{"id":"bhv-3","description":"Assigning a current person to an unowned imported action changes only owner_id; title, due_date, status and meeting_id read back unchanged","ac_id":"AC3-assign-owner-to-unowned-imported-item","status":"pending","kind":"behavior"},
+{"id":"bhv-4","description":"PUT on an action whose owner has departed, resubmitting the same owner_id unchanged, returns 200 and the departed owner_id is preserved on reload","ac_id":"AC3-assign-owner-to-unowned-imported-item","status":"pending","kind":"behavior"},
+{"id":"bhv-5","description":"PUT assigning a departed person as owner on an unowned imported action returns 422 with an error naming owner_id","ac_id":"AC3-assign-owner-to-unowned-imported-item","status":"pending","kind":"behavior"},
+{"id":"bhv-6","description":"PUT assigning an unknown person id as owner on an unowned imported action returns 422 with an error naming owner_id","ac_id":"AC3-assign-owner-to-unowned-imported-item","status":"pending","kind":"behavior"},
+{"id":"bhv-7","description":"After a rejected assignment to a departed or unknown person on the unowned item, the item's stored owner is still null on reload","ac_id":"AC3-assign-owner-to-unowned-imported-item","status":"pending","kind":"behavior"},
+{"id":"bhv-8","description":"PUT switching a departed-owner action to a different departed person returns 422 with an error naming owner_id","ac_id":"AC3-assign-owner-to-unowned-imported-item","status":"pending","kind":"behavior"},
+{"id":"bhv-9","description":"PUT switching a departed-owner action to an unknown person id returns 422 with an error naming owner_id","ac_id":"AC3-assign-owner-to-unowned-imported-item","status":"pending","kind":"behavior"},
+{"id":"bhv-10","description":"After a rejected switch on the departed-owner item, the item's stored owner is still the original departed owner on reload","ac_id":"AC3-assign-owner-to-unowned-imported-item","status":"pending","kind":"behavior"},
+{"id":"bhv-11","description":"PUT with a malformed non-uuid owner_id returns 422 with an error naming owner_id","ac_id":"AC3-assign-owner-to-unowned-imported-item","status":"pending","kind":"behavior"}
+]

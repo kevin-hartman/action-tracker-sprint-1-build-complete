@@ -1,0 +1,21 @@
+{
+  "id": "AC2-reassigned-owner-persists-after-reload",
+  "given": "an action item owned by one person, open in the edit form",
+  "when": "the participant picks a different owner from the dropdown, saves, and reloads the page",
+  "then": "the meeting page shows the item with the new owner, both immediately after saving and after the reload",
+  "status": "passing",
+  "independence": {
+    "distinct_from_prior": true,
+    "rationale": "Covers saving a changed owner; AC1 only renders the dropdown and stays green without any reassignment."
+  },
+  "layer": "E2E",
+  "ui_seams": [
+    "edit-owner-select",
+    "edit-action-save",
+    "toast-success",
+    "action-row",
+    "action-owner"
+  ],
+  "api_contract_id": "EP1-edit-action",
+  "architectural_notes": "Layer E2E, placed per the project architecture canon established by F1-meetings. Inherits the project NFR posture (data-integrity, testing, layering, performance, scalability, config-in-env, observability, operability, resilience). Projected deterministically (no novel cross-cutting concern); the design gate + layering fitness are the backstop."
+}

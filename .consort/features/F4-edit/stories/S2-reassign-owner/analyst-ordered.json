@@ -1,0 +1,168 @@
+{
+  "items": [
+    {
+      "id": "T31",
+      "description": "Rendering the edit form for an action item owned by a current person shows edit-owner-select with that person pre-selected and the same current-people options as action-owner-select plus an empty Unassigned option, with no departed person offered",
+      "ac_id": "AC1-edit-form-owner-dropdown",
+      "status": "pending",
+      "kind": "component",
+      "scenario_file": "client/tests/components/EditActionForm.owner.test.tsx"
+    },
+    {
+      "id": "T32",
+      "description": "Rendering the edit form for an imported action item with a null owner shows edit-owner-select with the empty Unassigned option pre-selected",
+      "ac_id": "AC1-edit-form-owner-dropdown",
+      "status": "pending",
+      "kind": "component",
+      "scenario_file": "client/tests/components/EditActionForm.owner.test.tsx"
+    },
+    {
+      "id": "T33",
+      "description": "Rendering the edit form for an action item whose owner has departed shows edit-owner-select with that one departed owner as a pre-selected extra option labeled with the name and (departed)",
+      "ac_id": "AC1-edit-form-owner-dropdown",
+      "status": "pending",
+      "kind": "component",
+      "scenario_file": "client/tests/components/EditActionForm.owner.test.tsx"
+    },
+    {
+      "id": "T34",
+      "description": "Playwright e2e (client/tests/e2e/reassign-owner-dropdown.spec.ts) navigates the real app to /meetings/:id, clicks edit-action-button on an owned item whose title carries a crypto.randomUUID() suffix, and sees edit-action-form with edit-owner-select pre-selected to the item's current owner",
+      "ac_id": "AC1-edit-form-owner-dropdown",
+      "scenario_file": "client/tests/e2e/reassign-owner-dropdown.spec.ts",
+      "status": "pending",
+      "kind": "client"
+    },
+    {
+      "id": "T35",
+      "description": "Playwright e2e (client/tests/e2e/reassign-owner-dropdown.spec.ts) at /meetings/:id shows edit-owner-select offering exactly the same people options as action-owner-select in the add-item form",
+      "ac_id": "AC1-edit-form-owner-dropdown",
+      "scenario_file": "client/tests/e2e/reassign-owner-dropdown.spec.ts",
+      "status": "pending",
+      "kind": "client"
+    },
+    {
+      "id": "T37",
+      "description": "Choosing a different current owner in edit-owner-select and saving the edit form against the real API renders action-owner with the new owner's name",
+      "ac_id": "AC2-reassigned-owner-persists-after-reload",
+      "status": "pending",
+      "kind": "component",
+      "scenario_file": "client/tests/components/EditActionForm.owner.test.tsx"
+    },
+    {
+      "id": "T38",
+      "description": "Playwright e2e (client/tests/e2e/reassign-owner-persists.spec.ts) at /meetings/:id picks a different person in edit-owner-select on a run-unique-titled item, clicks edit-action-save, and sees toast-success with action-owner showing the new name immediately",
+      "ac_id": "AC2-reassigned-owner-persists-after-reload",
+      "scenario_file": "client/tests/e2e/reassign-owner-persists.spec.ts",
+      "status": "pending",
+      "kind": "client"
+    },
+    {
+      "id": "T39",
+      "description": "Playwright e2e (client/tests/e2e/reassign-owner-persists.spec.ts) reloads /meetings/:id after the owner reassignment and sees the run-unique action-row's action-owner still showing the new name against the live DB",
+      "ac_id": "AC2-reassigned-owner-persists-after-reload",
+      "scenario_file": "client/tests/e2e/reassign-owner-persists.spec.ts",
+      "status": "pending",
+      "kind": "client"
+    },
+    {
+      "id": "T40",
+      "description": "PUT /api/actions/{id} on an imported action with no owner, sending a current person's id as owner_id, returns 200 with that owner_id and the person's owner_name",
+      "ac_id": "AC3-assign-owner-to-unowned-imported-item",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T41",
+      "description": "After assigning a current person to an unowned imported action, a fresh GET of the meeting's actions shows that owner on the item",
+      "ac_id": "AC3-assign-owner-to-unowned-imported-item",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T42",
+      "description": "Assigning a current person to an unowned imported action changes only owner_id; title, due_date, status and meeting_id read back unchanged",
+      "ac_id": "AC3-assign-owner-to-unowned-imported-item",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T43",
+      "description": "PUT on an action whose owner has departed, resubmitting the same owner_id unchanged, returns 200 and the departed owner_id is preserved on reload",
+      "ac_id": "AC3-assign-owner-to-unowned-imported-item",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T44",
+      "description": "PUT assigning a departed person as owner on an unowned imported action returns 422 with an error naming owner_id",
+      "ac_id": "AC3-assign-owner-to-unowned-imported-item",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T45",
+      "description": "PUT assigning an unknown person id as owner on an unowned imported action returns 422 with an error naming owner_id",
+      "ac_id": "AC3-assign-owner-to-unowned-imported-item",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T46",
+      "description": "After a rejected assignment to a departed or unknown person on the unowned item, the item's stored owner is still null on reload",
+      "ac_id": "AC3-assign-owner-to-unowned-imported-item",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T47",
+      "description": "PUT switching a departed-owner action to a different departed person returns 422 with an error naming owner_id",
+      "ac_id": "AC3-assign-owner-to-unowned-imported-item",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T48",
+      "description": "PUT switching a departed-owner action to an unknown person id returns 422 with an error naming owner_id",
+      "ac_id": "AC3-assign-owner-to-unowned-imported-item",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T49",
+      "description": "After a rejected switch on the departed-owner item, the item's stored owner is still the original departed owner on reload",
+      "ac_id": "AC3-assign-owner-to-unowned-imported-item",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T50",
+      "description": "PUT with a malformed non-uuid owner_id returns 422 with an error naming owner_id",
+      "ac_id": "AC3-assign-owner-to-unowned-imported-item",
+      "status": "pending",
+      "kind": "behavior"
+    },
+    {
+      "id": "T51",
+      "description": "After a PUT that changes only owner_id on an imported null-owner row, the row reads back from the branch database with the new owner_id and its prior title, due_date, status and meeting_id",
+      "ac_id": "AC3-assign-owner-to-unowned-imported-item",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR12-reassign-owner-only"
+    },
+    {
+      "id": "T52",
+      "description": "ActionService.edit called with its injected session and an owner_id of a departed or unknown person raises a validation error naming owner_id and never reaches the repository update write",
+      "ac_id": "AC3-assign-owner-to-unowned-imported-item",
+      "status": "pending",
+      "kind": "fitness"
+    },
+    {
+      "id": "T53",
+      "description": "Schema inspection on the branch after upgrade head shows no foreign key and no index on action_items.owner_id",
+      "ac_id": "AC3-assign-owner-to-unowned-imported-item",
+      "status": "pending",
+      "kind": "fitness",
+      "nfr_id": "NFR3-owner-column-unconstrained"
+    }
+  ]
+}

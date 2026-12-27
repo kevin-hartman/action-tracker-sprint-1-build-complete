@@ -1,0 +1,10 @@
+[fan-out] multi mode: behavior, fitness, client, component + assembler (story S1-edit-item-details); ACs: AC1-edit-form-prefilled, AC2-saved-edit-persists-after-reload, AC3-imported-item-edit-without-owner-or-due-date
+[fan-out] full derive (all 3 AC(s))
+[fan-out] client ok in 16.4s (sonnet, attempt 1, 4 item(s))
+[fan-out] behavior ok in 26.3s (sonnet, attempt 1, 6 item(s))
+[fan-out] component ok in 36.0s (sonnet, attempt 1, 6 item(s))
+[fan-out] fitness ok in 49.0s (sonnet, attempt 1, 17 item(s))
+[fan-out] analyst phase (parallel, 4) 49.0s — slices: behavior=6, fitness=17, client=4, component=6
+[fan-out] deterministic assembler: 33 slice item(s) → 30 ordered item(s) (T1+)
+[fan-out] wrote 30 ordered items (component=6, client=4, fitness=14, behavior=6) → /Users/kevin.hartman/.consort/lanes/action-tracker-p6-claude-ecfd3f74/consort-lane-f4-edit/.consort/features/F4-edit/stories/S1-edit-item-details/analyst-ordered.json
+[fan-out] TOTAL 49.0s across 1 coverage pass(es) (4 parallel analyst(s) + assembler per pass)

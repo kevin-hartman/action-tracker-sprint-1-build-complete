@@ -85,11 +85,78 @@
       "resolution_kind": "revised",
       "revised_artifact_sha": "0af5e5a92454c44cb752491e13aeb6e523cd3fe2",
       "revise_lap": "S2-add-item-from-meeting-page@2026-12-27T06:51:00.053Z#8"
+    },
+    {
+      "smell": "reflect-ia-defect",
+      "cycle_ids": [],
+      "detail": "reflection gate: ia.md (Edit action surface, F4 S1 states) says save → `PATCH /api/actions/:id`, but EP1-edit-action and the ACs/tests use `PUT /api/actions/{id}` (OD2 keeps F3's PATCH {status} unchanged). The IA must say PUT so the build does not reuse the F3 status PATCH.",
+      "story_id": "S1-edit-item-details",
+      "detected_at": "2026-12-27T08:38:02.503Z",
+      "resolution": "revised by human-proxy: full design re-run (ia gate)",
+      "resolution_kind": "revised",
+      "revised_artifact_sha": "f639858f79cac20e0faace2b65594ccc1f77c8a6",
+      "revise_lap": "S1-edit-item-details@2026-12-27T08:38:02.757Z#9"
+    },
+    {
+      "smell": "architect-canon-gap",
+      "cycle_ids": [],
+      "story_id": "S1-edit-item-details",
+      "detail": "Canon does not cover F4-edit/S1-edit-item-details: NFR category \"security\" is not in the canon posture; NFR category \"architecture\" is not in the canon posture. Route to the Architect to annotate the uncovered ACs + amend the canon.",
+      "detected_at": "2026-12-27T08:38:14.060Z",
+      "resolution": "revised by human-proxy: routed to architect-reviewer (architecture gate)",
+      "resolution_kind": "revised"
+    },
+    {
+      "smell": "reflect-spec-defect",
+      "cycle_ids": [],
+      "detail": "reflection gate: OD3 (resolved by this story) requires ActionService.edit to accept an owner_id equal to the row's existing owner_id even if that person has departed, while rejecting a reassignment TO a departed/unknown person. No AC states this server rule, and no test covers it: T34 is only a client pre-select check, and T45 (422) covers only a non-current owner on a null-owner row, which is outside AC3's 'then'. Add an AC (or extend AC3) covering 'save with unchanged departed owner_id is accepted and the owner is preserved', and 'reassign to departed/unknown is 422 naming owner_id', so T45 and an OD3 test have an AC anchor.",
+      "story_id": "S2-reassign-owner",
+      "detected_at": "2026-12-27T08:42:42.783Z",
+      "resolution": "revised by human-proxy: full design re-run (spec gate)",
+      "resolution_kind": "revised",
+      "revised_artifact_sha": "30347f5035468aacaff8232647fe3c45275c4f4f",
+      "revise_lap": "S2-reassign-owner@2026-12-27T08:42:43.066Z#11"
+    },
+    {
+      "smell": "reflect-ia-defect",
+      "cycle_ids": [],
+      "detail": "reflection gate: AC1 + OD3 + test T34 assert that edit-owner-select keeps a DEPARTED owner as an extra pre-selected option (so saving unchanged resubmits the same owner_id). The IA's F4 S2 surface (ia.md) says options are ONLY current people plus Unassigned and never names the departed-owner extra option or its labeling, so the control the IA defines cannot reach/render the asserted state. Add the departed-owner pre-selected option (and that no other departed person is offered) to the IA's edit-owner-select definition.",
+      "story_id": "S2-reassign-owner",
+      "detected_at": "2026-12-27T08:44:42.792Z",
+      "resolution": "revised by human-proxy: full design re-run (ia gate)",
+      "resolution_kind": "revised",
+      "revised_artifact_sha": "91883b0346e5a11793ab394de16956f91eb48626",
+      "revise_lap": "S2-reassign-owner@2026-12-27T08:44:43.041Z#12"
+    },
+    {
+      "smell": "reflect-testlist-defect",
+      "cycle_ids": [],
+      "story_id": "S2-reassign-owner",
+      "detail": "feature-wide invariant DISTINCTNESS (design-complete): S2-reassign-owner carries a fitness item for persistence invariant PI1-edit-update-atomic, which belongs to S1-edit-item-details (the earliest realizing story). DROP the PI1-edit-update-atomic fitness item(s) from S2-reassign-owner's test-list; a story must not re-test an invariant it does not realize (anchor by the realizing story, not AC keyword proximity; see test-strategy.md).",
+      "detected_at": "2026-12-27T08:48:21.460Z",
+      "resolution": "revised by human-proxy: full design re-run (test_list gate)",
+      "resolution_kind": "revised",
+      "revised_artifact_sha": "2f3d52d49faa63189aaffe4ee123755cb2473d66",
+      "revise_lap": "S2-reassign-owner@2026-12-27T08:48:21.769Z#14"
+    },
+    {
+      "smell": "reflect-testlist-defect",
+      "cycle_ids": [],
+      "story_id": "S3-reject-invalid-edit",
+      "detail": "feature-wide invariant DISTINCTNESS (design-complete): S3-reject-invalid-edit carries a fitness item for persistence invariant PI1-edit-update-atomic, which belongs to S1-edit-item-details (the earliest realizing story). DROP the PI1-edit-update-atomic fitness item(s) from S3-reject-invalid-edit's test-list; a story must not re-test an invariant it does not realize (anchor by the realizing story, not AC keyword proximity; see test-strategy.md).",
+      "detected_at": "2026-12-27T08:48:21.463Z",
+      "resolution": "revised by human-proxy: full design re-run (test_list gate)",
+      "resolution_kind": "revised",
+      "revised_artifact_sha": "a237ef38e07b98b1708b6606d59aeea39c8410ce",
+      "revise_lap": "S3-reject-invalid-edit@2026-12-27T08:48:21.989Z#14"
     }
   ],
   "reflect_revise_count": {
     "S1-create-meeting": 2,
     "S1-create-action-item": 0,
-    "S2-add-item-from-meeting-page": 1
+    "S2-add-item-from-meeting-page": 1,
+    "S1-edit-item-details": 1,
+    "S2-reassign-owner": 3,
+    "S3-reject-invalid-edit": 1
   }
 }

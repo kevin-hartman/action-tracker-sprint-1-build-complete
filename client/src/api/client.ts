@@ -88,26 +88,26 @@ export async function getJson<T>(path: string): Promise<T> {
 //     if (e instanceof ApiError && e.field) setFieldError(e.field, e.message);
 //     else setFormError(e instanceof Error ? e.message : String(e));
 //   }
-export async function postJson<T>(path: string, body: unknown): Promise<T> {
-  const res = await fetch(path, {
-    method: "POST",
-    headers: { "Content-Type": "application/json", Accept: "application/json" },
-    body: JSON.stringify(body),
-  });
-  if (!res.ok) {
-    throw await apiErrorFrom(res, `POST ${path} failed`);
-  }
-  return (await res.json()) as T;
+export function postJson<T>(path: string, body: unknown): Promise<T> {
+  return sendJson<T>("POST", path, body);
 }
 
-export async function patchJson<T>(path: string, body: unknown): Promise<T> {
+export function patchJson<T>(path: string, body: unknown): Promise<T> {
+  return sendJson<T>("PATCH", path, body);
+}
+
+export function putJson<T>(path: string, body: unknown): Promise<T> {
+  return sendJson<T>("PUT", path, body);
+}
+
+async function sendJson<T>(method: string, path: string, body: unknown): Promise<T> {
   const res = await fetch(path, {
-    method: "PATCH",
+    method,
     headers: { "Content-Type": "application/json", Accept: "application/json" },
     body: JSON.stringify(body),
   });
   if (!res.ok) {
-    throw await apiErrorFrom(res, `PATCH ${path} failed`);
+    throw await apiErrorFrom(res, `${method} ${path} failed`);
   }
   return (await res.json()) as T;
 }

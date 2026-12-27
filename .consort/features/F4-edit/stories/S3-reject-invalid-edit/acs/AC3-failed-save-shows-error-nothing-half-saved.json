@@ -1,0 +1,25 @@
+{
+  "id": "AC3-failed-save-shows-error-nothing-half-saved",
+  "given": "an action item open in the edit form, with its title and owner both changed to valid values",
+  "when": "the save fails on the server (for example, a storage error part-way through)",
+  "then": "a clear error message is shown, and after reload every field of the item is unchanged: none of the edits are partly applied",
+  "status": "passing",
+  "independence": {
+    "distinct_from_prior": true,
+    "rationale": "Covers a save that fails on valid input and must be all-or-nothing. AC1 and AC2 reject invalid input before any write and stay green even when a failed write leaves partial changes."
+  },
+  "layer": "E2E",
+  "ui_seams": [
+    "edit-action-form",
+    "form-error",
+    "toast-error",
+    "edit-action-save",
+    "action-row",
+    "action-title",
+    "action-owner",
+    "action-due",
+    "action-status"
+  ],
+  "api_contract_id": "EP1-edit-action",
+  "architectural_notes": "Layer E2E, placed per the project architecture canon established by F1-meetings. Inherits the project NFR posture (data-integrity, testing, layering, performance, scalability, config-in-env, observability, operability, resilience). Projected deterministically (no novel cross-cutting concern); the design gate + layering fitness are the backstop."
+}

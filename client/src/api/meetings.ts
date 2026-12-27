@@ -1,4 +1,4 @@
-import { getJson, patchJson, postJson } from "./client";
+import { getJson, patchJson, postJson, putJson } from "./client";
 
 export interface Meeting {
   id: string;
@@ -21,7 +21,9 @@ export function listMeetings(): Promise<Meeting[]> {
 
 export interface ActionItem {
   id: string;
+  meeting_id?: string;
   title: string;
+  owner_id?: string | null;
   owner_name: string | null;
   due_date: string | null;
   status: string;
@@ -54,4 +56,15 @@ export const ACTION_STATUSES = ["open", "in progress", "done"] as const;
 
 export function setActionStatus(actionId: string, status: string): Promise<CreatedAction> {
   return patchJson<CreatedAction>(`/api/actions/${encodeURIComponent(actionId)}`, { status });
+}
+
+export interface ActionEdit {
+  title: string;
+  owner_id: string | null;
+  due_date: string | null;
+  status: string;
+}
+
+export function editAction(actionId: string, input: ActionEdit): Promise<ActionItem> {
+  return putJson<ActionItem>(`/api/actions/${encodeURIComponent(actionId)}`, input);
 }

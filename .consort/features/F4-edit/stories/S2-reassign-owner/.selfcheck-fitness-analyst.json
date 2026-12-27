@@ -1,0 +1,7 @@
+[
+  {"id":"fit-1","description":"After a PUT that changes only owner_id on an imported null-owner row, the row reads back from the branch database with the new owner_id and its prior title, due_date, status and meeting_id","ac_id":"AC3-assign-owner-to-unowned-imported-item","status":"pending","kind":"fitness","nfr_id":"NFR12-reassign-owner-only"},
+  {"id":"fit-2","description":"ActionService.edit called with its injected session and an owner_id of a departed or unknown person raises a validation error naming owner_id and never reaches the repository update write","ac_id":"AC3-assign-owner-to-unowned-imported-item","status":"pending","kind":"fitness"},
+  {"id":"fit-3","description":"Schema inspection on the branch after upgrade head shows no foreign key and no index on action_items.owner_id","ac_id":"AC3-assign-owner-to-unowned-imported-item","status":"pending","kind":"fitness","nfr_id":"NFR3-owner-column-unconstrained"},
+  {"id":"fit-4","description":"When the commit of an owner-reassigning edit fails mid-transaction on the real branch database, the action_items row reads back with its prior owner_id, title, due_date and status","ac_id":"AC2-reassigned-owner-persists-after-reload","status":"pending","kind":"fitness","invariant_id":"PI1-edit-update-atomic"},
+  {"id":"fit-5","description":"An edit rejected by the service with 422 for an invalid owner_id leaves every action_items column on the real branch database as before","ac_id":"AC3-assign-owner-to-unowned-imported-item","status":"pending","kind":"fitness","invariant_id":"PI1-edit-update-atomic"}
+]

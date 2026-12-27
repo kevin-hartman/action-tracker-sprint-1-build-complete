@@ -1,0 +1,18 @@
+{
+  "id": "AC1-invalid-due-date-field-message",
+  "given": "an action item open in the edit form on the meeting page",
+  "when": "the participant enters a due date that is not a valid date and saves",
+  "then": "the edit is rejected, a message appears next to the due-date field, and after reload the item still shows its original details",
+  "status": "passing",
+  "layer": "E2E",
+  "ui_seams": [
+    "edit-action-form",
+    "edit-due-input",
+    "edit-due-error",
+    "edit-action-save",
+    "action-row",
+    "action-due"
+  ],
+  "api_contract_id": "EP1-edit-action",
+  "architectural_notes": "Layer E2E, placed per the project architecture canon established by F1-meetings. Inherits the project NFR posture (data-integrity, testing, layering, performance, scalability, config-in-env, observability, operability, resilience). Projected deterministically (no novel cross-cutting concern); the design gate + layering fitness are the backstop."
+}

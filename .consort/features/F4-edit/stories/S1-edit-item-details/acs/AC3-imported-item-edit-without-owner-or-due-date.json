@@ -1,0 +1,14 @@
+{
+  "id": "AC3-imported-item-edit-without-owner-or-due-date",
+  "given": "an imported action item that has no owner and no due date",
+  "when": "the participant edits only its description and saves, leaving owner and due date blank",
+  "then": "the edit is accepted, the new description is shown after reload, and the owner and due date stay empty",
+  "status": "passing",
+  "independence": {
+    "distinct_from_prior": true,
+    "rationale": "Covers an imported row with no owner or due date, which saving an edit must not reject; AC2 can pass on a fully populated item while this one still fails."
+  },
+  "layer": "API",
+  "api_contract_id": "EP1-edit-action",
+  "architectural_notes": "API (server-decided write rule): ActionService.edit accepts owner_id/due_date null on PUT /api/actions/{id} (OD1 resolved) and the repository stores NULL in one UPDATE on the inherited action_items row; validation lives only in app/services (NFR1), the route only maps the request. Verified by a pytest-bdd test against an imported null-owner/null-due row on the paired Lakebase branch, reading the row back after the PUT; other rows unchanged (NFR2)."
+}

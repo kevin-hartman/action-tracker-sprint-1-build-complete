@@ -1,6 +1,7 @@
 """Shared service-layer errors and input parsers (one home for both services)."""
 
 import uuid
+from dataclasses import dataclass
 from datetime import date
 
 SAVE_FAILED_MESSAGE = "Could not save the meeting. Please try again."
@@ -53,3 +54,26 @@ def parse_date(value: object) -> date | None:
         return date.fromisoformat(value.strip())
     except ValueError:
         return None
+
+
+@dataclass(frozen=True)
+class ActionView:
+    id: str
+    meeting_id: str
+    title: str
+    owner_id: str | None
+    owner_name: str | None
+    due_date: str | None
+    status: str
+
+    @classmethod
+    def of(cls, action, owner_name: str | None) -> "ActionView":
+        return cls(
+            id=str(action.id),
+            meeting_id=str(action.meeting_id),
+            title=action.title,
+            owner_id=str(action.owner_id) if action.owner_id else None,
+            owner_name=owner_name,
+            due_date=action.due_date.isoformat() if action.due_date else None,
+            status=action.status,
+        )

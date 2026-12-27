@@ -1,0 +1,10 @@
+[fan-out] multi mode: behavior, fitness, client, component + assembler (story S2-reassign-owner); ACs: AC1-edit-form-owner-dropdown, AC2-reassigned-owner-persists-after-reload, AC3-assign-owner-to-unowned-imported-item
+[fan-out] full derive (all 3 AC(s))
+[fan-out] component ok in 29.9s (sonnet, attempt 1, 4 item(s))
+[fan-out] client ok in 32.6s (sonnet, attempt 1, 4 item(s))
+[fan-out] behavior ok in 32.8s (sonnet, attempt 1, 11 item(s))
+[fan-out] fitness ok in 35.4s (sonnet, attempt 1, 5 item(s))
+[fan-out] analyst phase (parallel, 4) 35.4s — slices: behavior=11, fitness=5, client=4, component=4
+[fan-out] deterministic assembler: 24 slice item(s) → 23 ordered item(s) (T31+)
+[fan-out] wrote 23 ordered items (component=4, client=4, fitness=4, behavior=11) → /Users/kevin.hartman/.consort/lanes/action-tracker-p6-claude-ecfd3f74/consort-lane-f4-edit/.consort/features/F4-edit/stories/S2-reassign-owner/analyst-ordered.json
+[fan-out] TOTAL 35.4s across 1 coverage pass(es) (4 parallel analyst(s) + assembler per pass)

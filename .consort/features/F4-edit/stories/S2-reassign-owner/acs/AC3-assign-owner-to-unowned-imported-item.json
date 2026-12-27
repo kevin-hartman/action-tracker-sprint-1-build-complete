@@ -1,0 +1,14 @@
+{
+  "id": "AC3-assign-owner-to-unowned-imported-item",
+  "given": "an imported action item with no owner, and an item whose existing owner has since departed",
+  "when": "the participant saves an edit on each: on the unowned item they pick a current person, a departed person, or an unknown person id as owner; on the departed-owner item they leave the owner unchanged, or switch it to a different departed person or an unknown id",
+  "then": "picking a current person on the unowned item is accepted, and that owner shows after reload. Saving the departed-owner item with its owner_id unchanged is accepted, and the departed owner is preserved. Any assignment TO a departed or unknown person, on either item, is rejected with 422 and a validation error naming owner_id, and the item's stored owner is left unchanged.",
+  "status": "passing",
+  "independence": {
+    "distinct_from_prior": true,
+    "rationale": "Covers owner validation on edit (OD3): an unowned imported row can gain a current owner, an unchanged departed owner is kept, and assigning to a departed or unknown person is rejected with 422 naming owner_id. AC2 only swaps between two current people and stays green without any of these rules."
+  },
+  "layer": "API",
+  "api_contract_id": "EP1-edit-action",
+  "architectural_notes": "Layer API, placed per the project architecture canon established by F1-meetings. Inherits the project NFR posture (data-integrity, testing, layering, performance, scalability, config-in-env, observability, operability, resilience). Projected deterministically (no novel cross-cutting concern); the design gate + layering fitness are the backstop."
+}

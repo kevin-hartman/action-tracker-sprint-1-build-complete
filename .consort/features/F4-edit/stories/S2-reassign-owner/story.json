@@ -1,0 +1,11 @@
+{
+  "id": "S2-reassign-owner",
+  "asA": "meeting participant",
+  "iWantTo": "reassign an item to a different owner via the shared owner dropdown",
+  "soThat": "the tracker reflects changed plans",
+  "requires_e2e": true,
+  "independence": {
+    "distinct_from_prior": true,
+    "rationale": "Reassigning changes the owner, which S1's detail edit does not touch."
+  }
+}

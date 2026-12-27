@@ -15,6 +15,7 @@ export function ActionTable({ actions, onStatusSaved }: ActionTableProps) {
           <th scope="col">Owner</th>
           <th scope="col">Due</th>
           <th scope="col">Status</th>
+          <th scope="col">Edit</th>
         </tr>
       </thead>
       <tbody>

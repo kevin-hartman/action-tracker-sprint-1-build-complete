@@ -1,0 +1,15 @@
+{
+  "id": "AC1-edit-form-owner-dropdown",
+  "given": "an action item with an owner, open in the edit form on the meeting page",
+  "when": "the participant opens the owner field",
+  "then": "an owner dropdown appears with the current owner selected and the same owner options as the add-item form",
+  "status": "passing",
+  "layer": "E2E",
+  "ui_seams": [
+    "edit-action-button",
+    "edit-action-form",
+    "edit-owner-select",
+    "action-owner-select"
+  ],
+  "architectural_notes": "Layer E2E, placed per the project architecture canon established by F1-meetings. Inherits the project NFR posture (data-integrity, testing, layering, performance, scalability, config-in-env, observability, operability, resilience). Projected deterministically (no novel cross-cutting concern); the design gate + layering fitness are the backstop."
+}

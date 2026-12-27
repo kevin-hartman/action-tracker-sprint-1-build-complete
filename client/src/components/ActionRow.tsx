@@ -1,6 +1,9 @@
-import type { KeyboardEvent } from "react";
+import { useState, type KeyboardEvent } from "react";
 import { ACTION_STATUSES, type ActionItem } from "../api/meetings";
 import { useActionStatus } from "../hooks/useActionStatus";
+import { EditActionForm } from "./EditActionForm";
+
+const EDIT_COLUMNS = 5;
 
 const slug = (status: string, sep: string) => status.replace(/[\s_]+/g, sep);
 
@@ -22,8 +25,17 @@ export interface ActionRowProps {
   onStatusSaved?: () => void;
 }
 
-export function ActionRow({ action, onStatusSaved }: ActionRowProps) {
+export function ActionRow({ action: initial, onStatusSaved }: ActionRowProps) {
+  const [action, setAction] = useState(initial);
+  const [editing, setEditing] = useState(false);
   const state = useActionStatus(action.id, action.status);
+
+  function onEdited(saved: ActionItem) {
+    setAction(saved);
+    state.adopt(saved.status, "Changes saved.");
+    setEditing(false);
+    if (onStatusSaved) onStatusSaved();
+  }
 
   async function choose(next: string) {
     if ((await state.change(next)) && onStatusSaved) onStatusSaved();
@@ -34,6 +46,16 @@ export function ActionRow({ action, onStatusSaved }: ActionRowProps) {
     e.preventDefault();
     const next = stepped(state.status, e.key);
     if (next) void choose(next);
+  }
+
+  if (editing) {
+    return (
+      <tr data-testid="action-row">
+        <td colSpan={EDIT_COLUMNS}>
+          <EditActionForm action={action} onSaved={onEdited} onCancel={() => setEditing(false)} />
+        </td>
+      </tr>
+    );
   }
 
   return (
@@ -74,6 +96,17 @@ export function ActionRow({ action, onStatusSaved }: ActionRowProps) {
             </div>
           )}
         </div>
+      </td>
+      <td>
+        <button
+          className="btn btn--ghost"
+          data-testid="edit-action-button"
+          type="button"
+          aria-label={`Edit ${action.title}`}
+          onClick={() => setEditing(true)}
+        >
+          Edit
+        </button>
       </td>
     </tr>
   );
