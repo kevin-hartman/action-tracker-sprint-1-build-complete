@@ -1,0 +1,20 @@
+{
+  "id": "AC2-missing-title-rejected",
+  "given": "the organizer is on the create-meeting form",
+  "when": "they submit with the title empty or blank",
+  "then": "the save is rejected, a clear message naming the title field is shown, and no meeting is created",
+  "status": "passing",
+  "independence": {
+    "distinct_from_prior": true,
+    "rationale": "Title validation rejection path; can fail while a valid create succeeds."
+  },
+  "layer": "E2E",
+  "ui_seams": [
+    "create-meeting-form",
+    "meeting-title-input",
+    "create-meeting-submit",
+    "meeting-title-error"
+  ],
+  "api_contract_id": "EP1-create-meeting",
+  "architectural_notes": "E2E contract: the boundary validates title (required, non-blank) and returns EP1's 422 errors envelope naming 'title'; the client parses that real envelope and renders meeting-title-error, with no meeting-row added. Validation is owned at the API boundary (request schema); the service is never called, so nothing is persisted; PI1 NOT NULL is the DB backstop."
+}

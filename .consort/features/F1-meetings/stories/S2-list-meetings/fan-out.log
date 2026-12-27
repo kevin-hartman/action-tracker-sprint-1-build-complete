@@ -1,0 +1,10 @@
+[fan-out] multi mode: fitness, client, component + assembler (story S2-list-meetings); ACs: AC1-list-shows-imported-meetings, AC2-list-unavailable-shows-error
+[fan-out] behavior analyst SKIPPED — story S2-list-meetings is read-only (no API/Infra AC, no schema change, no write-verb note); behavior would return 0, so the spawn is omitted.
+[fan-out] full derive (all 2 AC(s))
+[fan-out] client ok in 23.3s (sonnet, attempt 1, 2 item(s))
+[fan-out] fitness ok in 30.9s (sonnet, attempt 1, 8 item(s))
+[fan-out] component ok in 31.6s (sonnet, attempt 1, 4 item(s))
+[fan-out] analyst phase (parallel, 3) 31.6s — slices: fitness=8, client=2, component=4
+[fan-out] deterministic assembler: 14 slice item(s) → 14 ordered item(s) (T27+)
+[fan-out] wrote 14 ordered items (fitness=8, component=4, client=2) → /Users/kevin.hartman/.consort/lanes/action-tracker-p6-claude-ecfd3f74/consort-lane-f1-meetings/.consort/features/F1-meetings/stories/S2-list-meetings/analyst-ordered.json
+[fan-out] TOTAL 31.6s across 1 coverage pass(es) (3 parallel analyst(s) + assembler per pass)

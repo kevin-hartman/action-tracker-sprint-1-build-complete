@@ -1,0 +1,20 @@
+{
+  "id": "AC3-missing-or-invalid-date-rejected",
+  "given": "the organizer is on the create-meeting form",
+  "when": "they submit with the date missing or not a valid date",
+  "then": "the save is rejected, a clear message naming the date field is shown, and no meeting is created",
+  "status": "passing",
+  "independence": {
+    "distinct_from_prior": true,
+    "rationale": "Date validation is independent of title validation and of the success path."
+  },
+  "layer": "E2E",
+  "ui_seams": [
+    "create-meeting-form",
+    "meeting-date-input",
+    "create-meeting-submit",
+    "meeting-date-error"
+  ],
+  "api_contract_id": "EP1-create-meeting",
+  "architectural_notes": "E2E contract: the boundary validates date (required, ISO YYYY-MM-DD) and returns EP1's 422 errors envelope naming 'date'; the client renders meeting-date-error from that real response and adds no meeting-row. Validation owned at the API boundary in app/routes; PI3 NOT NULL on meetings.meeting_date is the DB backstop."
+}

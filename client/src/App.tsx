@@ -1,6 +1,7 @@
 import { NavLink, Routes, Route } from "react-router-dom";
-import { HomePage } from "./pages/HomePage";
+import { MeetingsPage } from "./pages/MeetingsPage";
 import { AboutPage } from "./pages/AboutPage";
+import { MeetingDetailPage } from "./pages/MeetingDetailPage";
 import { MadeWithConsort } from "./components/MadeWithConsort";
 
 // Route-level composition lives here. Pages compose components and use hooks
@@ -25,9 +26,10 @@ export function App() {
           <NavLink
             to="/"
             end
+            data-testid="nav-meetings"
             className={({ isActive }) => `navbar__link${isActive ? " navbar__link--active" : ""}`}
           >
-            Home
+            Meetings
           </NavLink>
           <NavLink
             to="/about"
@@ -38,7 +40,8 @@ export function App() {
         </span>
       </nav>
       <Routes>
-        <Route path="/" element={<HomePage />} />
+        <Route path="/" element={<MeetingsPage />} />
+        <Route path="/meetings/:id" element={<MeetingDetailPage />} />
         <Route path="/about" element={<AboutPage />} />
       </Routes>
       <MadeWithConsort />

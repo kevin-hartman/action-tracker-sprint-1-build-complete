@@ -1,0 +1,10 @@
+[fan-out] multi mode: behavior, fitness, client, component + assembler (story S1-create-meeting); ACs: AC1-create-meeting-succeeds, AC2-missing-title-rejected, AC3-missing-or-invalid-date-rejected, AC4-save-failure-shows-error-nothing-saved
+[fan-out] full derive (all 4 AC(s))
+[fan-out] behavior ok in 26.9s (sonnet, attempt 1, 2 item(s))
+[fan-out] client ok in 28.6s (sonnet, attempt 1, 6 item(s))
+[fan-out] component ok in 29.8s (sonnet, attempt 1, 6 item(s))
+[fan-out] fitness ok in 38.1s (sonnet, attempt 1, 11 item(s))
+[fan-out] analyst phase (parallel, 4) 38.1s — slices: behavior=2, fitness=11, client=6, component=6
+[fan-out] deterministic assembler: 25 slice item(s) → 25 ordered item(s) (T1+)
+[fan-out] wrote 25 ordered items (fitness=11, component=6, client=6, behavior=2) → /Users/kevin.hartman/.consort/lanes/action-tracker-p6-claude-ecfd3f74/consort-lane-f1-meetings/.consort/features/F1-meetings/stories/S1-create-meeting/analyst-ordered.json
+[fan-out] TOTAL 38.2s across 1 coverage pass(es) (4 parallel analyst(s) + assembler per pass)

@@ -1,0 +1,10 @@
+[fan-out] multi mode: behavior, fitness, client, component + assembler (story S3-open-meeting); ACs: AC1-open-meeting-shows-actions, AC2-unowned-action-shows-unassigned, AC3-no-due-date-shown-as-text, AC4-departed-owner-shows-unassigned, AC5-meeting-without-actions-shows-empty-state, AC6-open-meeting-unavailable-shows-error
+[fan-out] full derive (all 6 AC(s))
+[fan-out] behavior ok in 32.0s (sonnet, attempt 1, 7 item(s))
+[fan-out] client ok in 32.2s (sonnet, attempt 1, 4 item(s))
+[fan-out] component ok in 36.9s (sonnet, attempt 1, 7 item(s))
+[fan-out] fitness ok in 63.2s (sonnet, attempt 1, 21 item(s))
+[fan-out] analyst phase (parallel, 4) 63.3s — slices: behavior=7, fitness=21, client=4, component=7
+[fan-out] deterministic assembler: 39 slice item(s) → 34 ordered item(s) (T41+)
+[fan-out] wrote 34 ordered items (behavior=7, fitness=16, component=7, client=4) → /Users/kevin.hartman/.consort/lanes/action-tracker-p6-claude-ecfd3f74/consort-lane-f1-meetings/.consort/features/F1-meetings/stories/S3-open-meeting/analyst-ordered.json
+[fan-out] TOTAL 63.3s across 1 coverage pass(es) (4 parallel analyst(s) + assembler per pass)
